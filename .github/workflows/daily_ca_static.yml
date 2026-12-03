@@ -1,0 +1,42 @@
+name: Daily UPSC & APPSC Swipe Feed
+
+on:
+  schedule:
+    # Runs every day at 00:30 UTC (06:00 AM IST)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "notebook_exports/*.csv"
+      - "syllabus_tracker.json"
+
+permissions:
+  contents: write
+
+jobs:
+  build-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests feedparser beautifulsoup4
+
+      - name: Generate Current Affairs & Static Cards
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python generate_feed.py
+
+      - name: Commit updated feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/daily_feed.json syllabus_tracker.json
+          git diff --staged --quiet || git commit -m "Update daily CA & static swipe cards"
+          git push
