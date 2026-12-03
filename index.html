@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="manifest" href="./manifest.json" />
+  <title>CA & Static Shorts — UPSC & APPSC</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      overflow: hidden;
+    }
+    .top-bar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: 52px;
+      background: rgba(15, 23, 42, 0.94);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0 12px;
+      overflow-x: auto;
+      z-index: 100;
+      border-bottom: 1px solid #1e293b;
+    }
+    .top-bar::-webkit-scrollbar { display: none; }
+    .chip {
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      background: #1e293b;
+      color: #94a3b8;
+      border: none;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .chip.active { background: #38bdf8; color: #0f172a; }
+
+    .feed {
+      height: 100dvh;
+      overflow-y: scroll;
+      scroll-snap-type: y mandatory;
+      scroll-behavior: smooth;
+    }
+    .feed::-webkit-scrollbar { display: none; }
+
+    .card {
+      height: 100dvh;
+      width: 100%;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      padding: 62px 16px 20px;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-inner {
+      background: #1e293b;
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+      border: 1px solid #334155;
+    }
+    .card-banner {
+      height: 23%;
+      background: linear-gradient(135deg, #0284c7, #1e3a8a);
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-banner.static-mode {
+      background: linear-gradient(135deg, #059669, #064e3b);
+    }
+    .badge-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .tag {
+      background: rgba(15, 23, 42, 0.78);
+      color: #38bdf8;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+    .static-mode .tag { color: #34d399; }
+    .date { font-size: 11.5px; color: #e2e8f0; white-space: nowrap; }
+
+    .card-body {
+      padding: 18px 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow-y: auto;
+    }
+    .headline {
+      font-size: 18.5px;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+    .summary {
+      font-size: 15px;
+      line-height: 1.58;
+      color: #cbd5e1;
+    }
+    .quiz-box {
+      margin-top: 12px;
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 13.5px;
+    }
+    .quiz-q { font-weight: 600; color: #f8fafc; margin-bottom: 6px; }
+    .quiz-ans { color: #4ade80; display: none; margin-top: 6px; font-weight: 500; }
+    .reveal-btn {
+      background: none;
+      border: 1px solid #38bdf8;
+      color: #38bdf8;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .card-footer {
+      padding: 12px 18px;
+      background: #0f172a;
+      border-top: 1px solid #334155;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+    .actions { display: flex; gap: 14px; align-items: center; }
+    .icon-btn {
+      background: none;
+      border: none;
+      color: #e2e8f0;
+      font-size: 13.5px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .icon-btn.saved { color: #facc15; }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <button class="chip active" onclick="setFilter('ALL', this)">All Mix</button>
+    <button class="chip" onclick="setFilter('CA', this)">Current Affairs</button>
+    <button class="chip" onclick="setFilter('STATIC', this)">Static GS</button>
+    <button class="chip" onclick="setFilter('APPSC', this)">APPSC State</button>
+    <button class="chip" onclick="setFilter('SAVED', this)">★ Saved</button>
+  </div>
+
+  <div class="feed" id="feed"></div>
+
+  <script>
+    const FALLBACK_CARDS = [
+      {
+        id: "demo-1",
+        type: "CA",
+        category: "UPSC",
+        tag: "InsightsIAS • GS-II Polity",
+        date: "03 Dec 2026",
+        headline: "Daily Feed Ready — Run GitHub Action to Populate Live Sources",
+        summary: "Your hybrid UPSC & APPSC feed pulls daily briefs from InsightsIAS, Vision IAS, Drishti IAS, PIB, and Andhra Pradesh news feeds, blended automatically with static syllabus cards and Google Notebook CSV exports.",
+        source: "System Setup",
+        url: "https://www.insightsonindia.com/current-affairs-upsc/",
+        quizQ: "Prelims Check: Which three coaching portals + official feeds are wired into generate_feed.py?",
+        quizA: "Answer: InsightsIAS, Vision IAS, Drishti IAS, PIB India, and The Hindu AP feed."
+      }
+    ];
+
+    let allItems = FALLBACK_CARDS;
+    let currentFilter = 'ALL';
+    let savedIds = JSON.parse(localStorage.getItem('ca_saved') || '[]');
+
+    async function init() {
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      }
+      try {
+        const res = await fetch('./data/daily_feed.json?t=' + Date.now());
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data) && data.length) allItems = data;
+        }
+      } catch (e) {}
+      renderFeed();
+    }
+
+    function setFilter(mode, el) {
+      currentFilter = mode;
+      document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+      el.classList.add('active');
+      renderFeed();
+    }
+
+    function toggleSave(id) {
+      savedIds = savedIds.includes(id) ? savedIds.filter(x => x !== id) : [...savedIds, id];
+      localStorage.setItem('ca_saved', JSON.stringify(savedIds));
+      renderFeed();
+    }
+
+    function renderFeed() {
+      const feed = document.getElementById('feed');
+      const filtered = allItems.filter(item => {
+        if (currentFilter === 'SAVED') return savedIds.includes(item.id);
+        if (currentFilter === 'ALL') return true;
+        if (currentFilter === 'CA') return item.type === 'CA';
+        if (currentFilter === 'STATIC') return item.type === 'STATIC';
+        if (currentFilter === 'APPSC') return item.category === 'APPSC';
+        return true;
+      });
+
+      if (!filtered.length) {
+        feed.innerHTML = `<div class="card"><div class="card-inner" style="justify-content:center;align-items:center;padding:24px;text-align:center;"><p>No cards in this tab yet.</p></div></div>`;
+        return;
+      }
+
+      feed.innerHTML = filtered.map((item, idx) => {
+        const isSaved = savedIds.includes(item.id);
+        const isStatic = item.type === 'STATIC';
+        return `
+          <div class="card">
+            <div class="card-inner">
+              <div class="card-banner ${isStatic ? 'static-mode' : ''}">
+                <div class="badge-row">
+                  <span class="tag">${item.tag}</span>
+                  <span class="date">${item.date}</span>
+                </div>
+                <div style="font-size:12px;color:#e2e8f0;">
+                  ${isStatic ? '📘 STATIC SYLLABUS' : '📰 CURRENT AFFAIRS'} • Swipe up ↑ (${idx + 1}/${filtered.length})
+                </div>
+              </div>
+              <div class="card-body">
+                <div>
+                  <h2 class="headline">${item.headline}</h2>
+                  <p class="summary">${item.summary}</p>
+                </div>
+                <div class="quiz-box">
+                  <div class="quiz-q">${item.quizQ}</div>
+                  <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block';this.style.display='none';">Show Prelims Answer</button>
+                  <div class="quiz-ans">${item.quizA}</div>
+                </div>
+              </div>
+              <div class="card-footer">
+                <span>Source: ${item.source}</span>
+                <div class="actions">
+                  <button class="icon-btn ${isSaved ? 'saved' : ''}" onclick="toggleSave('${item.id}')">${isSaved ? '★ Saved' : '☆ Save'}</button>
+                  <a href="${item.url}" target="_blank" style="color:#38bdf8;text-decoration:none;font-weight:600;">Read Full ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+      feed.scrollTop = 0;
+    }
+
+    init();
+  </script>
+</body>
+</html>
