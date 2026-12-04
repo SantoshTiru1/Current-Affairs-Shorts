@@ -23,7 +23,7 @@ def make_id(text: str) -> str:
     return hashlib.md5(text.encode("utf-8")).hexdigest()[:10]
 
 
-def fetch_drishti_ias(limit=6):
+def fetch_drishti_ias(limit=5):
     items = []
     try:
         feed = feedparser.parse("https://www.drishtiias.com/rss.rss")
@@ -40,7 +40,7 @@ def fetch_drishti_ias(limit=6):
     return items
 
 
-def fetch_insights_ias(limit=6):
+def fetch_insights_ias(limit=5):
     items = []
     try:
         res = requests.get("https://www.insightsonindia.com/current-affairs-upsc/", headers=HEADERS, timeout=15)
@@ -63,10 +63,9 @@ def fetch_insights_ias(limit=6):
     return items
 
 
-def fetch_vision_ias(limit=6):
+def fetch_vision_ias(limit=5):
     items = []
     try:
-        # Vision IAS official public channel mirrors every daily News Today bulletin cleanly
         res = requests.get("https://t.me/s/VisionIAS_UPSC", headers=HEADERS, timeout=15)
         soup = BeautifulSoup(res.text, "html.parser")
         msgs = soup.select(".tgme_widget_message_text")
@@ -114,8 +113,7 @@ def fetch_pib_and_appsc(limit=6):
 def call_groq_json(prompt: str):
     if not GROQ_API_KEY:
         return None
-    models = ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"]
-    for model in models:
+    for model in ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"]:
         try:
             resp = requests.post(
                 "https://api.groq.com/openai/v1/chat/completions",
@@ -132,11 +130,10 @@ def call_groq_json(prompt: str):
                         {"role": "user", "content": prompt}
                     ]
                 },
-                timeout=30
+                timeout=35
             )
             if resp.status_code == 200:
-                content = resp.json()["choices"][0]["message"]["content"]
-                return json.loads(content)
+                return json.loads(resp.json()["choices"][0]["message"]["content"])
         except Exception as e:
             print(f"Groq {model} error:", e)
             time.sleep(1)
@@ -157,8 +154,9 @@ def summarize_current_affairs(raw_items):
 Convert the following UPSC/APPSC news items into Inshorts-style exam cards.
 Skip purely political/non-exam gossip. Keep up to 14 high-yield items.
 Each summary MUST be strictly 55 to 65 words, factual, highlighting Articles, Acts, Schemes, Bodies, or AP-specific facts.
+Also include a 2-3 word concrete visual search query ("visual_query") for realistic B-roll stock footage (e.g., "Indian parliament building", "river dam infrastructure", "reserve bank finance", "solar power plant").
 
-Return JSON with key "cards" containing a list of objects:
+Return JSON:
 {{
   "cards": [
     {{
@@ -167,6 +165,7 @@ Return JSON with key "cards" containing a list of objects:
       "tag": "e.g. UPSC GS-II • Polity or APPSC • Economy",
       "headline": "Crisp 8-12 word headline",
       "summary": "55-65 word exam-focused summary",
+      "visual_query": "2-3 word realistic stock video search query",
       "source": "exact source name",
       "url": "exact URL",
       "quizQ": "Prelims Check: 1 sharp conceptual/factual question",
@@ -191,16 +190,16 @@ def generate_daily_static_cards(count=8):
     tracker_path = "syllabus_tracker.json"
     if not os.path.exists(tracker_path):
         default_topics = [
-            {"topic": "Eastern Chalukyas of Vengi (624–1076 CE): Kubja Vishnuvardhana to Kulottunga Chola", "cat": "APPSC", "tag": "APPSC History • Vengi Chalukyas"},
-            {"topic": "AP Reorganisation Act, 2014: Schedules, Section 90 Polavaram, and Special Category Provisions", "cat": "APPSC", "tag": "APPSC Polity • Bifurcation Act"},
-            {"topic": "Fundamental Rights (Articles 12–35): Writs under Article 32 vs Article 226", "cat": "STATIC", "tag": "Static GS-II • Indian Polity"},
-            {"topic": "Indus Valley Civilization: Town Planning, Great Bath, Lothal Dockyard, and Seals", "cat": "STATIC", "tag": "Static GS-I • Ancient History"},
-            {"topic": "Monetary Policy Committee (MPC) & RBI Quantitative Tools (CRR, SLR, Repo, SDF)", "cat": "ECONOMY", "tag": "Static GS-III • Indian Economy"},
-            {"topic": "Parliamentary Committees: Public Accounts Committee (PAC) vs Estimates Committee", "cat": "STATIC", "tag": "Static GS-II • Parliament"},
-            {"topic": "Satavahana Dynasty in Andhra: Gautamiputra Satakarni, Amaravati School of Art & Prakrit", "cat": "APPSC", "tag": "APPSC History • Satavahanas"},
-            {"topic": "Biodiversity Hotspots in India & UNESCO Man and Biosphere (MAB) Reserves", "cat": "STATIC", "tag": "Static GS-III • Environment"},
-            {"topic": "Governor's Discretionary Powers & Constitutional Provisions (Articles 153–163)", "cat": "STATIC", "tag": "Static GS-II • State Executive"},
-            {"topic": "Kakatiya Dynasty: Rudrama Devi, Nayankara System, and Ramappa Temple Architecture", "cat": "APPSC", "tag": "APPSC History • Kakatiyas"}
+            {"topic": "Eastern Chalukyas of Vengi (624–1076 CE): Kubja Vishnuvardhana to Kulottunga Chola", "cat": "APPSC", "tag": "APPSC History • Vengi Chalukyas", "vq": "ancient indian stone temple"},
+            {"topic": "AP Reorganisation Act, 2014: Schedules, Section 90 Polavaram, and Special Category Provisions", "cat": "APPSC", "tag": "APPSC Polity • Bifurcation Act", "vq": "large river dam water"},
+            {"topic": "Fundamental Rights (Articles 12–35): Writs under Article 32 vs Article 226", "cat": "STATIC", "tag": "Static GS-II • Indian Polity", "vq": "supreme court law books"},
+            {"topic": "Indus Valley Civilization: Town Planning, Great Bath, Lothal Dockyard, and Seals", "cat": "STATIC", "tag": "Static GS-I • Ancient History", "vq": "ancient archaeological ruins"},
+            {"topic": "Monetary Policy Committee (MPC) & RBI Quantitative Tools (CRR, SLR, Repo, SDF)", "cat": "ECONOMY", "tag": "Static GS-III • Indian Economy", "vq": "banking finance currency"},
+            {"topic": "Parliamentary Committees: Public Accounts Committee (PAC) vs Estimates Committee", "cat": "STATIC", "tag": "Static GS-II • Parliament", "vq": "parliament government building"},
+            {"topic": "Satavahana Dynasty in Andhra: Gautamiputra Satakarni, Amaravati School of Art & Prakrit", "cat": "APPSC", "tag": "APPSC History • Satavahanas", "vq": "ancient buddhist stupa sculpture"},
+            {"topic": "Biodiversity Hotspots in India & UNESCO Man and Biosphere (MAB) Reserves", "cat": "STATIC", "tag": "Static GS-III • Environment", "vq": "tropical forest wildlife india"},
+            {"topic": "Governor's Discretionary Powers & Constitutional Provisions (Articles 153–163)", "cat": "STATIC", "tag": "Static GS-II • State Executive", "vq": "indian flag government office"},
+            {"topic": "Kakatiya Dynasty: Rudrama Devi, Nayankara System, and Ramappa Temple Architecture", "cat": "APPSC", "tag": "APPSC History • Kakatiyas", "vq": "historic indian temple architecture"}
         ]
         with open(tracker_path, "w", encoding="utf-8") as f:
             json.dump({"index": 0, "topics": default_topics}, f, indent=2)
@@ -216,7 +215,7 @@ def generate_daily_static_cards(count=8):
     with open(tracker_path, "w", encoding="utf-8") as f:
         json.dump(tracker, f, indent=2)
 
-    topic_lines = "\n".join([f"- Topic: {t['topic']} | Category: {t['cat']} | Tag: {t['tag']}" for t in selected])
+    topic_lines = "\n".join([f"- Topic: {t['topic']} | Category: {t['cat']} | Tag: {t['tag']} | Visual: {t.get('vq', 'india government')}" for t in selected])
 
     prompt = f"""
 Create high-yield UPSC & APPSC static revision swipe cards for these exact topics.
@@ -231,6 +230,7 @@ Return JSON:
       "tag": "exact tag provided",
       "headline": "Crisp topic title",
       "summary": "55-65 word static revision note",
+      "visual_query": "exact visual query provided",
       "source": "Static Syllabus Vault",
       "url": "https://www.insightsonindia.com",
       "quizQ": "Prelims Check: 1 tricky UPSC/APPSC question on this topic",
@@ -253,7 +253,6 @@ Topics:
 
 
 def load_notebook_csv_cards():
-    """Reads any CSV flashcards exported from Google Notebook placed in notebook_exports/"""
     cards = []
     for path in glob.glob("notebook_exports/*.csv"):
         try:
@@ -271,6 +270,7 @@ def load_notebook_csv_cards():
                             "date": "Notebook Vault",
                             "headline": front[:95],
                             "summary": back[:420],
+                            "visual_query": "study library books india",
                             "source": os.path.basename(path),
                             "url": "https://notebooklm.google.com",
                             "quizQ": f"Quick Recall: {front}",
@@ -295,7 +295,6 @@ def main():
     static_cards = generate_daily_static_cards(8)
     notebook_cards = load_notebook_csv_cards()
 
-    # Interleave Current Affairs and Static cards (2 CA -> 1 Static) for balanced revision
     combined = []
     ca_idx, st_idx = 0, 0
     all_static = notebook_cards + static_cards
@@ -309,12 +308,27 @@ def main():
             combined.append(all_static[st_idx])
             st_idx += 1
 
-    # Retain previous day's feed if API rate-limited today
     out_file = "data/daily_feed.json"
     if combined:
         with open(out_file, "w", encoding="utf-8") as f:
             json.dump(combined, f, indent=2, ensure_ascii=False)
         print(f"Saved {len(combined)} cards ({len(ca_cards)} CA + {len(all_static)} Static).")
+
+        # Update rolling 60-day archive for RAG chatbot
+        archive_file = "data/archive_feed.json"
+        existing_archive = []
+        if os.path.exists(archive_file):
+            try:
+                with open(archive_file, "r", encoding="utf-8") as f:
+                    existing_archive = json.load(f)
+            except Exception:
+                existing_archive = []
+
+        seen_ids = {item["id"] for item in combined}
+        merged_archive = combined + [item for item in existing_archive if item.get("id") not in seen_ids]
+        merged_archive = merged_archive[:1200]
+        with open(archive_file, "w", encoding="utf-8") as f:
+            json.dump(merged_archive, f, indent=2, ensure_ascii=False)
     else:
         print("No new cards generated; keeping existing feed.")
 
