@@ -3,45 +3,77 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#0f172a" />
+  <meta name="theme-color" content="#090d16" />
   <link rel="manifest" href="./manifest.json" />
-  <title>CA & Static Shorts — UPSC & APPSC</title>
+  <title>UPSC & APPSC Shorts — Daily CA & Static</title>
   <style>
+    :root {
+      --bg: #090d16;
+      --surface: #131a29;
+      --surface-2: #1c2538;
+      --border: #273349;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --ca-accent: #38bdf8;
+      --st-accent: #10b981;
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #0f172a;
-      color: #f8fafc;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
       overflow: hidden;
+      display: flex;
+      justify-content: center;
     }
+
+    /* Centered App Shell (Full screen on mobile, Inshorts frame on Desktop) */
+    .app-shell {
+      width: 100%;
+      max-width: 460px;
+      height: 100dvh;
+      position: relative;
+      background: var(--bg);
+      box-shadow: 0 0 60px rgba(0,0,0,0.75);
+      border-left: 1px solid #182032;
+      border-right: 1px solid #182032;
+    }
+
+    /* Top Filter Bar */
     .top-bar {
-      position: fixed;
+      position: absolute;
       top: 0; left: 0; right: 0;
-      height: 52px;
-      background: rgba(15, 23, 42, 0.94);
-      backdrop-filter: blur(8px);
+      height: 54px;
+      background: rgba(9, 13, 22, 0.92);
+      backdrop-filter: blur(12px);
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       padding: 0 12px;
       overflow-x: auto;
-      z-index: 100;
-      border-bottom: 1px solid #1e293b;
+      z-index: 50;
+      border-bottom: 1px solid var(--border);
     }
     .top-bar::-webkit-scrollbar { display: none; }
     .chip {
-      padding: 6px 14px;
+      padding: 6px 13px;
       border-radius: 999px;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
-      background: #1e293b;
-      color: #94a3b8;
-      border: none;
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
       white-space: nowrap;
       cursor: pointer;
+      transition: all 0.15s ease;
     }
-    .chip.active { background: #38bdf8; color: #0f172a; }
+    .chip.active {
+      background: var(--ca-accent);
+      color: #06101d;
+      border-color: var(--ca-accent);
+    }
 
+    /* Vertical Snap Feed */
     .feed {
       height: 100dvh;
       overflow-y: scroll;
@@ -55,46 +87,83 @@
       width: 100%;
       scroll-snap-align: start;
       scroll-snap-stop: always;
-      padding: 62px 16px 20px;
+      padding: 62px 12px 14px;
       display: flex;
       flex-direction: column;
     }
+
     .card-inner {
-      background: #1e293b;
-      border-radius: 18px;
+      background: var(--surface);
+      border-radius: 20px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
       height: 100%;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.45);
-      border: 1px solid #334155;
+      border: 1px solid var(--border);
+      box-shadow: 0 14px 34px rgba(0,0,0,0.45);
     }
-    .card-banner {
-      height: 23%;
-      background: linear-gradient(135deg, #0284c7, #1e3a8a);
-      padding: 15px;
+
+    /* Realistic Photo Header (Inshorts Style) */
+    .media-header {
+      position: relative;
+      height: 34%;
+      min-height: 185px;
+      background: linear-gradient(135deg, #0f2942, #1e3a8a);
+      overflow: hidden;
+    }
+    .media-header.static-bg {
+      background: linear-gradient(135deg, #064e3b, #065f46);
+    }
+    .media-header img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.84);
+    }
+    .media-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(9,13,22,0.55) 0%, rgba(9,13,22,0.15) 50%, rgba(19,26,41,0.98) 100%);
+      padding: 12px 14px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
     }
-    .card-banner.static-mode {
-      background: linear-gradient(135deg, #059669, #064e3b);
+    .badge-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
     }
-    .badge-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
     .tag {
-      background: rgba(15, 23, 42, 0.78);
-      color: #38bdf8;
-      font-size: 11px;
+      background: rgba(9, 13, 22, 0.82);
+      backdrop-filter: blur(6px);
+      color: var(--ca-accent);
+      font-size: 10.5px;
       font-weight: 700;
-      padding: 4px 10px;
+      padding: 4px 9px;
       border-radius: 6px;
+      letter-spacing: 0.4px;
       text-transform: uppercase;
+      border: 1px solid rgba(56, 189, 248, 0.3);
     }
-    .static-mode .tag { color: #34d399; }
-    .date { font-size: 11.5px; color: #e2e8f0; white-space: nowrap; }
+    .static-bg .tag {
+      color: var(--st-accent);
+      border-color: rgba(16, 185, 129, 0.35);
+    }
+    .counter-pill {
+      background: rgba(9, 13, 22, 0.78);
+      color: #cbd5e1;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
 
+    /* Card Content */
     .card-body {
-      padding: 18px 20px;
+      padding: 14px 18px 12px;
       flex: 1;
       display: flex;
       flex-direction: column;
@@ -102,88 +171,143 @@
       overflow-y: auto;
     }
     .headline {
-      font-size: 18.5px;
+      font-size: 18px;
       font-weight: 700;
-      line-height: 1.35;
-      margin-bottom: 10px;
+      line-height: 1.32;
       color: #ffffff;
+      margin-bottom: 10px;
     }
     .summary {
-      font-size: 15px;
+      font-size: 14.5px;
       line-height: 1.58;
       color: #cbd5e1;
     }
+
+    /* Prelims Quiz Box */
     .quiz-box {
       margin-top: 12px;
-      background: #0f172a;
-      border: 1px solid #334155;
+      background: var(--bg);
+      border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 12px;
-      font-size: 13.5px;
+      padding: 11px 13px;
     }
-    .quiz-q { font-weight: 600; color: #f8fafc; margin-bottom: 6px; }
-    .quiz-ans { color: #4ade80; display: none; margin-top: 6px; font-weight: 500; }
+    .quiz-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #facc15;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+    .quiz-q {
+      font-size: 13px;
+      font-weight: 600;
+      color: #f8fafc;
+      line-height: 1.4;
+      margin-bottom: 8px;
+    }
     .reveal-btn {
-      background: none;
-      border: 1px solid #38bdf8;
-      color: #38bdf8;
-      padding: 4px 10px;
-      border-radius: 6px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: var(--ca-accent);
+      padding: 5px 11px;
+      border-radius: 7px;
       font-size: 12px;
+      font-weight: 600;
       cursor: pointer;
     }
+    .quiz-ans {
+      display: none;
+      font-size: 12.8px;
+      line-height: 1.45;
+      color: #4ade80;
+      background: rgba(74, 222, 128, 0.08);
+      padding: 7px 9px;
+      border-radius: 7px;
+      border-left: 3px solid #4ade80;
+    }
+
+    /* Footer */
     .card-footer {
-      padding: 12px 18px;
-      background: #0f172a;
-      border-top: 1px solid #334155;
+      padding: 11px 16px;
+      background: #0c121e;
+      border-top: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
       align-items: center;
       font-size: 12px;
-      color: #94a3b8;
+      color: var(--muted);
     }
     .actions { display: flex; gap: 14px; align-items: center; }
     .icon-btn {
       background: none;
       border: none;
       color: #e2e8f0;
-      font-size: 13.5px;
+      font-size: 12.5px;
       cursor: pointer;
       font-weight: 600;
     }
     .icon-btn.saved { color: #facc15; }
+    .read-link {
+      color: var(--ca-accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Desktop Up/Down Floating Controls */
+    .nav-controls {
+      display: none;
+    }
+    @media (min-width: 768px) {
+      .nav-controls {
+        position: fixed;
+        right: calc(50% - 295px);
+        top: 50%;
+        transform: translateY(-50%);
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        z-index: 60;
+      }
+      .nav-btn {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        background: var(--surface-2);
+        border: 1px solid var(--border);
+        color: #f8fafc;
+        font-size: 18px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: background 0.15s;
+      }
+      .nav-btn:hover { background: var(--ca-accent); color: #090d16; }
+    }
   </style>
 </head>
 <body>
 
-  <div class="top-bar">
-    <button class="chip active" onclick="setFilter('ALL', this)">All Mix</button>
-    <button class="chip" onclick="setFilter('CA', this)">Current Affairs</button>
-    <button class="chip" onclick="setFilter('STATIC', this)">Static GS</button>
-    <button class="chip" onclick="setFilter('APPSC', this)">APPSC State</button>
-    <button class="chip" onclick="setFilter('SAVED', this)">★ Saved</button>
+  <div class="app-shell">
+    <div class="top-bar">
+      <button class="chip active" onclick="setFilter('ALL', this)">All Mix</button>
+      <button class="chip" onclick="setFilter('CA', this)">Current Affairs</button>
+      <button class="chip" onclick="setFilter('STATIC', this)">Static GS</button>
+      <button class="chip" onclick="setFilter('APPSC', this)">APPSC State</button>
+      <button class="chip" onclick="setFilter('SAVED', this)">★ Saved</button>
+    </div>
+
+    <div class="feed" id="feed"></div>
   </div>
 
-  <div class="feed" id="feed"></div>
+  <div class="nav-controls">
+    <button class="nav-btn" title="Previous Card (Up Arrow)" onclick="scrollCard(-1)">↑</button>
+    <button class="nav-btn" title="Next Card (Down Arrow)" onclick="scrollCard(1)">↓</button>
+  </div>
 
   <script>
-    const FALLBACK_CARDS = [
-      {
-        id: "demo-1",
-        type: "CA",
-        category: "UPSC",
-        tag: "InsightsIAS • GS-II Polity",
-        date: "04 Dec 2026",
-        headline: "Daily Feed Ready — Run GitHub Action to Populate Live Sources",
-        summary: "Your hybrid UPSC & APPSC feed pulls daily briefs from InsightsIAS, Vision IAS, Drishti IAS, PIB, and Andhra Pradesh news feeds, blended automatically with static syllabus cards, Google Notebook CSV exports, and daily realistic YouTube news briefings.",
-        source: "System Setup",
-        url: "https://www.insightsonindia.com/current-affairs-upsc/",
-        quizQ: "Prelims Check: Which coaching portals + official feeds are wired into generate_feed.py?",
-        quizA: "Answer: InsightsIAS, Vision IAS, Drishti IAS, PIB India, and The Hindu AP feed."
-      }
-    ];
-
-    let allItems = FALLBACK_CARDS;
+    let allItems = [];
     let currentFilter = 'ALL';
     let savedIds = JSON.parse(localStorage.getItem('ca_saved') || '[]');
 
@@ -214,6 +338,16 @@
       renderFeed();
     }
 
+    function scrollCard(dir) {
+      const feed = document.getElementById('feed');
+      feed.scrollBy({ top: dir * window.innerHeight, behavior: 'smooth' });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown' || e.key === 'j') scrollCard(1);
+      if (e.key === 'ArrowUp' || e.key === 'k') scrollCard(-1);
+    });
+
     function renderFeed() {
       const feed = document.getElementById('feed');
       const filtered = allItems.filter(item => {
@@ -226,23 +360,30 @@
       });
 
       if (!filtered.length) {
-        feed.innerHTML = `<div class="card"><div class="card-inner" style="justify-content:center;align-items:center;padding:24px;text-align:center;"><p>No cards in this tab yet.</p></div></div>`;
+        feed.innerHTML = `<div class="card"><div class="card-inner" style="justify-content:center;align-items:center;padding:24px;text-align:center;color:#94a3b8;"><p>No cards in this filter yet.</p></div></div>`;
         return;
       }
 
       feed.innerHTML = filtered.map((item, idx) => {
         const isSaved = savedIds.includes(item.id);
         const isStatic = item.type === 'STATIC';
+        const imgTag = item.image_url
+          ? `<img src="${item.image_url}" alt="" loading="lazy" onerror="this.style.display='none'">`
+          : '';
+
         return `
           <div class="card">
             <div class="card-inner">
-              <div class="card-banner ${isStatic ? 'static-mode' : ''}">
-                <div class="badge-row">
-                  <span class="tag">${item.tag}</span>
-                  <span class="date">${item.date}</span>
-                </div>
-                <div style="font-size:12px;color:#e2e8f0;">
-                  ${isStatic ? '📘 STATIC SYLLABUS' : '📰 CURRENT AFFAIRS'} • Swipe up ↑ (${idx + 1}/${filtered.length})
+              <div class="media-header ${isStatic ? 'static-bg' : ''}">
+                ${imgTag}
+                <div class="media-overlay">
+                  <div class="badge-row">
+                    <span class="tag">${item.tag}</span>
+                    <span class="counter-pill">${idx + 1} / ${filtered.length}</span>
+                  </div>
+                  <div style="font-size:11.5px;color:#e2e8f0;font-weight:600;">
+                    ${isStatic ? '📘 STATIC SYLLABUS' : '📰 CURRENT AFFAIRS'} • ${item.date}
+                  </div>
                 </div>
               </div>
               <div class="card-body">
@@ -251,16 +392,17 @@
                   <p class="summary">${item.summary}</p>
                 </div>
                 <div class="quiz-box">
-                  <div class="quiz-q">${item.quizQ}</div>
-                  <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block';this.style.display='none';">Show Prelims Answer</button>
+                  <div class="quiz-label">Prelims Active Recall</div>
+                  <div class="quiz-q">${item.quizQ.replace(/^Prelims Check:\s*/i, '')}</div>
+                  <button class="reveal-btn" onclick="this.nextElementSibling.style.display='block';this.style.display='none';">Tap to Reveal Answer</button>
                   <div class="quiz-ans">${item.quizA}</div>
                 </div>
               </div>
               <div class="card-footer">
-                <span>Source: ${item.source}</span>
+                <span>${item.source}</span>
                 <div class="actions">
                   <button class="icon-btn ${isSaved ? 'saved' : ''}" onclick="toggleSave('${item.id}')">${isSaved ? '★ Saved' : '☆ Save'}</button>
-                  <a href="${item.url}" target="_blank" style="color:#38bdf8;text-decoration:none;font-weight:600;">Read Full ↗</a>
+                  <a class="read-link" href="${item.url}" target="_blank">Full Article ↗</a>
                 </div>
               </div>
             </div>
