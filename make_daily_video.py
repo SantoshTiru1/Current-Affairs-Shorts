@@ -15,7 +15,7 @@ from googleapiclient.http import MediaFileUpload
 IST = timezone(timedelta(hours=5, minutes=30))
 TODAY_STR = datetime.now(IST).strftime("%d %b %Y")
 
-PEXELS_API_KEY = os.environ.get("PEXELS_API_KEY", "")
+PIXABAY_API_KEY = os.environ.get("PIXABAY_API_KEY", "")
 YT_CLIENT_ID = os.environ.get("YT_CLIENT_ID", "")
 YT_CLIENT_SECRET = os.environ.get("YT_CLIENT_SECRET", "")
 YT_REFRESH_TOKEN = os.environ.get("YT_REFRESH_TOKEN", "")
@@ -37,57 +37,84 @@ def get_font(size: int, bold: bool = False):
 
 
 def fetch_realistic_broll(query: str, idx: int) -> tuple[str, bool]:
-    """Downloads a realistic HD stock video clip (or photo fallback) from Pexels."""
-    if not PEXELS_API_KEY:
-        return "", False
+    """Downloads realistic HD stock video/photo via Pixabay API, with keyless Wikimedia Commons fallback."""
+    headers = {"User-Agent": "UPSC-APPSC-Shorts/1.0 (https://github.com/SantoshTiru1/Current-Affairs-Shorts)"}
 
-    headers = {"Authorization": PEXELS_API_KEY}
-    # 1. Try realistic HD stock video first
+    if PIXABAY_API_KEY:
+        # 1. Try realistic HD stock video from Pixabay
+        try:
+            r = requests.get(
+                "https://pixabay.com/api/videos/",
+                params={"key": PIXABAY_API_KEY, "q": query, "per_page": 3, "safesearch": "true"},
+                timeout=15
+            )
+            if r.status_code == 200:
+                hits = r.json().get("hits", [])
+                for hit in hits:
+                    vids = hit.get("videos", {})
+                    chosen = vids.get("medium") or vids.get("small") or vids.get("large")
+                    if chosen and chosen.get("url"):
+                        out_mp4 = os.path.join(WORK_DIR, f"broll_{idx}.mp4")
+                        with requests.get(chosen["url"], stream=True, timeout=30) as vr:
+                            with open(out_mp4, "wb") as f:
+                                for chunk in vr.iter_content(chunk_size=65536):
+                                    f.write(chunk)
+                        if os.path.exists(out_mp4) and os.path.getsize(out_mp4) > 50000:
+                            return out_mp4, True
+        except Exception as e:
+            print(f"Pixabay video error ({query}):", e)
+
+        # 2. Try realistic HD photograph from Pixabay
+        try:
+            r = requests.get(
+                "https://pixabay.com/api/",
+                params={"key": PIXABAY_API_KEY, "q": query, "image_type": "photo", "orientation": "horizontal", "per_page": 3},
+                timeout=15
+            )
+            if r.status_code == 200:
+                hits = r.json().get("hits", [])
+                if hits and hits[0].get("largeImageURL"):
+                    out_jpg = os.path.join(WORK_DIR, f"broll_{idx}.jpg")
+                    img_data = requests.get(hits[0]["largeImageURL"], timeout=20).content
+                    with open(out_jpg, "wb") as f:
+                        f.write(img_data)
+                    if os.path.exists(out_jpg) and os.path.getsize(out_jpg) > 15000:
+                        return out_jpg, False
+        except Exception as e:
+            print(f"Pixabay photo error ({query}):", e)
+
+    # 3. Zero-key fallback: Wikimedia Commons real-world photography (great for Indian Parliament, temples, dams, courts)
     try:
         r = requests.get(
-            "https://api.pexels.com/videos/search",
+            "https://commons.wikimedia.org/w/api.php",
             headers=headers,
-            params={"query": query, "orientation": "landscape", "per_page": 3},
+            params={
+                "action": "query",
+                "generator": "search",
+                "gsrsearch": f"filetype:bitmap {query}",
+                "gsrnamespace": 6,
+                "gsrlimit": 3,
+                "prop": "imageinfo",
+                "iiprop": "url",
+                "iiurlwidth": 1600,
+                "format": "json"
+            },
             timeout=15
         )
         if r.status_code == 200:
-            videos = r.json().get("videos", [])
-            for vid in videos:
-                files = sorted(
-                    [f for f in vid.get("video_files", []) if f.get("width", 0) >= 1280 and f.get("file_type") == "video/mp4"],
-                    key=lambda x: x.get("width", 0)
-                )
-                if files:
-                    vid_url = files[0]["link"]
-                    out_mp4 = os.path.join(WORK_DIR, f"broll_{idx}.mp4")
-                    with requests.get(vid_url, stream=True, timeout=30) as vr:
-                        with open(out_mp4, "wb") as f:
-                            for chunk in vr.iter_content(chunk_size=65536):
-                                f.write(chunk)
-                    if os.path.exists(out_mp4) and os.path.getsize(out_mp4) > 50000:
-                        return out_mp4, True
+            pages = r.json().get("query", {}).get("pages", {})
+            for page in pages.values():
+                info = page.get("imageinfo", [{}])[0]
+                img_url = info.get("thumburl") or info.get("url")
+                if img_url and img_url.lower().endswith((".jpg", ".jpeg", ".png")):
+                    out_jpg = os.path.join(WORK_DIR, f"broll_{idx}.jpg")
+                    img_data = requests.get(img_url, headers=headers, timeout=20).content
+                    with open(out_jpg, "wb") as f:
+                        f.write(img_data)
+                    if os.path.exists(out_jpg) and os.path.getsize(out_jpg) > 15000:
+                        return out_jpg, False
     except Exception as e:
-        print(f"Pexels video error ({query}):", e)
-
-    # 2. Fallback to high-res realistic photograph
-    try:
-        r = requests.get(
-            "https://api.pexels.com/v1/search",
-            headers=headers,
-            params={"query": query, "orientation": "landscape", "per_page": 2},
-            timeout=15
-        )
-        if r.status_code == 200:
-            photos = r.json().get("photos", [])
-            if photos:
-                img_url = photos[0]["src"]["large2x"]
-                out_jpg = os.path.join(WORK_DIR, f"broll_{idx}.jpg")
-                img_data = requests.get(img_url, timeout=20).content
-                with open(out_jpg, "wb") as f:
-                    f.write(img_data)
-                return out_jpg, False
-    except Exception as e:
-        print(f"Pexels photo error ({query}):", e)
+        print(f"Wikimedia fallback error ({query}):", e)
 
     return "", False
 
