@@ -22,6 +22,39 @@ HEADERS = {
 def make_id(text: str) -> str:
     return hashlib.md5(text.encode("utf-8")).hexdigest()[:10]
 
+def fetch_card_image(query: str) -> str:
+    """Fetches a real photograph URL from Wikimedia Commons (zero API key needed) for the card header."""
+    headers = {
+        "User-Agent": "UPSC-APPSC-Shorts/1.0 (https://github.com/SantoshTiru1/Current-Affairs-Shorts)"
+    }
+    try:
+        r = requests.get(
+            "https://commons.wikimedia.org/w/api.php",
+            headers=headers,
+            params={
+                "action": "query",
+                "generator": "search",
+                "gsrsearch": f"filetype:bitmap {query}",
+                "gsrnamespace": 6,
+                "gsrlimit": 3,
+                "prop": "imageinfo",
+                "iiprop": "url",
+                "iiurlwidth": 900,
+                "format": "json"
+            },
+            timeout=10
+        )
+        if r.status_code == 200:
+            pages = r.json().get("query", {}).get("pages", {})
+            for page in sorted(pages.values(), key=lambda x: x.get("index", 99)):
+                info = page.get("imageinfo", [{}])[0]
+                url = info.get("thumburl") or info.get("url", "")
+                if url.lower().endswith((".jpg", ".jpeg", ".png")):
+                    return url
+    except Exception:
+        pass
+    return ""
+
 
 def fetch_drishti_ias(limit=5):
     items = []
