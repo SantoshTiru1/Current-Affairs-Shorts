@@ -112,8 +112,10 @@ def fetch_pib_and_appsc(limit=6):
 
 def call_groq_json(prompt: str):
     if not GROQ_API_KEY:
+        print("ERROR: GROQ_API_KEY is empty! Check Repo Settings -> Secrets -> Actions.")
         return None
-    for model in ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"]:
+    # Active Groq production models in 2026 (llama-3.3-70b-versatile was retired on free tier)
+    for model in ["llama-3.1-8b-instant", "openai/gpt-oss-120b"]:
         try:
             resp = requests.post(
                 "https://api.groq.com/openai/v1/chat/completions",
@@ -134,10 +136,14 @@ def call_groq_json(prompt: str):
             )
             if resp.status_code == 200:
                 return json.loads(resp.json()["choices"][0]["message"]["content"])
+            else:
+                print(f"Groq {model} HTTP {resp.status_code}: {resp.text[:300]}")
         except Exception as e:
-            print(f"Groq {model} error:", e)
+            print(f"Groq {model} exception:", e)
             time.sleep(1)
     return None
+
+
 
 
 def summarize_current_affairs(raw_items):
@@ -281,6 +287,8 @@ def load_notebook_csv_cards():
     return cards
 
 
+
+
 def main():
     os.makedirs("data", exist_ok=True)
     os.makedirs("notebook_exports", exist_ok=True)
@@ -291,6 +299,8 @@ def main():
         + fetch_vision_ias(5)
         + fetch_pib_and_appsc(6)
     )
+    print(f"Fetched {len(raw_ca)} raw CA items.")
+
     ca_cards = summarize_current_affairs(raw_ca)
     static_cards = generate_daily_static_cards(8)
     notebook_cards = load_notebook_csv_cards()
@@ -308,16 +318,35 @@ def main():
             combined.append(all_static[st_idx])
             st_idx += 1
 
-    out_file = "data/daily_feed.json"
-    if combined:
-        with open(out_file, "w", encoding="utf-8") as f:
-            json.dump(combined, f, indent=2, ensure_ascii=False)
-        print(f"Saved {len(combined)} cards ({len(ca_cards)} CA + {len(all_static)} Static).")
+    # Fallback to raw scraped items if Groq returns 0 cards so daily_feed.json is never empty
+    if not combined and raw_ca:
+        print("AI returned 0 cards; falling back to raw scraped items.")
+        for item in raw_ca[:10]:
+            combined.append({
+                "id": "raw-" + make_id(item["title"]),
+                "type": "CA",
+                "category": item.get("hint", "UPSC"),
+                "tag": f"{item['source']} • Daily Brief",
+                "date": TODAY_STR,
+                "headline": item["title"][:100],
+                "summary": (item["raw"] or item["title"])[:380],
+                "visual_query": "india government building",
+                "source": item["source"],
+                "url": item["url"],
+                "quizQ": "Prelims Check: Note the constitutional, statutory, or scheme context of this update.",
+                "quizA": "Tap 'Read Full' to review the complete source article."
+            })
 
+    out_file = "data/daily_feed.json"
+    with open(out_file, "w", encoding="utf-8") as f:
+        json.dump(combined, f, indent=2, ensure_ascii=False)
+    print(f"Saved {len(combined)} cards ({len(ca_cards)} AI CA + {len(all_static)} Static) to {out_file}.")
+
+    if combined:
         # Update rolling 60-day archive for RAG chatbot
         archive_file = "data/archive_feed.json"
         existing_archive = []
-        if os.path.exists(archive_file):
+        if os.path.exists(archive_file) and os.path.getsize(archive_file) > 5:
             try:
                 with open(archive_file, "r", encoding="utf-8") as f:
                     existing_archive = json.load(f)
@@ -329,8 +358,6 @@ def main():
         merged_archive = merged_archive[:1200]
         with open(archive_file, "w", encoding="utf-8") as f:
             json.dump(merged_archive, f, indent=2, ensure_ascii=False)
-    else:
-        print("No new cards generated; keeping existing feed.")
 
 
 if __name__ == "__main__":
