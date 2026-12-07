@@ -290,40 +290,23 @@ def upload_to_youtube(video_path: str, cards: list):
     print("Uploaded YouTube Video ID:", response.get("id"))
 
 
+
 def main():
     os.makedirs(WORK_DIR, exist_ok=True)
-    if not os.path.exists("data/daily_feed.json"):
-        print("data/daily_feed.json missing; run generate_feed.py first.")
+    if not os.path.exists("data/daily_feed.json") or os.path.getsize("data/daily_feed.json") < 10:
+        print("data/daily_feed.json has no cards yet; skipping video build.")
         return
 
-    with open("data/daily_feed.json", "r", encoding="utf-8") as f:
-        all_cards = json.load(f)
+    try:
+        with open("data/daily_feed.json", "r", encoding="utf-8") as f:
+            all_cards = json.load(f)
+    except json.JSONDecodeError as e:
+        print("Invalid JSON in data/daily_feed.json:", e)
+        return
 
-    # Select top 5 Current Affairs + 2 Static cards (~3.5-4 min daily video)
-    ca_sel = [c for c in all_cards if c.get("type") == "CA"][:5]
-    st_sel = [c for c in all_cards if c.get("type") == "STATIC"][:2]
-    selected = ca_sel + st_sel
-    if not selected:
-        selected = all_cards[:6]
-
-    segments = []
-    for idx, card in enumerate(selected, start=1):
-        print(f"Building segment {idx}/{len(selected)}: {card.get('headline', '')}")
-        seg = build_segment_video(card, idx, len(selected))
-        segments.append(seg)
-
-    concat_list = os.path.join(WORK_DIR, "concat.txt")
-    with open(concat_list, "w", encoding="utf-8") as f:
-        for seg in segments:
-            f.write(f"file '{os.path.abspath(seg)}'\n")
-
-    subprocess.run([
-        "ffmpeg", "-y", "-f", "concat", "-safe", "0",
-        "-i", concat_list, "-c", "copy", OUTPUT_VIDEO
-    ], check=True)
-    print("Rendered daily video:", OUTPUT_VIDEO)
-
-    upload_to_youtube(OUTPUT_VIDEO, selected)
+    if not isinstance(all_cards, list) or not all_cards:
+        print("No cards available to render; skipping video build.")
+        return
 
 
 if __name__ == "__main__":
