@@ -115,10 +115,11 @@ def parse_article_blocks(filepath: str) -> list[dict]:
         lines = [l.strip() for l in block.splitlines() if l.strip()]
         first_line = lines[0]
         card_type = "STATIC" if "[STATIC]" in first_line.upper() else "CA"
-
-        cat_match = re.search(r"\[(POLITY|HISTORY|GEOGRAPHY|ECONOMICS|S&T|APPSC|UPSC)\]", first_line, re.I)
-        category = cat_match.group(1).upper() if cat_match else ("STATIC" if card_type == "STATIC" else "CA")
-
+        cat_match = re.search(r"\[(CURRENT_AFFAIRS|CA|POLITY|HISTORY|GEOGRAPHY|ECONOMICS|S&T|APPSC|UPSC)\]", first_line, re.I)
+        raw_cat = cat_match.group(1).upper() if cat_match else "CURRENT_AFFAIRS"
+        category = "CURRENT_AFFAIRS" if raw_cat in ("CA", "CURRENT_AFFAIRS") else raw_cat
+        card_type = "CA" if category == "CURRENT_AFFAIRS" else "STATIC"
+        
         clean_title = re.sub(r"\[[^\]]+\]", "", first_line).strip()
         body = " ".join(lines[1:]).strip() if len(lines) > 1 else clean_title
         parsed.append({
