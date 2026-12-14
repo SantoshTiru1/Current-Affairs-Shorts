@@ -243,28 +243,29 @@ def process_dated_file(filepath: str, cache: dict) -> list[dict]:
              for idx, b in uncached]
         )
 
-        prompt = f"""
-Convert these {len(uncached)} articles dated {date_label} into Inshorts-style UPSC/APPSC swipe cards.
-CRITICAL WORD-COUNT & QUALITY RULES:
-- "summary_80_words" MUST be strictly 75 to 82 words (4 dense, complete factual sentences).
-- Sentence 1: Core policy, ruling, event, or static concept + exact body/Ministry/ruler.
-- Sentence 2: Specific numbers, percentages, constitutional Articles, Acts, or dates.
-- Sentence 3: Operational mechanism, geographical/economic impact, or key provisions.
-- Sentence 4: Historical milestone or exam-relevant static connection.
-- Keep the assigned Category unless Category is unlabelled, in which case choose one of: CURRENT_AFFAIRS, APPSC, POLITY, HISTORY, GEOGRAPHY, ECONOMICS, S&T.
 
-Return valid JSON:
+        prompt = f"""
+Convert these {len(uncached)} articles dated {date_label} into Inshorts-style UPSC CSE & APPSC Group-1 swipe cards.
+
+CRITICAL RULES:
+1. "summary_80_words": Strictly 75 to 82 words (4 dense, complete factual sentences packed with exact Articles, Acts, numbers, schemes, and historical/geographical facts).
+2. "quizQ" & "quizOptions": Write 1 sharp, self-contained UPSC/APPSC Prelims MCQ strictly testing a SPECIFIC fact, Article, Act, year, or provision explicitly mentioned in THAT article (never write generic filler questions). Include 4 concise options (A, B, C, D).
+3. "quizA": State the exact correct option letter + 1-sentence factual explanation grounded in the article.
+4. Keep the assigned Category unless unlabelled, in which case choose one of: CURRENT_AFFAIRS, APPSC, POLITY, HISTORY, GEOGRAPHY, ECONOMICS, S&T.
+
+Return ONLY valid JSON:
 {{
   "cards": [
     {{
       "index": 1,
-      "category": "CURRENT_AFFAIRS" or "APPSC" or "POLITY" or "HISTORY" or "GEOGRAPHY" or "ECONOMICS" or "S&T",
-      "tag": "e.g. GS-II • Polity or Static • History",
+      "category": "POLITY",
+      "tag": "Static • Polity",
       "headline": "Sharp 8-12 word factual headline",
       "summary_80_words": "75-82 word Inshorts-style factual summary",
       "visual_query": "2-3 word concrete Wikimedia photo search query",
-      "quizQ": "1 sharp Prelims question testing a fact, Article, or provision from this article",
-      "quizA": "Answer: exact answer + brief explanation"
+      "quizQ": "Specific Prelims question based strictly on this article's facts",
+      "quizOptions": ["A) ...", "B) ...", "C) ...", "D) ..."],
+      "quizA": "Correct: B) ... — brief factual explanation."
     }}
   ]
 }}
@@ -283,6 +284,10 @@ Articles:
             card_type = "CA" if cat == "CURRENT_AFFAIRS" else "STATIC"
             vq = ai.get("visual_query") or "Parliament of India"
 
+            # Build context-grounded fallback question from the first factual sentence if AI ever rate-limits
+            sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", b["raw_body"]) if len(s.strip()) > 30]
+            fact_cue = sentences[0] if sentences else b["raw_title"]
+
             cache_key = f"{date_label}:{b['content_hash']}"
             cache[cache_key] = {
                 "id": f"{date_label.lower()}-{b['content_hash']}",
@@ -297,8 +302,9 @@ Articles:
                 "image_url": fetch_card_image(vq),
                 "source": f"Daily Brief ({date_label})",
                 "url": f"https://github.com/SantoshTiru1/Current-Affairs-Shorts/blob/main/articles/{os.path.basename(filepath)}",
-                "quizQ": ai.get("quizQ") or f"Prelims Check ({date_label}): Identify the core Article, Act, or institution.",
-                "quizA": ai.get("quizA") or f"Full Context: {b['raw_body'][:300]}"
+                "quizQ": ai.get("quizQ") or f"With reference to {b['raw_title']}, verify the key constitutional/statutory provision.",
+                "quizOptions": ai.get("quizOptions") or [],
+                "quizA": ai.get("quizA") or f"Key Fact: {fact_cue[:240]}"
             }
 
     return [cache[f"{date_label}:{b['content_hash']}"] for b in blocks]
