@@ -4,14 +4,12 @@ import time
 import textwrap
 import subprocess
 import traceback
-import requests
 from gtts import gTTS
 from PIL import Image, ImageDraw, ImageFont
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
-PIXABAY_API_KEY = os.environ.get("PIXABAY_API_KEY", "")
 YT_CLIENT_ID = os.environ.get("YT_CLIENT_ID", "")
 YT_CLIENT_SECRET = os.environ.get("YT_CLIENT_SECRET", "")
 YT_REFRESH_TOKEN = os.environ.get("YT_REFRESH_TOKEN", "")
@@ -19,101 +17,71 @@ YT_REFRESH_TOKEN = os.environ.get("YT_REFRESH_TOKEN", "")
 WORK_DIR = "video_tmp"
 OUT_VIDEO = "daily_briefing.mp4"
 
-
-def fetch_visual(query: str, idx: int) -> tuple[str, bool]:
-    """Downloads realistic HD video/photo via Pixabay, with zero-key Wikimedia Commons fallback."""
-    headers = {"User-Agent": "UPSC-APPSC-Shorts/1.0 (https://github.com/SantoshTiru1/Current-Affairs-Shorts)"}
-
-    if PIXABAY_API_KEY:
-        try:
-            r = requests.get(
-                "https://pixabay.com/api/videos/",
-                params={"key": PIXABAY_API_KEY, "q": query, "per_page": 3, "safesearch": "true"},
-                timeout=15
-            )
-            if r.status_code == 200:
-                for hit in r.json().get("hits", []):
-                    vids = hit.get("videos", {})
-                    chosen = vids.get("medium") or vids.get("small")
-                    if chosen and chosen.get("url"):
-                        out_mp4 = os.path.join(WORK_DIR, f"broll_{idx}.mp4")
-                        with requests.get(chosen["url"], stream=True, timeout=30) as vr:
-                            with open(out_mp4, "wb") as f:
-                                for chunk in vr.iter_content(65536):
-                                    f.write(chunk)
-                        if os.path.exists(out_mp4) and os.path.getsize(out_mp4) > 50000:
-                            return out_mp4, True
-        except Exception as e:
-            print(f"Pixabay video skipped ({query}):", e)
-
-    try:
-        r = requests.get(
-            "https://commons.wikimedia.org/w/api.php",
-            headers=headers,
-            params={
-                "action": "query",
-                "generator": "search",
-                "gsrsearch": f"filetype:bitmap {query}",
-                "gsrnamespace": 6,
-                "gsrlimit": 3,
-                "prop": "imageinfo",
-                "iiprop": "url",
-                "iiurlwidth": 1600,
-                "format": "json"
-            },
-            timeout=15
-        )
-        if r.status_code == 200:
-            pages = r.json().get("query", {}).get("pages", {})
-            for page in sorted(pages.values(), key=lambda x: x.get("index", 99)):
-                info = page.get("imageinfo", [{}])[0]
-                img_url = info.get("thumburl") or info.get("url", "")
-                if img_url.lower().endswith((".jpg", ".jpeg", ".png")):
-                    out_jpg = os.path.join(WORK_DIR, f"broll_{idx}.jpg")
-                    data = requests.get(img_url, headers=headers, timeout=20).content
-                    with open(out_jpg, "wb") as f:
-                        f.write(data)
-                    if os.path.exists(out_jpg) and os.path.getsize(out_jpg) > 15000:
-                        return out_jpg, False
-    except Exception as e:
-        print(f"Wikimedia skipped ({query}):", e)
-
-    return "", False
+CATEGORY_ACCENTS = {
+    "CURRENT_AFFAIRS": (56, 189, 248),   # Sky Blue
+    "POLITY": (99, 102, 241),            # Indigo
+    "HISTORY": (245, 158, 11),           # Amber
+    "GEOGRAPHY": (16, 185, 129),         # Emerald
+    "ECONOMICS": (34, 197, 94),          # Green
+    "S&T": (168, 85, 247),               # Purple
+    "APPSC": (244, 63, 94)               # Rose
+}
 
 
-def make_overlay_png(card: dict, idx: int, total: int) -> str:
-    """Creates a transparent 1920x1080 lower-third newsroom card overlay."""
+def make_clean_slide_png(card: dict, idx: int, total: int) -> str:
+    """Creates a clean, generic 1920x1080 broadcast study slide without irrelevant stock photos."""
     w, h = 1920, 1080
-    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    img = Image.new("RGB", (w, h), (9, 13, 22))
     draw = ImageDraw.Draw(img)
 
-    font_path = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-    reg_path = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
-    f_tag = ImageFont.truetype(font_path, 28)
-    f_head = ImageFont.truetype(font_path, 42)
-    f_body = ImageFont.truetype(reg_path, 30)
+    # Subtle geometric broadcast grid background
+    for gx in range(0, w, 80):
+        draw.line([(gx, 0), (gx, h)], fill=(15, 23, 40), width=1)
+    for gy in range(0, h, 80):
+        draw.line([(0, gy), (w, gy)], fill=(15, 23, 40), width=1)
 
-    draw.rounded_rectangle([60, 50, 620, 112], radius=14, fill=(9, 13, 22, 225), outline=(56, 189, 248, 255), width=2)
-    draw.text((84, 65), f"{card.get('tag', 'UPSC BRIEF')[:32]}  ({idx}/{total})", font=f_tag, fill=(56, 189, 248, 255))
+    cat = (card.get("category") or "CURRENT_AFFAIRS").upper()
+    accent = CATEGORY_ACCENTS.get(cat, (56, 189, 248))
 
-    draw.rounded_rectangle([60, 680, 1860, 1020], radius=24, fill=(9, 13, 22, 235), outline=(39, 51, 73, 255), width=2)
-    headline = textwrap.shorten(card.get("headline", ""), width=78, placeholder="...")
-    draw.text((95, 705), headline, font=f_head, fill=(255, 255, 255, 255))
+    font_bold = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+    font_reg = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+    f_channel = ImageFont.truetype(font_bold, 26)
+    f_tag = ImageFont.truetype(font_bold, 28)
+    f_head = ImageFont.truetype(font_bold, 48)
+    f_body = ImageFont.truetype(font_reg, 35)
+    f_foot = ImageFont.truetype(font_reg, 25)
 
-    wrapped = textwrap.fill(card.get("summary", ""), width=98)
-    lines = wrapped.splitlines()[:4]
-    draw.multiline_text((95, 770), "\n".join(lines), font=f_body, fill=(203, 213, 225, 255), spacing=10)
+    # Main centered study card panel
+    draw.rounded_rectangle([100, 90, 1820, 990], radius=30, fill=(17, 24, 39), outline=(39, 51, 73), width=3)
+    # Left category accent stripe
+    draw.rounded_rectangle([100, 90, 118, 990], radius=8, fill=accent)
 
-    out_png = os.path.join(WORK_DIR, f"overlay_{idx}.png")
+    # Top metadata bar
+    draw.text((165, 140), f"{card.get('tag', cat).upper()}", font=f_tag, fill=accent)
+    counter_txt = f"CARD {idx} OF {total}  •  @CurrentAffairsDailyPSC"
+    draw.text((1260, 142), counter_txt, font=f_channel, fill=(148, 163, 184))
+    draw.line([(165, 198), (1755, 198)], fill=(39, 51, 73), width=2)
+
+    # Headline
+    head_lines = textwrap.fill(card.get("headline", ""), width=56).splitlines()[:2]
+    draw.multiline_text((165, 235), "\n".join(head_lines), font=f_head, fill=(255, 255, 255), spacing=14)
+
+    # 80-word crisp summary
+    body_y = 260 + len(head_lines) * 66
+    body_lines = textwrap.fill(card.get("summary", ""), width=84).splitlines()[:8]
+    draw.multiline_text((165, body_y), "\n".join(body_lines), font=f_body, fill=(226, 232, 240), spacing=16)
+
+    # Footer bar
+    draw.line([(165, 905), (1755, 905)], fill=(39, 51, 73), width=2)
+    draw.text((165, 930), f"Date: {card.get('date', '')}   |   80-Word UPSC & APPSC Revision Capsule", font=f_foot, fill=(148, 163, 184))
+
+    out_png = os.path.join(WORK_DIR, f"slide_{idx}.png")
     img.save(out_png)
     return out_png
 
 
 def generate_tts(text: str, out_mp3: str):
-    """Generates narration with edge-tts first, falling back to Indian-English gTTS or offline espeak-ng."""
     clean_text = " ".join(text.replace("–", "-").replace("—", "-").split())
-
-    # 1. Try edge-tts across two Indian English voices
     for voice in ("en-IN-PrabhatNeural", "en-IN-NeerjaNeural"):
         try:
             subprocess.run(
@@ -127,7 +95,6 @@ def generate_tts(text: str, out_mp3: str):
         except Exception:
             time.sleep(0.5)
 
-    # 2. Reliable fallback: gTTS (Indian English TLD 'co.in')
     try:
         tts = gTTS(text=clean_text, lang="en", tld="co.in", slow=False)
         tts.save(out_mp3)
@@ -136,7 +103,6 @@ def generate_tts(text: str, out_mp3: str):
     except Exception as e:
         print("gTTS fallback error:", e)
 
-    # 3. Last-resort offline fallback: espeak-ng + ffmpeg
     wav_tmp = out_mp3 + ".wav"
     subprocess.run(["espeak-ng", "-s", "155", "-w", wav_tmp, clean_text], check=True)
     subprocess.run(["ffmpeg", "-y", "-i", wav_tmp, "-c:a", "libmp3lame", out_mp3], check=True)
@@ -156,77 +122,56 @@ def render_segment(card: dict, idx: int, total: int) -> str:
     generate_tts(narration, mp3_path)
     dur = get_audio_duration(mp3_path) + 0.6
 
-    media_path, is_video = fetch_visual(card.get("visual_query", "Parliament of India"), idx)
-    overlay_png = make_overlay_png(card, idx, total)
+    slide_png = make_clean_slide_png(card, idx, total)
     seg_mp4 = os.path.join(WORK_DIR, f"seg_{idx}.mp4")
 
-    if media_path and is_video:
-        cmd = [
-            "ffmpeg", "-y", "-stream_loop", "-1", "-i", media_path,
-            "-i", overlay_png, "-i", mp3_path,
-            "-filter_complex", "[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,setsar=1[bg];[bg][1:v]overlay=0:0[v]",
-            "-map", "[v]", "-map", "2:a", "-t", f"{dur:.2f}",
-            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", seg_mp4
-        ]
-    elif media_path:
-        cmd = [
-            "ffmpeg", "-y", "-loop", "1", "-i", media_path,
-            "-i", overlay_png, "-i", mp3_path,
-            "-filter_complex", "[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,setsar=1[bg];[bg][1:v]overlay=0:0[v]",
-            "-map", "[v]", "-map", "2:a", "-t", f"{dur:.2f}",
-            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", seg_mp4
-        ]
-    else:
-        cmd = [
-            "ffmpeg", "-y", "-f", "lavfi", "-i", "color=c=0x090d16:s=1920x1080:r=25",
-            "-i", overlay_png, "-i", mp3_path,
-            "-filter_complex", "[0:v][1:v]overlay=0:0[v]",
-            "-map", "[v]", "-map", "2:a", "-t", f"{dur:.2f}",
-            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", seg_mp4
-        ]
-
+    # Gentle broadcast zoom motion on the clean study slide (no stock photos)
+    cmd = [
+        "ffmpeg", "-y", "-loop", "1", "-i", slide_png, "-i", mp3_path,
+        "-vf", "scale=2016:1134,zoompan=z='min(zoom+0.0004,1.04)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1920x1080:fps=25",
+        "-t", f"{dur:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", seg_mp4
+    ]
     subprocess.run(cmd, check=True)
     return seg_mp4
 
 
 def render_quiz_segments(cards: list[dict]) -> list[str]:
-    """Generates an interactive Prelims Quiz Round (Question + Options + 4.5s Think Pause -> Answer Reveal) for YouTube."""
+    """Renders Gemini-generated UPSC/APPSC Prelims MCQs at the end of the video."""
     quiz_cards = [c for c in cards if c.get("quizQ")][:5]
     if not quiz_cards:
         return []
 
     font_bold = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
     font_reg = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
-    f_badge = ImageFont.truetype(font_bold, 32)
-    f_q = ImageFont.truetype(font_bold, 36)
-    f_opt = ImageFont.truetype(font_reg, 29)
-    f_ans = ImageFont.truetype(font_bold, 34)
+    f_badge = ImageFont.truetype(font_bold, 30)
+    f_q = ImageFont.truetype(font_bold, 33)
+    f_opt = ImageFont.truetype(font_reg, 28)
+    f_ans = ImageFont.truetype(font_bold, 33)
 
     segs = []
     for q_idx, c in enumerate(quiz_cards, start=1):
-        opts = [textwrap.shorten(o, width=88, placeholder="...") for o in (c.get("quizOptions") or [])[:4]]
+        opts = [textwrap.shorten(o, width=92, placeholder="...") for o in (c.get("quizOptions") or [])[:4]]
         opts_text = "\n".join(opts)
 
-        # Slide A: Question + Options + Think Pause
         q_png = os.path.join(WORK_DIR, f"quiz_q_{q_idx}.png")
         img = Image.new("RGB", (1920, 1080), (9, 13, 22))
         d = ImageDraw.Draw(img)
         d.rounded_rectangle([80, 70, 1840, 1010], radius=28, fill=(19, 26, 41), outline=(250, 204, 21), width=4)
         d.text(
-            (130, 115),
-            f"PRELIMS RAPID QUIZ  ({q_idx}/{len(quiz_cards)})  •  {c.get('category', 'GS')}",
+            (130, 110),
+            f"PRELIMS PRACTICE QUIZ  ({q_idx}/{len(quiz_cards)})  •  {c.get('category', 'GS')}",
             font=f_badge,
             fill=(250, 204, 21)
         )
-        q_wrapped = "\n".join(textwrap.fill(c["quizQ"], width=70).splitlines()[:5])
-        d.multiline_text((130, 195), q_wrapped, font=f_q, fill=(255, 255, 255), spacing=12)
+        q_wrapped = "\n".join(textwrap.fill(c["quizQ"], width=76).splitlines()[:7])
+        d.multiline_text((130, 180), q_wrapped, font=f_q, fill=(255, 255, 255), spacing=10)
         if opts_text:
-            d.multiline_text((130, 490), opts_text, font=f_opt, fill=(203, 213, 225), spacing=16)
-        d.text((130, 915), "Pause & comment your answer before the reveal...", font=f_opt, fill=(56, 189, 248))
+            d.multiline_text((130, 560), opts_text, font=f_opt, fill=(203, 213, 225), spacing=14)
+        d.text((130, 925), "Pause & comment your answer before the reveal...", font=f_opt, fill=(56, 189, 248))
         img.save(q_png)
 
         q_mp3 = os.path.join(WORK_DIR, f"quiz_q_{q_idx}.mp3")
-        spoken_q = f"Prelims Quiz Question {q_idx}. {c['quizQ']}. " + ". ".join(opts)
+        spoken_q = f"Prelims Question {q_idx}. {c['quizQ']}. " + ". ".join(opts)
         generate_tts(spoken_q, q_mp3)
         q_dur = get_audio_duration(q_mp3) + 4.5
 
@@ -237,22 +182,21 @@ def render_quiz_segments(cards: list[dict]) -> list[str]:
         ], check=True)
         segs.append(q_mp4)
 
-        # Slide B: Answer Reveal + Explanation
         a_png = os.path.join(WORK_DIR, f"quiz_a_{q_idx}.png")
         img_a = Image.new("RGB", (1920, 1080), (9, 13, 22))
         da = ImageDraw.Draw(img_a)
         da.rounded_rectangle([80, 70, 1840, 1010], radius=28, fill=(15, 35, 28), outline=(74, 222, 128), width=4)
-        da.text((130, 115), f"ANSWER REVEAL  ({q_idx}/{len(quiz_cards)})", font=f_badge, fill=(74, 222, 128))
+        da.text((130, 115), f"ANSWER & EXPLANATION  ({q_idx}/{len(quiz_cards)})", font=f_badge, fill=(74, 222, 128))
         da.multiline_text(
-            (130, 205),
-            "\n".join(textwrap.fill(c["quizQ"], width=74).splitlines()[:4]),
+            (130, 200),
+            "\n".join(textwrap.fill(c["quizQ"], width=78).splitlines()[:5]),
             font=f_opt,
             fill=(203, 213, 225),
             spacing=10
         )
         da.multiline_text(
-            (130, 440),
-            "\n".join(textwrap.fill(c.get("quizA", ""), width=64).splitlines()[:7]),
+            (130, 480),
+            "\n".join(textwrap.fill(c.get("quizA", ""), width=66).splitlines()[:7]),
             font=f_ans,
             fill=(74, 222, 128),
             spacing=14
@@ -288,8 +232,8 @@ def upload_to_youtube(video_path: str, date_str: str, cards: list[dict]):
     youtube = build("youtube", "v3", credentials=creds)
 
     topics = "\n".join([f"• {c.get('headline', '')}" for c in cards[:10]])
-    quiz_lines = "\n".join(
-        [f"Q{i}. {c['quizQ']}\n   {' | '.join(c.get('quizOptions', []))}"
+    quiz_lines = "\n\n".join(
+        [f"Q{i}. {c['quizQ']}\n" + "\n".join(c.get("quizOptions", []))
          for i, c in enumerate(cards[:5], 1) if c.get("quizQ")]
     )
     body = {
@@ -298,7 +242,7 @@ def upload_to_youtube(video_path: str, date_str: str, cards: list[dict]):
             "description": (
                 f"80-word crisp UPSC CSE & APPSC Group-1 daily revision briefing for {date_str}:\n\n"
                 f"{topics}\n\n"
-                f"PRELIMS RAPID QUIZ (Comment your answers below!):\n{quiz_lines}\n\n"
+                f"PRELIMS PRACTICE QUIZ (Comment your answers below!):\n\n{quiz_lines}\n\n"
                 f"Swipe Cards App: https://santoshtiru1.github.io/Current-Affairs-Shorts/"
             ),
             "tags": ["UPSC", "APPSC", "Current Affairs", "UPSC 2026", "APPSC Group 1", "Prelims Quiz", "Polity", "Economy"],
@@ -331,10 +275,10 @@ def main():
     segments = []
 
     for idx, card in enumerate(cards, start=1):
-        print(f"Rendering segment {idx}/{len(cards)}: {card.get('headline', '')[:50]}...")
+        print(f"Rendering slide {idx}/{len(cards)}: {card.get('headline', '')[:50]}...")
         segments.append(render_segment(card, idx, len(cards)))
 
-    print("Rendering Interactive Prelims Quiz Round...")
+    print("Rendering Gemini Prelims Quiz Round...")
     segments.extend(render_quiz_segments(cards))
 
     concat_txt = os.path.join(WORK_DIR, "concat.txt")
