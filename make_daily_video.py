@@ -1,47 +1,28 @@
 import os
 import json
-import asyncio
 import textwrap
 import subprocess
+import traceback
 import requests
-import edge_tts
 from PIL import Image, ImageDraw, ImageFont
-from datetime import datetime, timezone, timedelta
-
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
-
-IST = timezone(timedelta(hours=5, minutes=30))
-TODAY_STR = datetime.now(IST).strftime("%d %b %Y")
 
 PIXABAY_API_KEY = os.environ.get("PIXABAY_API_KEY", "")
 YT_CLIENT_ID = os.environ.get("YT_CLIENT_ID", "")
 YT_CLIENT_SECRET = os.environ.get("YT_CLIENT_SECRET", "")
 YT_REFRESH_TOKEN = os.environ.get("YT_REFRESH_TOKEN", "")
 
-W, H = 1920, 1080
-WORK_DIR = "video_build"
-OUTPUT_VIDEO = "video_build/daily_upsc_appsc.mp4"
+WORK_DIR = "video_tmp"
+OUT_VIDEO = "daily_briefing.mp4"
 
 
-def get_font(size: int, bold: bool = False):
-    candidates = [
-        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-        "C:/Windows/Fonts/arialbd.ttf" if bold else "C:/Windows/Fonts/arial.ttf",
-    ]
-    for path in candidates:
-        if os.path.exists(path):
-            return ImageFont.truetype(path, size)
-    return ImageFont.load_default()
-
-
-def fetch_realistic_broll(query: str, idx: int) -> tuple[str, bool]:
-    """Downloads realistic HD stock video/photo via Pixabay API, with keyless Wikimedia Commons fallback."""
+def fetch_visual(query: str, idx: int) -> tuple[str, bool]:
+    """Downloads realistic HD video/photo via Pixabay, with zero-key Wikimedia Commons fallback."""
     headers = {"User-Agent": "UPSC-APPSC-Shorts/1.0 (https://github.com/SantoshTiru1/Current-Affairs-Shorts)"}
 
     if PIXABAY_API_KEY:
-        # 1. Try realistic HD stock video from Pixabay
         try:
             r = requests.get(
                 "https://pixabay.com/api/videos/",
@@ -49,41 +30,21 @@ def fetch_realistic_broll(query: str, idx: int) -> tuple[str, bool]:
                 timeout=15
             )
             if r.status_code == 200:
-                hits = r.json().get("hits", [])
-                for hit in hits:
+                for hit in r.json().get("hits", []):
                     vids = hit.get("videos", {})
-                    chosen = vids.get("medium") or vids.get("small") or vids.get("large")
+                    chosen = vids.get("medium") or vids.get("small")
                     if chosen and chosen.get("url"):
                         out_mp4 = os.path.join(WORK_DIR, f"broll_{idx}.mp4")
                         with requests.get(chosen["url"], stream=True, timeout=30) as vr:
                             with open(out_mp4, "wb") as f:
-                                for chunk in vr.iter_content(chunk_size=65536):
+                                for chunk in vr.iter_content(65536):
                                     f.write(chunk)
                         if os.path.exists(out_mp4) and os.path.getsize(out_mp4) > 50000:
                             return out_mp4, True
         except Exception as e:
-            print(f"Pixabay video error ({query}):", e)
+            print(f"Pixabay video skipped ({query}):", e)
 
-        # 2. Try realistic HD photograph from Pixabay
-        try:
-            r = requests.get(
-                "https://pixabay.com/api/",
-                params={"key": PIXABAY_API_KEY, "q": query, "image_type": "photo", "orientation": "horizontal", "per_page": 3},
-                timeout=15
-            )
-            if r.status_code == 200:
-                hits = r.json().get("hits", [])
-                if hits and hits[0].get("largeImageURL"):
-                    out_jpg = os.path.join(WORK_DIR, f"broll_{idx}.jpg")
-                    img_data = requests.get(hits[0]["largeImageURL"], timeout=20).content
-                    with open(out_jpg, "wb") as f:
-                        f.write(img_data)
-                    if os.path.exists(out_jpg) and os.path.getsize(out_jpg) > 15000:
-                        return out_jpg, False
-        except Exception as e:
-            print(f"Pixabay photo error ({query}):", e)
-
-    # 3. Zero-key fallback: Wikimedia Commons real-world photography (great for Indian Parliament, temples, dams, courts)
+    # Keyless Wikimedia Commons photo fallback
     try:
         r = requests.get(
             "https://commons.wikimedia.org/w/api.php",
@@ -103,154 +64,109 @@ def fetch_realistic_broll(query: str, idx: int) -> tuple[str, bool]:
         )
         if r.status_code == 200:
             pages = r.json().get("query", {}).get("pages", {})
-            for page in pages.values():
+            for page in sorted(pages.values(), key=lambda x: x.get("index", 99)):
                 info = page.get("imageinfo", [{}])[0]
-                img_url = info.get("thumburl") or info.get("url")
-                if img_url and img_url.lower().endswith((".jpg", ".jpeg", ".png")):
+                img_url = info.get("thumburl") or info.get("url", "")
+                if img_url.lower().endswith((".jpg", ".jpeg", ".png")):
                     out_jpg = os.path.join(WORK_DIR, f"broll_{idx}.jpg")
-                    img_data = requests.get(img_url, headers=headers, timeout=20).content
+                    data = requests.get(img_url, headers=headers, timeout=20).content
                     with open(out_jpg, "wb") as f:
-                        f.write(img_data)
+                        f.write(data)
                     if os.path.exists(out_jpg) and os.path.getsize(out_jpg) > 15000:
                         return out_jpg, False
     except Exception as e:
-        print(f"Wikimedia fallback error ({query}):", e)
+        print(f"Wikimedia skipped ({query}):", e)
 
     return "", False
 
 
-def create_newsroom_overlay(card: dict, idx: int, total: int) -> str:
-    """Creates a transparent 1920x1080 PNG broadcast lower-third & topic badge overlay."""
-    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(overlay)
+def make_overlay_png(card: dict, idx: int, total: int) -> str:
+    """Creates a transparent 1920x1080 lower-third newsroom card overlay."""
+    w, h = 1920, 1080
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(img)
 
-    is_static = card.get("type") == "STATIC"
-    accent = (16, 185, 129, 255) if is_static else (14, 165, 233, 255)
+    font_path = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+    reg_path = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+    f_tag = ImageFont.truetype(font_path, 28)
+    f_head = ImageFont.truetype(font_path, 42)
+    f_body = ImageFont.truetype(reg_path, 30)
 
-    # Top-left broadcast live pill
-    draw.rounded_rectangle([60, 50, 560, 112], radius=12, fill=(15, 23, 42, 220))
-    draw.rectangle([60, 50, 74, 112], fill=accent)
-    mode_label = "STATIC SYLLABUS CAPSULE" if is_static else "UPSC & APPSC DAILY BRIEF"
-    draw.text((92, 67), f"{mode_label}  •  {idx}/{total}", font=get_font(22, bold=True), fill=(248, 250, 252, 255))
+    # Top-left badge
+    draw.rounded_rectangle([60, 50, 560, 112], radius=14, fill=(9, 13, 22, 225), outline=(56, 189, 248, 255), width=2)
+    draw.text((84, 65), f"{card.get('tag', 'UPSC BRIEF')[:30]}  ({idx}/{total})", font=f_tag, fill=(56, 189, 248, 255))
 
-    # Top-right date pill
-    draw.rounded_rectangle([W - 310, 50, W - 60, 112], radius=12, fill=(15, 23, 42, 220))
-    draw.text((W - 280, 67), TODAY_STR, font=get_font(23, bold=True), fill=(226, 232, 240, 255))
+    # Bottom lower-third panel
+    draw.rounded_rectangle([60, 680, 1860, 1020], radius=24, fill=(9, 13, 22, 235), outline=(39, 51, 73, 255), width=2)
+    headline = textwrap.shorten(card.get("headline", ""), width=78, placeholder="...")
+    draw.text((95, 705), headline, font=f_head, fill=(255, 255, 255, 255))
 
-    # Bottom newsroom lower-third gradient panel
-    panel_top = 650
-    for y in range(panel_top, H):
-        alpha = int(170 + (80 * (y - panel_top) / (H - panel_top)))
-        draw.line([(0, y), (W, y)], fill=(10, 15, 28, min(248, alpha)))
+    wrapped = textwrap.fill(card.get("summary", ""), width=98)
+    lines = wrapped.splitlines()[:4]
+    draw.multiline_text((95, 770), "\n".join(lines), font=f_body, fill=(203, 213, 225, 255), spacing=10)
 
-    # Accent bar & syllabus tag
-    draw.rectangle([60, 675, W - 60, 681], fill=accent)
-    draw.text((60, 696), f"{card.get('tag', '').upper()}   |   SOURCE: {card.get('source', '').upper()}", font=get_font(22, bold=True), fill=accent)
-
-    # Headline
-    headline_lines = textwrap.wrap(card.get("headline", ""), width=54)[:2]
-    y_cursor = 738
-    for line in headline_lines:
-        draw.text((60, y_cursor), line, font=get_font(44, bold=True), fill=(255, 255, 255, 255))
-        y_cursor += 54
-
-    # Summary key lines
-    summary_lines = textwrap.wrap(card.get("summary", ""), width=92)[:3]
-    y_cursor += 10
-    for line in summary_lines:
-        draw.text((60, y_cursor), line, font=get_font(27, bold=False), fill=(203, 213, 225, 255))
-        y_cursor += 36
-
-    # Bottom Prelims ticker strip
-    draw.rectangle([0, H - 56, W, H], fill=(15, 23, 42, 250))
-    quiz_preview = f"{card.get('quizQ', '')}   —   {card.get('quizA', '')}"[:125]
-    draw.text((60, H - 42), quiz_preview, font=get_font(22, bold=True), fill=(250, 204, 21, 255))
-
-    png_path = os.path.join(WORK_DIR, f"overlay_{idx}.png")
-    overlay.save(png_path, "PNG")
-    return png_path
+    out_png = os.path.join(WORK_DIR, f"overlay_{idx}.png")
+    img.save(out_png)
+    return out_png
 
 
-async def synthesize_voice(text: str, out_mp3: str):
-    communicate = edge_tts.Communicate(text, voice="en-IN-PrabhatNeural", rate="+4%")
-    await communicate.save(out_mp3)
+def generate_tts(text: str, out_mp3: str):
+    subprocess.run(
+        ["edge-tts", "--voice", "en-IN-PrabhatNeural", "--rate=+4%", "--text", text, "--write-media", out_mp3],
+        check=True
+    )
 
 
 def get_audio_duration(mp3_path: str) -> float:
-    cmd = [
-        "ffprobe", "-v", "error", "-show_entries", "format=duration",
-        "-of", "default=noprint_wrappers=1:nokey=1", mp3_path
-    ]
-    out = subprocess.check_output(cmd).decode().strip()
-    return max(4.0, float(out))
+    res = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", mp3_path],
+        capture_output=True, text=True, check=True
+    )
+    return max(4.0, float(res.stdout.strip()))
 
 
-def build_segment_video(card: dict, idx: int, total: int) -> str:
+def render_segment(card: dict, idx: int, total: int) -> str:
+    narration = f"{card.get('headline', '')}. {card.get('summary', '')}"
     mp3_path = os.path.join(WORK_DIR, f"voice_{idx}.mp3")
-    prefix = "Static syllabus revision." if card.get("type") == "STATIC" else "Current affairs update."
-    narration = f"{prefix} {card.get('headline', '')}. {card.get('summary', '')} {card.get('quizQ', '')} {card.get('quizA', '')}"
-    asyncio.run(synthesize_voice(narration, mp3_path))
+    generate_tts(narration, mp3_path)
     dur = get_audio_duration(mp3_path) + 0.6
 
-    overlay_png = create_newsroom_overlay(card, idx, total)
-    broll_path, is_video = fetch_realistic_broll(card.get("visual_query", "india government building"), idx)
+    media_path, is_video = fetch_visual(card.get("visual_query", "Parliament of India"), idx)
+    overlay_png = make_overlay_png(card, idx, total)
     seg_mp4 = os.path.join(WORK_DIR, f"seg_{idx}.mp4")
 
-    if broll_path and is_video:
-        # Loop realistic HD stock video to match audio duration and composite newsroom lower-third
+    if media_path and is_video:
         cmd = [
-            "ffmpeg", "-y",
-            "-stream_loop", "-1", "-i", broll_path,
-            "-i", overlay_png,
-            "-i", mp3_path,
-            "-filter_complex",
-            "[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,eq=brightness=-0.06:contrast=1.05[bg];"
-            "[bg][1:v]overlay=0:0[v]",
-            "-map", "[v]", "-map", "2:a",
-            "-t", f"{dur:.2f}",
-            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-b:a", "128k",
-            seg_mp4
+            "ffmpeg", "-y", "-stream_loop", "-1", "-i", media_path,
+            "-i", overlay_png, "-i", mp3_path,
+            "-filter_complex", "[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,setsar=1[bg];[bg][1:v]overlay=0:0[v]",
+            "-map", "[v]", "-map", "2:a", "-t", f"{dur:.2f}",
+            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", seg_mp4
         ]
-    elif broll_path and not is_video:
-        # Realistic photo with smooth slow Ken Burns zoom + newsroom overlay
-        frames = int(dur * 25)
+    elif media_path:
         cmd = [
-            "ffmpeg", "-y",
-            "-loop", "1", "-i", broll_path,
-            "-i", overlay_png,
-            "-i", mp3_path,
-            "-filter_complex",
-            f"[0:v]scale=2200:1238,zoompan=z='min(zoom+0.0008,1.12)':d={frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1920x1080,eq=brightness=-0.06[bg];"
-            "[bg][1:v]overlay=0:0[v]",
-            "-map", "[v]", "-map", "2:a",
-            "-t", f"{dur:.2f}",
-            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-b:a", "128k",
-            seg_mp4
+            "ffmpeg", "-y", "-loop", "1", "-i", media_path,
+            "-i", overlay_png, "-i", mp3_path,
+            "-filter_complex", "[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,setsar=1[bg];[bg][1:v]overlay=0:0[v]",
+            "-map", "[v]", "-map", "2:a", "-t", f"{dur:.2f}",
+            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", seg_mp4
         ]
     else:
-        # Clean dark slate fallback if no Pexels key provided
         cmd = [
-            "ffmpeg", "-y",
-            "-f", "lavfi", "-i", f"color=c=#0f172a:s=1920x1080:d={dur:.2f}",
-            "-i", overlay_png,
-            "-i", mp3_path,
+            "ffmpeg", "-y", "-f", "lavfi", "-i", "color=c=0x090d16:s=1920x1080:r=25",
+            "-i", overlay_png, "-i", mp3_path,
             "-filter_complex", "[0:v][1:v]overlay=0:0[v]",
-            "-map", "[v]", "-map", "2:a",
-            "-t", f"{dur:.2f}",
-            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-b:a", "128k",
-            seg_mp4
+            "-map", "[v]", "-map", "2:a", "-t", f"{dur:.2f}",
+            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", seg_mp4
         ]
 
     subprocess.run(cmd, check=True)
     return seg_mp4
 
 
-def upload_to_youtube(video_path: str, cards: list):
+def upload_to_youtube(video_path: str, date_str: str, cards: list[dict]):
     if not (YT_CLIENT_ID and YT_CLIENT_SECRET and YT_REFRESH_TOKEN):
-        print("YouTube credentials not set; skipping upload. Video saved locally at:", video_path)
+        print("YouTube OAuth secrets not configured; skipping YouTube upload.")
         return
 
     creds = Credentials(
@@ -258,55 +174,64 @@ def upload_to_youtube(video_path: str, cards: list):
         refresh_token=YT_REFRESH_TOKEN,
         token_uri="https://oauth2.googleapis.com/token",
         client_id=YT_CLIENT_ID,
-        client_secret=YT_CLIENT_SECRET,
-        scopes=["https://www.googleapis.com/auth/youtube.upload"]
+        client_secret=YT_CLIENT_SECRET
     )
     youtube = build("youtube", "v3", credentials=creds)
 
-    bullet_topics = "\n".join([f"• [{c.get('tag', '')}] {c.get('headline', '')}" for c in cards])
-    title = f"Daily UPSC & APPSC Current Affairs + Static Revision | {TODAY_STR}"[:98]
-    description = (
-        f"Daily Current Affairs & Static GS Revision Briefing ({TODAY_STR}) curated from InsightsIAS, Vision IAS, Drishti IAS, PIB & APPSC feeds.\n\n"
-        f"Topics Covered:\n{bullet_topics}\n\n"
-        f"#UPSC #APPSC #CurrentAffairs #UPSC2026 #APPSCGroup1 #VisionIAS #DrishtiIAS #InsightsIAS"
-    )
-
+    topics = "\n".join([f"• {c.get('headline', '')}" for c in cards[:10]])
     body = {
         "snippet": {
-            "title": title,
-            "description": description,
-            "tags": ["UPSC", "APPSC", "Current Affairs", "Daily Current Affairs", "APPSC Group 1", "UPSC Prelims"],
-            "categoryId": "27"  # Education
+            "title": f"UPSC & APPSC Daily Current Affairs + Static Revision | {date_str}",
+            "description": f"80-word crisp UPSC CSE & APPSC Group-1 daily revision briefing for {date_str}:\n\n{topics}\n\nSwipe Cards App: https://santoshtiru1.github.io/Current-Affairs-Shorts/",
+            "tags": ["UPSC", "APPSC", "Current Affairs", "UPSC 2026", "APPSC Group 1", "Polity", "Economy"],
+            "categoryId": "27"
         },
-        "status": {
-            "privacyStatus": "public",
-            "selfDeclaredMadeForKids": False
-        }
+        "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False}
     }
 
     media = MediaFileUpload(video_path, chunksize=-1, resumable=True, mimetype="video/mp4")
-    request = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
-    response = request.execute()
-    print("Uploaded YouTube Video ID:", response.get("id"))
-
+    req = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
+    resp = req.execute()
+    print("Uploaded YouTube Video ID:", resp.get("id"))
 
 
 def main():
     os.makedirs(WORK_DIR, exist_ok=True)
     if not os.path.exists("data/daily_feed.json") or os.path.getsize("data/daily_feed.json") < 10:
-        print("data/daily_feed.json has no cards yet; skipping video build.")
+        print("No cards in data/daily_feed.json; skipping video render.")
         return
+
+    with open("data/daily_feed.json", "r", encoding="utf-8") as f:
+        cards = json.load(f)
+
+    if not cards:
+        print("Empty card list; skipping video render.")
+        return
+
+    cards = cards[:10]
+    date_str = cards[0].get("date", "Daily Brief")
+    segments = []
+
+    for idx, card in enumerate(cards, start=1):
+        print(f"Rendering segment {idx}/{len(cards)}: {card.get('headline', '')[:50]}...")
+        segments.append(render_segment(card, idx, len(cards)))
+
+    concat_txt = os.path.join(WORK_DIR, "concat.txt")
+    with open(concat_txt, "w", encoding="utf-8") as f:
+        for seg in segments:
+            f.write(f"file '{os.path.abspath(seg)}'\n")
+
+    subprocess.run(
+        ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", concat_txt, "-c", "copy", OUT_VIDEO],
+        check=True
+    )
+    print(f"Rendered {OUT_VIDEO} ({os.path.getsize(OUT_VIDEO) // 1024} KB).")
 
     try:
-        with open("data/daily_feed.json", "r", encoding="utf-8") as f:
-            all_cards = json.load(f)
-    except json.JSONDecodeError as e:
-        print("Invalid JSON in data/daily_feed.json:", e)
-        return
-
-    if not isinstance(all_cards, list) or not all_cards:
-        print("No cards available to render; skipping video build.")
-        return
+        upload_to_youtube(OUT_VIDEO, date_str, cards)
+    except Exception:
+        print("YouTube upload error (video file rendered successfully):")
+        traceback.print_exc()
 
 
 if __name__ == "__main__":
