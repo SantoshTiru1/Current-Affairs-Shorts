@@ -367,7 +367,7 @@
         if (selectedDate !== 'ALL' && item.date !== selectedDate) return false;
         if (currentFilter === 'SAVED') return savedIds.includes(item.id);
         if (currentFilter === 'ALL') return true;
-        if (currentFilter === 'CA') return item.type === 'CA';
+        if (currentFilter === 'CA') return item.type === 'CA' || (item.category || '').toUpperCase() === 'CURRENT_AFFAIRS';
         return (item.category || '').toUpperCase() === currentFilter;
       });
 
