@@ -7,11 +7,13 @@ import hashlib
 import requests
 from datetime import datetime
 
-GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
+OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434/api/generate")
+OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "llama3.1:8b")
+
 ARTICLES_DIR = "articles"
 CACHE_FILE = "data/processed_cache.json"
-TARGET_MIN_WORDS = 70
-TARGET_MAX_WORDS = 85  # Crisp ~80-word Inshorts editorial length
+YT_QUIZ_EXPORT = "data/youtube_community_quizzes.txt"
 
 SECTION_MAP = {
     "POLITY": "POLITY",
@@ -32,93 +34,97 @@ def make_id(text: str) -> str:
     return hashlib.md5(text.encode("utf-8")).hexdigest()[:12]
 
 
-def fetch_card_image(query: str) -> str:
-    headers = {"User-Agent": "UPSC-APPSC-Shorts/1.0 (https://github.com/SantoshTiru1/Current-Affairs-Shorts)"}
+def sentence_trim_80_words(text: str) -> str:
+    clean = re.sub(r"\s+", " ", text).strip()
+    words = clean.split()
+    if 68 <= len(words) <= 86:
+        return clean
+    sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", clean) if s.strip()]
+    out, total = [], 0
+    for s in sentences:
+        w = len(s.split())
+        if total + w <= 83 or not out:
+            out.append(s)
+            total += w
+        else:
+            break
+    result = " ".join(out)
+    if len(result.split()) > 85:
+        result = " ".join(result.split()[:80]).rstrip(",;:") + "."
+    return result
+
+
+def generate_card_with_gemini(category: str, title: str, body: str) -> dict:
+    """Uses Gemini 2.5 Flash (free tier) to produce an 80-word summary AND a serious UPSC/APPSC Prelims MCQ."""
+    prompt = f"""
+You are a senior UPSC CSE & APPSC Group-1 faculty member. Given the study article below, produce:
+1. "summary_80_words": Strictly 76 to 82 words (4 complete, fact-dense sentences keeping every constitutional Article, Act, year, percentage, and institution). If the input is already 72-84 words and well-written, keep its core facts intact at ~80 words.
+2. "quizQ": A genuine, exam-standard UPSC/APPSC Prelims multiple-choice question testing a specific constitutional, statutory, historical, geographical, economic, or scientific fact from the article. Prefer statement-based ("Consider the following statements: 1... 2...") or direct conceptual Prelims framing—never trivial or generic filler.
+3. "quizOptions": Exactly 4 concise options formatted as ["A) ...", "B) ...", "C) ...", "D) ..."].
+4. "quizA": Exact correct option + 1-sentence authoritative explanation (e.g., "Correct: B) 2 only — Article 21 fair trial rights apply to both victims and accused.").
+
+Return ONLY valid JSON:
+{{
+  "summary_80_words": "...",
+  "quizQ": "...",
+  "quizOptions": ["A) ...", "B) ...", "C) ...", "D) ..."],
+  "quizA": "..."
+}}
+
+Subject: {category}
+Title: {title}
+Article: {body[:2600]}
+"""
+    # 1. Try Google AI Studio (Gemini 2.5 Flash)
+    if GEMINI_API_KEY:
+        try:
+            r = requests.post(
+                f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}",
+                headers={"Content-Type": "application/json"},
+                json={
+                    "contents": [{"parts": [{"text": prompt}]}],
+                    "generationConfig": {
+                        "temperature": 0.15,
+                        "responseMimeType": "application/json"
+                    }
+                },
+                timeout=35
+            )
+            if r.status_code == 200:
+                raw_txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                data = json.loads(raw_txt)
+                if data.get("summary_80_words") and data.get("quizQ"):
+                    return data
+            else:
+                print(f"Gemini HTTP {r.status_code}: {r.text[:220]}")
+        except Exception as e:
+            print("Gemini API exception:", e)
+
+    # 2. Try local Ollama (llama3.1:8b) if running locally on Windows
     try:
-        r = requests.get(
-            "https://commons.wikimedia.org/w/api.php",
-            headers=headers,
-            params={
-                "action": "query",
-                "generator": "search",
-                "gsrsearch": f"filetype:bitmap {query}",
-                "gsrnamespace": 6,
-                "gsrlimit": 3,
-                "prop": "imageinfo",
-                "iiprop": "url",
-                "iiurlwidth": 900,
-                "format": "json"
+        r = requests.post(
+            OLLAMA_URL,
+            json={
+                "model": OLLAMA_MODEL,
+                "prompt": prompt,
+                "format": "json",
+                "stream": False,
+                "options": {"temperature": 0.15}
             },
-            timeout=10
+            timeout=30
         )
         if r.status_code == 200:
-            pages = r.json().get("query", {}).get("pages", {})
-            for page in sorted(pages.values(), key=lambda x: x.get("index", 99)):
-                info = page.get("imageinfo", [{}])[0]
-                url = info.get("thumburl") or info.get("url", "")
-                if url.lower().endswith((".jpg", ".jpeg", ".png")):
-                    return url
+            data = json.loads(r.json().get("response", "{}"))
+            if data.get("summary_80_words") and data.get("quizQ"):
+                return data
     except Exception:
         pass
-    return ""
 
-
-
-
-def call_groq_json(prompt: str):
-    if not GROQ_API_KEY:
-        print("GROQ_API_KEY not set; using deterministic 80-word trimmer.")
-        return None
-    for model in ["llama-3.1-8b-instant", "openai/gpt-oss-120b", "openai/gpt-oss-20b"]:
-        try:
-            resp = requests.post(
-                "https://api.groq.com/openai/v1/chat/completions",
-                headers={"Authorization": f"Bearer {GROQ_API_KEY}", "Content-Type": "application/json"},
-                json={
-                    "model": model,
-                    "temperature": 0.15,
-                    "max_tokens": 3500,
-                    "messages": [
-                        {
-                            "role": "system",
-                            "content": (
-                                "You are a senior UPSC CSE & APPSC Group-1 editor writing Inshorts-style cards. "
-                                "Output ONLY raw valid JSON starting with { and ending with }. No markdown fences, no commentary. "
-                                "Every 'summary_80_words' MUST be 75 to 82 words long—dense, factual, self-contained, "
-                                "and packed with exact Acts, Articles, numbers, schemes, and historical/geographical facts."
-                            )
-                        },
-                        {"role": "user", "content": prompt}
-                    ]
-                },
-                timeout=45
-            )
-            if resp.status_code == 200:
-                raw_content = resp.json()["choices"][0]["message"]["content"]
-                # Strip markdown fences or reasoning tags if present and extract JSON object
-                cleaned = re.sub(r"<think>.*?</think>", "", raw_content, flags=re.S).strip()
-                match = re.search(r"\{.*\}", cleaned, flags=re.S)
-                if match:
-                    return json.loads(match.group(0))
-                print(f"Groq {model} returned non-JSON text: {cleaned[:200]}")
-            else:
-                print(f"Groq {model} HTTP {resp.status_code}: {resp.text[:250]}")
-        except Exception as e:
-            print(f"Groq {model} error:", e)
-            time.sleep(1)
-    return None
-
-
-
-def enforce_80_words(text: str) -> str:
-    words = re.sub(r"\s+", " ", text).strip().split()
-    if len(words) <= TARGET_MAX_WORDS:
-        return " ".join(words)
-    return " ".join(words[:80]).rstrip(",;:") + "."
+    return {}
 
 
 def parse_date_from_filename(filepath: str) -> tuple[str, datetime]:
-    base = os.path.splitext(os.path.basename(filepath))[0]  # e.g., 14-Dec-2026
+    base = os.path.splitext(os.path.basename(filepath))[0]
     for fmt in ("%d-%b-%Y", "%d-%m-%Y", "%Y-%m-%d"):
         try:
             dt = datetime.strptime(base, fmt)
@@ -143,7 +149,6 @@ def parse_article_blocks(filepath: str) -> list[dict]:
     if not raw:
         return []
 
-    # Mode A: Explicit --- separators with optional [CATEGORY] tag
     if re.search(r"\n\s*---+\s*\n", raw):
         blocks = [b.strip() for b in re.split(r"\n\s*---+\s*\n", raw) if b.strip()]
         parsed = []
@@ -155,23 +160,19 @@ def parse_article_blocks(filepath: str) -> list[dict]:
                 first_line,
                 re.I
             )
-            has_explicit_cat = bool(cat_match)
             category = normalize_category(cat_match.group(1)) if cat_match else "CURRENT_AFFAIRS"
             card_type = "CA" if category == "CURRENT_AFFAIRS" else "STATIC"
-
             clean_title = re.sub(r"\[[^\]]+\]", "", first_line).strip()
             body = " ".join(lines[1:]).strip() if len(lines) > 1 else clean_title
             parsed.append({
                 "type": card_type,
                 "category": category,
-                "has_explicit_cat": has_explicit_cat,
                 "raw_title": clean_title,
                 "raw_body": body,
                 "content_hash": make_id(f"{category}::{clean_title}::{body}")
             })
         return parsed
 
-    # Mode B: Numbered sections (e.g., "1. POLITY") + numbered articles (e.g., "1. Article 21 – Right to Fair Trial")
     parsed = []
     current_cat = "CURRENT_AFFAIRS"
     current_title = ""
@@ -184,7 +185,6 @@ def parse_article_blocks(filepath: str) -> list[dict]:
             parsed.append({
                 "type": card_type,
                 "category": current_cat,
-                "has_explicit_cat": True,
                 "raw_title": current_title,
                 "raw_body": body_txt,
                 "content_hash": make_id(f"{current_cat}::{current_title}::{body_txt}")
@@ -192,9 +192,7 @@ def parse_article_blocks(filepath: str) -> list[dict]:
 
     for line in raw.splitlines():
         s = line.strip()
-        if not s:
-            continue
-        if re.fullmatch(r"\d{1,2}-[A-Za-z]{3}-\d{4}", s):
+        if not s or re.fullmatch(r"\d{1,2}-[A-Za-z]{3}-\d{4}", s):
             continue
         sec_m = re.match(r"^\d+\.\s*([A-Z &]+)$", s)
         if sec_m and sec_m.group(1).strip() in SECTION_MAP:
@@ -229,85 +227,63 @@ def save_cache(cache: dict):
         json.dump(cache, f, indent=2, ensure_ascii=False)
 
 
+def export_youtube_community_quizzes(latest_cards: list[dict]):
+    """Saves ready-to-paste YouTube Community Tab Quiz blocks formatted to YouTube's character limits."""
+    lines = [
+        f"YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC ({latest_cards[0].get('date', '') if latest_cards else ''})",
+        "Note: YouTube Data API v3 does not allow automated Community Quiz posting; copy-paste any quiz below into Posts -> Quiz.\n",
+        "=" * 72
+    ]
+    for i, c in enumerate(latest_cards, start=1):
+        if not c.get("quizQ"):
+            continue
+        q_short = c["quizQ"].replace("\n", " ")[:245]
+        opts = [re.sub(r"^[A-Da-d][\)\.]\s*", "", o)[:78] for o in (c.get("quizOptions") or [])[:4]]
+        lines.append(f"\nQUIZ #{i} [{c.get('category', '')} — {c.get('headline', '')}]")
+        lines.append(f"Question (max 250 chars): {q_short}")
+        for idx, opt in enumerate(opts, start=1):
+            lines.append(f"  Option {idx}: {opt}")
+        lines.append(f"Explanation (shown after voting): {c.get('quizA', '')[:300]}")
+        lines.append("-" * 72)
+
+    with open(YT_QUIZ_EXPORT, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+
+
 def process_dated_file(filepath: str, cache: dict) -> list[dict]:
     date_label, _ = parse_date_from_filename(filepath)
     blocks = parse_article_blocks(filepath)
     if not blocks:
         return []
 
-    uncached = [(idx, b) for idx, b in enumerate(blocks, start=1) if f"{date_label}:{b['content_hash']}" not in cache]
-
-    if uncached:
-        numbered = "\n\n".join(
-            [f"[{idx}] Type: {b['type']} | Category: {b['category']} | Title: {b['raw_title']} | Content: {b['raw_body'][:2200]}"
-             for idx, b in uncached]
-        )
-
-
-        prompt = f"""
-Convert these {len(uncached)} articles dated {date_label} into Inshorts-style UPSC CSE & APPSC Group-1 swipe cards.
-
-CRITICAL RULES:
-1. "summary_80_words": Strictly 75 to 82 words (4 dense, complete factual sentences packed with exact Articles, Acts, numbers, schemes, and historical/geographical facts).
-2. "quizQ" & "quizOptions": Write 1 sharp, self-contained UPSC/APPSC Prelims MCQ strictly testing a SPECIFIC fact, Article, Act, year, or provision explicitly mentioned in THAT article (never write generic filler questions). Include 4 concise options (A, B, C, D).
-3. "quizA": State the exact correct option letter + 1-sentence factual explanation grounded in the article.
-4. Keep the assigned Category unless unlabelled, in which case choose one of: CURRENT_AFFAIRS, APPSC, POLITY, HISTORY, GEOGRAPHY, ECONOMICS, S&T.
-
-Return ONLY valid JSON:
-{{
-  "cards": [
-    {{
-      "index": 1,
-      "category": "POLITY",
-      "tag": "Static • Polity",
-      "headline": "Sharp 8-12 word factual headline",
-      "summary_80_words": "75-82 word Inshorts-style factual summary",
-      "visual_query": "2-3 word concrete Wikimedia photo search query",
-      "quizQ": "Specific Prelims question based strictly on this article's facts",
-      "quizOptions": ["A) ...", "B) ...", "C) ...", "D) ..."],
-      "quizA": "Correct: B) ... — brief factual explanation."
-    }}
-  ]
-}}
-
-Articles:
-{numbered}
-"""
-        ai_res = call_groq_json(prompt)
-        ai_map = {item.get("index"): item for item in ai_res.get("cards", [])} if ai_res else {}
-
-        for idx, b in uncached:
-            ai = ai_map.get(idx, {})
-            headline = ai.get("headline") or b["raw_title"][:95]
-            summary_80 = enforce_80_words(ai.get("summary_80_words") or b["raw_body"])
-            cat = b["category"] if b["has_explicit_cat"] else normalize_category(ai.get("category") or b["category"])
-            card_type = "CA" if cat == "CURRENT_AFFAIRS" else "STATIC"
-            vq = ai.get("visual_query") or "Parliament of India"
-
-            # Build context-grounded fallback question from the first factual sentence if AI ever rate-limits
-            sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", b["raw_body"]) if len(s.strip()) > 30]
-            fact_cue = sentences[0] if sentences else b["raw_title"]
-
-            cache_key = f"{date_label}:{b['content_hash']}"
+    cards = []
+    for b in blocks:
+        cache_key = f"{date_label}:{b['content_hash']}"
+        if cache_key not in cache:
+            ai = generate_card_with_gemini(b["category"], b["raw_title"], b["raw_body"])
+            summary_80 = sentence_trim_80_words(ai.get("summary_80_words") or b["raw_body"])
             cache[cache_key] = {
                 "id": f"{date_label.lower()}-{b['content_hash']}",
-                "type": card_type,
-                "category": cat,
-                "tag": ai.get("tag") or f"{cat} • {date_label}",
+                "type": b["type"],
+                "category": b["category"],
+                "tag": f"{b['category'].replace('_', ' ')} • {date_label}",
                 "date": date_label,
-                "headline": headline,
+                "headline": b["raw_title"],
                 "summary": summary_80,
                 "word_count": len(summary_80.split()),
-                "visual_query": vq,
-                "image_url": fetch_card_image(vq),
+                "image_url": "",
                 "source": f"Daily Brief ({date_label})",
                 "url": f"https://github.com/SantoshTiru1/Current-Affairs-Shorts/blob/main/articles/{os.path.basename(filepath)}",
-                "quizQ": ai.get("quizQ") or f"With reference to {b['raw_title']}, verify the key constitutional/statutory provision.",
-                "quizOptions": ai.get("quizOptions") or [],
-                "quizA": ai.get("quizA") or f"Key Fact: {fact_cue[:240]}"
+                "quizQ": ai.get("quizQ", ""),
+                "quizOptions": ai.get("quizOptions", []),
+                "quizA": ai.get("quizA", "")
             }
+            if GEMINI_API_KEY:
+                time.sleep(1.5)  # Respect free-tier RPM smoothly
 
-    return [cache[f"{date_label}:{b['content_hash']}"] for b in blocks]
+        cards.append(cache[cache_key])
+
+    return cards
 
 
 def main():
@@ -320,10 +296,9 @@ def main():
             json.dump([], f)
         with open("data/archive_feed.json", "w", encoding="utf-8") as f:
             json.dump([], f)
-        print("No files found in articles/ yet. Reset daily_feed.json and archive_feed.json to [].")
+        print("No files in articles/ yet. Reset feeds to [].")
         return
 
-    # Sort newest date first
     files.sort(key=lambda p: parse_date_from_filename(p)[1], reverse=True)
     cache = load_cache()
 
@@ -340,7 +315,8 @@ def main():
     with open("data/archive_feed.json", "w", encoding="utf-8") as f:
         json.dump(all_history_cards, f, indent=2, ensure_ascii=False)
 
-    print(f"Latest ({os.path.basename(files[0])}): {len(latest_cards)} cards | Full History: {len(all_history_cards)} cards across {len(files)} dates.")
+    export_youtube_community_quizzes(latest_cards)
+    print(f"Latest ({os.path.basename(files[0])}): {len(latest_cards)} cards | Archive: {len(all_history_cards)} cards.")
 
 
 if __name__ == "__main__":
