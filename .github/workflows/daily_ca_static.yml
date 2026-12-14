@@ -28,11 +28,11 @@ jobs:
       - name: Install system packages (FFmpeg & Fonts)
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          sudo apt-get install -y ffmpeg fonts-dejavu-core espeak-ng
 
       - name: Install Python dependencies
         run: |
-          pip install requests feedparser beautifulsoup4 edge-tts pillow google-api-python-client google-auth-oauthlib
+          pip install requests feedparser beautifulsoup4 gTTS edge-tts pillow google-api-python-client google-auth-oauthlib
 
       - name: Step 1 — Generate Current Affairs, Static Cards & Archive
         env:
