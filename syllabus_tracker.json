@@ -1,65 +1,113 @@
 {
-  "index": 8,
+  "index": 0,
   "topics": [
     {
-      "topic": "Eastern Chalukyas of Vengi (624\u20131076 CE): Kubja Vishnuvardhana to Kulottunga Chola",
-      "cat": "APPSC",
-      "tag": "APPSC History \u2022 Vengi Chalukyas",
-      "vq": "ancient indian stone temple"
+      "topic": "Daily Current Affairs Synthesis: National Governance, Supreme Court Rulings, Bilateral Summits & PIB Releases",
+      "cat": "CURRENT_AFFAIRS",
+      "tag": "Current Affairs • Daily Brief",
+      "vq": "Parliament of India"
     },
     {
-      "topic": "AP Reorganisation Act, 2014: Schedules, Section 90 Polavaram, and Special Category Provisions",
-      "cat": "APPSC",
-      "tag": "APPSC Polity \u2022 Bifurcation Act",
-      "vq": "large river dam water"
+      "topic": "Fundamental Rights (Articles 12–35): Writs under Article 32 vs Article 226 & Basic Structure Doctrine",
+      "cat": "POLITY",
+      "tag": "Static • Polity",
+      "vq": "Supreme Court of India"
     },
     {
-      "topic": "Fundamental Rights (Articles 12\u201335): Writs under Article 32 vs Article 226",
-      "cat": "STATIC",
-      "tag": "Static GS-II \u2022 Indian Polity",
-      "vq": "supreme court law books"
+      "topic": "Indus Valley Civilization: Town Planning, Great Bath, Lothal Dockyard, and Steatite Seals",
+      "cat": "HISTORY",
+      "tag": "Static • History",
+      "vq": "Dholavira"
     },
     {
-      "topic": "Indus Valley Civilization: Town Planning, Great Bath, Lothal Dockyard, and Seals",
-      "cat": "STATIC",
-      "tag": "Static GS-I \u2022 Ancient History",
-      "vq": "ancient archaeological ruins"
+      "topic": "Indian Monsoon Mechanism: ITCZ Shift, Tibetan Plateau Heating, El Nino & Indian Ocean Dipole",
+      "cat": "GEOGRAPHY",
+      "tag": "Static • Geography",
+      "vq": "Western Ghats monsoon"
     },
     {
-      "topic": "Monetary Policy Committee (MPC) & RBI Quantitative Tools (CRR, SLR, Repo, SDF)",
-      "cat": "ECONOMY",
-      "tag": "Static GS-III \u2022 Indian Economy",
-      "vq": "banking finance currency"
+      "topic": "Monetary Policy Committee (Section 45ZB of RBI Act, 1934): Repo, SDF, CRR, SLR & CPI Target",
+      "cat": "ECONOMICS",
+      "tag": "Static • Economics",
+      "vq": "Reserve Bank of India"
     },
     {
-      "topic": "Parliamentary Committees: Public Accounts Committee (PAC) vs Estimates Committee",
-      "cat": "STATIC",
-      "tag": "Static GS-II \u2022 Parliament",
-      "vq": "parliament government building"
+      "topic": "ISRO Launch Vehicles & Navigation: PSLV, LVM3, Gaganyaan, NavIC & Aditya-L1 Mission",
+      "cat": "S&T",
+      "tag": "Static • Science and Tech",
+      "vq": "PSLV rocket launch ISRO"
     },
     {
-      "topic": "Satavahana Dynasty in Andhra: Gautamiputra Satakarni, Amaravati School of Art & Prakrit",
-      "cat": "APPSC",
-      "tag": "APPSC History \u2022 Satavahanas",
-      "vq": "ancient buddhist stupa sculpture"
+      "topic": "Current Affairs Economy & Infrastructure: Inflation (CPI/WPI), Trade Agreements & Flagship Schemes",
+      "cat": "CURRENT_AFFAIRS",
+      "tag": "Current Affairs • Economy & Policy",
+      "vq": "Ministry of Finance India"
     },
     {
-      "topic": "Biodiversity Hotspots in India & UNESCO Man and Biosphere (MAB) Reserves",
-      "cat": "STATIC",
-      "tag": "Static GS-III \u2022 Environment",
-      "vq": "tropical forest wildlife india"
+      "topic": "Parliamentary Financial Committees: Public Accounts Committee (PAC), Estimates Committee & COPU",
+      "cat": "POLITY",
+      "tag": "Static • Polity",
+      "vq": "Sansad Bhavan"
     },
     {
-      "topic": "Governor's Discretionary Powers & Constitutional Provisions (Articles 153\u2013163)",
-      "cat": "STATIC",
-      "tag": "Static GS-II \u2022 State Executive",
-      "vq": "indian flag government office"
+      "topic": "Eastern Chalukyas of Vengi (624–1076 CE): Kubja Vishnuvardhana, Gunaga Vijayaditya III & Chola Alliance",
+      "cat": "HISTORY",
+      "tag": "Static • History",
+      "vq": "Draksharamam temple"
     },
     {
-      "topic": "Kakatiya Dynasty: Rudrama Devi, Nayankara System, and Ramappa Temple Architecture",
-      "cat": "APPSC",
-      "tag": "APPSC History \u2022 Kakatiyas",
-      "vq": "historic indian temple architecture"
+      "topic": "Peninsular Drainage System: East-Flowing Godavari, Krishna & Kaveri vs West-Flowing Narmada & Tapi",
+      "cat": "GEOGRAPHY",
+      "tag": "Static • Geography",
+      "vq": "Godavari River"
+    },
+    {
+      "topic": "Union Budget & Fiscal Policy: Revenue vs Capital Receipts, Fiscal Deficit & FRBM Act Targets",
+      "cat": "ECONOMICS",
+      "tag": "Static • Economics",
+      "vq": "Reserve Bank of India"
+    },
+    {
+      "topic": "Biotechnology & Gene Editing: CRISPR-Cas9, CAR-T Cell Therapy, mRNA Vaccines & Stem Cells",
+      "cat": "S&T",
+      "tag": "Static • Science and Tech",
+      "vq": "DNA double helix"
+    },
+    {
+      "topic": "Current Affairs Science, Defence & Environment: Space Missions, Biodiversity & International Treaties",
+      "cat": "CURRENT_AFFAIRS",
+      "tag": "Current Affairs • S&T & Environment",
+      "vq": "Indian Space Research Organisation"
+    },
+    {
+      "topic": "Governor's Constitutional & Discretionary Powers (Articles 153–163, 200 & 356)",
+      "cat": "POLITY",
+      "tag": "Static • Polity",
+      "vq": "Rashtrapati Bhavan"
+    },
+    {
+      "topic": "Advent of Europeans in India: Portuguese Cartaze System, Battle of Plassey (1757) & Buxar (1764)",
+      "cat": "HISTORY",
+      "tag": "Static • History",
+      "vq": "Victoria Memorial Kolkata"
+    },
+    {
+      "topic": "Soils of India (ICAR Classification): Alluvial, Black Regur, Red-Yellow, Laterite & Arid Soils",
+      "cat": "GEOGRAPHY",
+      "tag": "Static • Geography",
+      "vq": "Deccan Plateau"
+    },
+    {
+      "topic": "Balance of Payments (BoP): Current Account vs Capital Account, Forex Reserves & NEER/REER",
+      "cat": "ECONOMICS",
+      "tag": "Static • Economics",
+      "vq": "Bombay Stock Exchange"
+    },
+    {
+      "topic": "Nuclear Energy & Defence Tech: India's Three-Stage Nuclear Programme, BrahMos & Ballistic Missile Defence",
+      "cat": "S&T",
+      "tag": "Static • Science and Tech",
+      "vq": "Kudankulam Nuclear Power Plant"
     }
   ]
 }
