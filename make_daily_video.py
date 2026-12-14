@@ -93,8 +93,8 @@ def make_overlay_png(card: dict, idx: int, total: int) -> str:
     f_body = ImageFont.truetype(reg_path, 30)
 
     # Top-left badge
-    draw.rounded_rectangle([60, 50, 560, 112], radius=14, fill=(9, 13, 22, 225), outline=(56, 189, 248, 255), width=2)
-    draw.text((84, 65), f"{card.get('tag', 'UPSC BRIEF')[:30]}  ({idx}/{total})", font=f_tag, fill=(56, 189, 248, 255))
+    draw.rounded_rectangle([60, 50, 620, 112], radius=14, fill=(9, 13, 22, 225), outline=(56, 189, 248, 255), width=2)
+    draw.text((84, 65), f"{card.get('tag', 'UPSC BRIEF')[:32]}  ({idx}/{total})", font=f_tag, fill=(56, 189, 248, 255))
 
     # Bottom lower-third panel
     draw.rounded_rectangle([60, 680, 1860, 1020], radius=24, fill=(9, 13, 22, 235), outline=(39, 51, 73, 255), width=2)
@@ -164,6 +164,90 @@ def render_segment(card: dict, idx: int, total: int) -> str:
     return seg_mp4
 
 
+def render_quiz_segments(cards: list[dict]) -> list[str]:
+    """Generates an interactive Prelims Quiz Round (Question + Options + 4.5s Think Pause -> Answer Reveal) for YouTube."""
+    quiz_cards = [c for c in cards if c.get("quizQ")][:5]
+    if not quiz_cards:
+        return []
+
+    font_bold = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+    font_reg = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+    f_badge = ImageFont.truetype(font_bold, 32)
+    f_q = ImageFont.truetype(font_bold, 36)
+    f_opt = ImageFont.truetype(font_reg, 29)
+    f_ans = ImageFont.truetype(font_bold, 34)
+
+    segs = []
+    for q_idx, c in enumerate(quiz_cards, start=1):
+        opts = [textwrap.shorten(o, width=88, placeholder="...") for o in (c.get("quizOptions") or [])[:4]]
+        opts_text = "\n".join(opts)
+
+        # Slide A: Question + Options + Think Pause
+        q_png = os.path.join(WORK_DIR, f"quiz_q_{q_idx}.png")
+        img = Image.new("RGB", (1920, 1080), (9, 13, 22))
+        d = ImageDraw.Draw(img)
+        d.rounded_rectangle([80, 70, 1840, 1010], radius=28, fill=(19, 26, 41), outline=(250, 204, 21), width=4)
+        d.text(
+            (130, 115),
+            f"PRELIMS RAPID QUIZ  ({q_idx}/{len(quiz_cards)})  •  {c.get('category', 'GS')}",
+            font=f_badge,
+            fill=(250, 204, 21)
+        )
+        q_wrapped = "\n".join(textwrap.fill(c["quizQ"], width=70).splitlines()[:5])
+        d.multiline_text((130, 195), q_wrapped, font=f_q, fill=(255, 255, 255), spacing=12)
+        if opts_text:
+            d.multiline_text((130, 490), opts_text, font=f_opt, fill=(203, 213, 225), spacing=16)
+        d.text((130, 915), "Pause & comment your answer before the reveal...", font=f_opt, fill=(56, 189, 248))
+        img.save(q_png)
+
+        q_mp3 = os.path.join(WORK_DIR, f"quiz_q_{q_idx}.mp3")
+        spoken_q = f"Prelims Quiz Question {q_idx}. {c['quizQ']}. " + ". ".join(opts)
+        generate_tts(spoken_q, q_mp3)
+        q_dur = get_audio_duration(q_mp3) + 4.5  # 4.5s pause for viewers to think
+
+        q_mp4 = os.path.join(WORK_DIR, f"quiz_seg_q_{q_idx}.mp4")
+        subprocess.run([
+            "ffmpeg", "-y", "-loop", "1", "-i", q_png, "-i", q_mp3,
+            "-t", f"{q_dur:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", q_mp4
+        ], check=True)
+        segs.append(q_mp4)
+
+        # Slide B: Answer Reveal + Explanation
+        a_png = os.path.join(WORK_DIR, f"quiz_a_{q_idx}.png")
+        img_a = Image.new("RGB", (1920, 1080), (9, 13, 22))
+        da = ImageDraw.Draw(img_a)
+        da.rounded_rectangle([80, 70, 1840, 1010], radius=28, fill=(15, 35, 28), outline=(74, 222, 128), width=4)
+        da.text((130, 115), f"ANSWER REVEAL  ({q_idx}/{len(quiz_cards)})", font=f_badge, fill=(74, 222, 128))
+        da.multiline_text(
+            (130, 205),
+            "\n".join(textwrap.fill(c["quizQ"], width=74).splitlines()[:4]),
+            font=f_opt,
+            fill=(203, 213, 225),
+            spacing=10
+        )
+        da.multiline_text(
+            (130, 440),
+            "\n".join(textwrap.fill(c.get("quizA", ""), width=64).splitlines()[:7]),
+            font=f_ans,
+            fill=(74, 222, 128),
+            spacing=14
+        )
+        img_a.save(a_png)
+
+        a_mp3 = os.path.join(WORK_DIR, f"quiz_a_{q_idx}.mp3")
+        generate_tts(c.get("quizA", ""), a_mp3)
+        a_dur = get_audio_duration(a_mp3) + 0.8
+
+        a_mp4 = os.path.join(WORK_DIR, f"quiz_seg_a_{q_idx}.mp4")
+        subprocess.run([
+            "ffmpeg", "-y", "-loop", "1", "-i", a_png, "-i", a_mp3,
+            "-t", f"{a_dur:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", a_mp4
+        ], check=True)
+        segs.append(a_mp4)
+
+    return segs
+
+
 def upload_to_youtube(video_path: str, date_str: str, cards: list[dict]):
     if not (YT_CLIENT_ID and YT_CLIENT_SECRET and YT_REFRESH_TOKEN):
         print("YouTube OAuth secrets not configured; skipping YouTube upload.")
@@ -179,11 +263,20 @@ def upload_to_youtube(video_path: str, date_str: str, cards: list[dict]):
     youtube = build("youtube", "v3", credentials=creds)
 
     topics = "\n".join([f"• {c.get('headline', '')}" for c in cards[:10]])
+    quiz_lines = "\n".join(
+        [f"Q{i}. {c['quizQ']}\n   {' | '.join(c.get('quizOptions', []))}"
+         for i, c in enumerate(cards[:5], 1) if c.get("quizQ")]
+    )
     body = {
         "snippet": {
-            "title": f"UPSC & APPSC Daily Current Affairs + Static Revision | {date_str}",
-            "description": f"80-word crisp UPSC CSE & APPSC Group-1 daily revision briefing for {date_str}:\n\n{topics}\n\nSwipe Cards App: https://santoshtiru1.github.io/Current-Affairs-Shorts/",
-            "tags": ["UPSC", "APPSC", "Current Affairs", "UPSC 2026", "APPSC Group 1", "Polity", "Economy"],
+            "title": f"UPSC & APPSC Daily Current Affairs + Prelims Quiz | {date_str}",
+            "description": (
+                f"80-word crisp UPSC CSE & APPSC Group-1 daily revision briefing for {date_str}:\n\n"
+                f"{topics}\n\n"
+                f"PRELIMS RAPID QUIZ (Comment your answers below!):\n{quiz_lines}\n\n"
+                f"Swipe Cards App: https://santoshtiru1.github.io/Current-Affairs-Shorts/"
+            ),
+            "tags": ["UPSC", "APPSC", "Current Affairs", "UPSC 2026", "APPSC Group 1", "Prelims Quiz", "Polity", "Economy"],
             "categoryId": "27"
         },
         "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False}
@@ -215,6 +308,9 @@ def main():
     for idx, card in enumerate(cards, start=1):
         print(f"Rendering segment {idx}/{len(cards)}: {card.get('headline', '')[:50]}...")
         segments.append(render_segment(card, idx, len(cards)))
+
+    print("Rendering Interactive Prelims Quiz Round...")
+    segments.extend(render_quiz_segments(cards))
 
     concat_txt = os.path.join(WORK_DIR, "concat.txt")
     with open(concat_txt, "w", encoding="utf-8") as f:
