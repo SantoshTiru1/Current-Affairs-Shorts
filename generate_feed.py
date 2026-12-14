@@ -13,6 +13,20 @@ CACHE_FILE = "data/processed_cache.json"
 TARGET_MIN_WORDS = 70
 TARGET_MAX_WORDS = 85  # Crisp ~80-word Inshorts editorial length
 
+SECTION_MAP = {
+    "POLITY": "POLITY",
+    "HISTORY": "HISTORY",
+    "GEOGRAPHY": "GEOGRAPHY",
+    "ECONOMY": "ECONOMICS",
+    "ECONOMICS": "ECONOMICS",
+    "SCIENCE & TECHNOLOGY": "S&T",
+    "SCIENCE AND TECHNOLOGY": "S&T",
+    "S&T": "S&T",
+    "INTERNATIONAL RELATIONS": "CURRENT_AFFAIRS",
+    "CURRENT AFFAIRS": "CURRENT_AFFAIRS",
+    "APPSC": "APPSC"
+}
+
 
 def make_id(text: str) -> str:
     return hashlib.md5(text.encode("utf-8")).hexdigest()[:12]
@@ -93,7 +107,7 @@ def enforce_80_words(text: str) -> str:
 
 
 def parse_date_from_filename(filepath: str) -> tuple[str, datetime]:
-    base = os.path.splitext(os.path.basename(filepath))[0]  # e.g., 12-Dec-2026
+    base = os.path.splitext(os.path.basename(filepath))[0]  # e.g., 14-Dec-2026
     for fmt in ("%d-%b-%Y", "%d-%m-%Y", "%Y-%m-%d"):
         try:
             dt = datetime.strptime(base, fmt)
@@ -103,32 +117,89 @@ def parse_date_from_filename(filepath: str) -> tuple[str, datetime]:
     return base, datetime.min
 
 
+def normalize_category(raw_cat: str) -> str:
+    c = raw_cat.strip().upper()
+    if c in ("CA", "CURRENT_AFFAIRS", "UPSC", "INTERNATIONAL RELATIONS"):
+        return "CURRENT_AFFAIRS"
+    if c in ("ECONOMY", "ECONOMICS"):
+        return "ECONOMICS"
+    return c
+
+
 def parse_article_blocks(filepath: str) -> list[dict]:
     with open(filepath, "r", encoding="utf-8") as f:
         raw = f.read().strip()
     if not raw:
         return []
 
-    blocks = [b.strip() for b in re.split(r"\n\s*---+\s*\n", raw) if b.strip()]
+    # Mode A: Explicit --- separators with optional [CATEGORY] tag
+    if re.search(r"\n\s*---+\s*\n", raw):
+        blocks = [b.strip() for b in re.split(r"\n\s*---+\s*\n", raw) if b.strip()]
+        parsed = []
+        for block in blocks:
+            lines = [l.strip() for l in block.splitlines() if l.strip()]
+            first_line = lines[0]
+            cat_match = re.search(
+                r"\[(CURRENT_AFFAIRS|CA|POLITY|HISTORY|GEOGRAPHY|ECONOMICS|ECONOMY|S&T|APPSC|UPSC)\]",
+                first_line,
+                re.I
+            )
+            has_explicit_cat = bool(cat_match)
+            category = normalize_category(cat_match.group(1)) if cat_match else "CURRENT_AFFAIRS"
+            card_type = "CA" if category == "CURRENT_AFFAIRS" else "STATIC"
+
+            clean_title = re.sub(r"\[[^\]]+\]", "", first_line).strip()
+            body = " ".join(lines[1:]).strip() if len(lines) > 1 else clean_title
+            parsed.append({
+                "type": card_type,
+                "category": category,
+                "has_explicit_cat": has_explicit_cat,
+                "raw_title": clean_title,
+                "raw_body": body,
+                "content_hash": make_id(f"{category}::{clean_title}::{body}")
+            })
+        return parsed
+
+    # Mode B: Numbered sections (e.g., "1. POLITY") + numbered articles (e.g., "1. Article 21 – Right to Fair Trial")
     parsed = []
-    for block in blocks:
-        lines = [l.strip() for l in block.splitlines() if l.strip()]
-        first_line = lines[0]
-        card_type = "STATIC" if "[STATIC]" in first_line.upper() else "CA"
-        cat_match = re.search(r"\[(CURRENT_AFFAIRS|CA|POLITY|HISTORY|GEOGRAPHY|ECONOMICS|S&T|APPSC|UPSC)\]", first_line, re.I)
-        raw_cat = cat_match.group(1).upper() if cat_match else "CURRENT_AFFAIRS"
-        category = "CURRENT_AFFAIRS" if raw_cat in ("CA", "CURRENT_AFFAIRS") else raw_cat
-        card_type = "CA" if category == "CURRENT_AFFAIRS" else "STATIC"
-        
-        clean_title = re.sub(r"\[[^\]]+\]", "", first_line).strip()
-        body = " ".join(lines[1:]).strip() if len(lines) > 1 else clean_title
-        parsed.append({
-            "type": card_type,
-            "category": category,
-            "raw_title": clean_title,
-            "raw_body": body,
-            "content_hash": make_id(f"{clean_title}::{body}")
-        })
+    current_cat = "CURRENT_AFFAIRS"
+    current_title = ""
+    current_body = []
+
+    def flush():
+        if current_title and current_body:
+            body_txt = " ".join(current_body).strip()
+            card_type = "CA" if current_cat == "CURRENT_AFFAIRS" else "STATIC"
+            parsed.append({
+                "type": card_type,
+                "category": current_cat,
+                "has_explicit_cat": True,
+                "raw_title": current_title,
+                "raw_body": body_txt,
+                "content_hash": make_id(f"{current_cat}::{current_title}::{body_txt}")
+            })
+
+    for line in raw.splitlines():
+        s = line.strip()
+        if not s:
+            continue
+        if re.fullmatch(r"\d{1,2}-[A-Za-z]{3}-\d{4}", s):
+            continue
+        sec_m = re.match(r"^\d+\.\s*([A-Z &]+)$", s)
+        if sec_m and sec_m.group(1).strip() in SECTION_MAP:
+            flush()
+            current_title, current_body = "", []
+            current_cat = SECTION_MAP[sec_m.group(1).strip()]
+            continue
+        art_m = re.match(r"^\d+\.\s+(.+)$", s)
+        if art_m and len(s) < 120:
+            flush()
+            current_title = art_m.group(1).strip()
+            current_body = []
+            continue
+        current_body.append(s)
+
+    flush()
     return parsed
 
 
@@ -169,14 +240,14 @@ CRITICAL WORD-COUNT & QUALITY RULES:
 - Sentence 2: Specific numbers, percentages, constitutional Articles, Acts, or dates.
 - Sentence 3: Operational mechanism, geographical/economic impact, or key provisions.
 - Sentence 4: Historical milestone or exam-relevant static connection.
-- Auto-classify "category" into one of: CA, APPSC, POLITY, HISTORY, GEOGRAPHY, ECONOMICS, S&T.
+- Keep the assigned Category unless Category is unlabelled, in which case choose one of: CURRENT_AFFAIRS, APPSC, POLITY, HISTORY, GEOGRAPHY, ECONOMICS, S&T.
 
 Return valid JSON:
 {{
   "cards": [
     {{
       "index": 1,
-      "category": "CA" or "APPSC" or "POLITY" or "HISTORY" or "GEOGRAPHY" or "ECONOMICS" or "S&T",
+      "category": "CURRENT_AFFAIRS" or "APPSC" or "POLITY" or "HISTORY" or "GEOGRAPHY" or "ECONOMICS" or "S&T",
       "tag": "e.g. GS-II • Polity or Static • History",
       "headline": "Sharp 8-12 word factual headline",
       "summary_80_words": "75-82 word Inshorts-style factual summary",
@@ -197,13 +268,14 @@ Articles:
             ai = ai_map.get(idx, {})
             headline = ai.get("headline") or b["raw_title"][:95]
             summary_80 = enforce_80_words(ai.get("summary_80_words") or b["raw_body"])
-            cat = (ai.get("category") or b["category"]).upper()
+            cat = b["category"] if b["has_explicit_cat"] else normalize_category(ai.get("category") or b["category"])
+            card_type = "CA" if cat == "CURRENT_AFFAIRS" else "STATIC"
             vq = ai.get("visual_query") or "Parliament of India"
 
             cache_key = f"{date_label}:{b['content_hash']}"
             cache[cache_key] = {
                 "id": f"{date_label.lower()}-{b['content_hash']}",
-                "type": b["type"],
+                "type": card_type,
                 "category": cat,
                 "tag": ai.get("tag") or f"{cat} • {date_label}",
                 "date": date_label,
@@ -227,7 +299,11 @@ def main():
 
     files = glob.glob(os.path.join(ARTICLES_DIR, "*.txt")) + glob.glob(os.path.join(ARTICLES_DIR, "*.md"))
     if not files:
-        print("No files found in articles/ yet. Add a file like articles/12-Dec-2026.txt.")
+        with open("data/daily_feed.json", "w", encoding="utf-8") as f:
+            json.dump([], f)
+        with open("data/archive_feed.json", "w", encoding="utf-8") as f:
+            json.dump([], f)
+        print("No files found in articles/ yet. Reset daily_feed.json and archive_feed.json to [].")
         return
 
     # Sort newest date first
