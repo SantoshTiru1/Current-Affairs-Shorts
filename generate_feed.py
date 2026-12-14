@@ -63,11 +63,13 @@ def fetch_card_image(query: str) -> str:
     return ""
 
 
+
+
 def call_groq_json(prompt: str):
     if not GROQ_API_KEY:
         print("GROQ_API_KEY not set; using deterministic 80-word trimmer.")
         return None
-    for model in ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]:
+    for model in ["llama-3.1-8b-instant", "openai/gpt-oss-120b", "openai/gpt-oss-20b"]:
         try:
             resp = requests.post(
                 "https://api.groq.com/openai/v1/chat/completions",
@@ -75,12 +77,13 @@ def call_groq_json(prompt: str):
                 json={
                     "model": model,
                     "temperature": 0.15,
-                    "response_format": {"type": "json_object"},
+                    "max_tokens": 3500,
                     "messages": [
                         {
                             "role": "system",
                             "content": (
                                 "You are a senior UPSC CSE & APPSC Group-1 editor writing Inshorts-style cards. "
+                                "Output ONLY raw valid JSON starting with { and ending with }. No markdown fences, no commentary. "
                                 "Every 'summary_80_words' MUST be 75 to 82 words long—dense, factual, self-contained, "
                                 "and packed with exact Acts, Articles, numbers, schemes, and historical/geographical facts."
                             )
@@ -88,15 +91,23 @@ def call_groq_json(prompt: str):
                         {"role": "user", "content": prompt}
                     ]
                 },
-                timeout=40
+                timeout=45
             )
             if resp.status_code == 200:
-                return json.loads(resp.json()["choices"][0]["message"]["content"])
-            print(f"Groq {model} HTTP {resp.status_code}: {resp.text[:200]}")
+                raw_content = resp.json()["choices"][0]["message"]["content"]
+                # Strip markdown fences or reasoning tags if present and extract JSON object
+                cleaned = re.sub(r"<think>.*?</think>", "", raw_content, flags=re.S).strip()
+                match = re.search(r"\{.*\}", cleaned, flags=re.S)
+                if match:
+                    return json.loads(match.group(0))
+                print(f"Groq {model} returned non-JSON text: {cleaned[:200]}")
+            else:
+                print(f"Groq {model} HTTP {resp.status_code}: {resp.text[:250]}")
         except Exception as e:
             print(f"Groq {model} error:", e)
             time.sleep(1)
     return None
+
 
 
 def enforce_80_words(text: str) -> str:
