@@ -1,9 +1,11 @@
 import os
 import json
+import time
 import textwrap
 import subprocess
 import traceback
 import requests
+from gtts import gTTS
 from PIL import Image, ImageDraw, ImageFont
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
@@ -44,7 +46,6 @@ def fetch_visual(query: str, idx: int) -> tuple[str, bool]:
         except Exception as e:
             print(f"Pixabay video skipped ({query}):", e)
 
-    # Keyless Wikimedia Commons photo fallback
     try:
         r = requests.get(
             "https://commons.wikimedia.org/w/api.php",
@@ -92,11 +93,9 @@ def make_overlay_png(card: dict, idx: int, total: int) -> str:
     f_head = ImageFont.truetype(font_path, 42)
     f_body = ImageFont.truetype(reg_path, 30)
 
-    # Top-left badge
     draw.rounded_rectangle([60, 50, 620, 112], radius=14, fill=(9, 13, 22, 225), outline=(56, 189, 248, 255), width=2)
     draw.text((84, 65), f"{card.get('tag', 'UPSC BRIEF')[:32]}  ({idx}/{total})", font=f_tag, fill=(56, 189, 248, 255))
 
-    # Bottom lower-third panel
     draw.rounded_rectangle([60, 680, 1860, 1020], radius=24, fill=(9, 13, 22, 235), outline=(39, 51, 73, 255), width=2)
     headline = textwrap.shorten(card.get("headline", ""), width=78, placeholder="...")
     draw.text((95, 705), headline, font=f_head, fill=(255, 255, 255, 255))
@@ -111,10 +110,36 @@ def make_overlay_png(card: dict, idx: int, total: int) -> str:
 
 
 def generate_tts(text: str, out_mp3: str):
-    subprocess.run(
-        ["edge-tts", "--voice", "en-IN-PrabhatNeural", "--rate=+4%", "--text", text, "--write-media", out_mp3],
-        check=True
-    )
+    """Generates narration with edge-tts first, falling back to Indian-English gTTS or offline espeak-ng."""
+    clean_text = " ".join(text.replace("–", "-").replace("—", "-").split())
+
+    # 1. Try edge-tts across two Indian English voices
+    for voice in ("en-IN-PrabhatNeural", "en-IN-NeerjaNeural"):
+        try:
+            subprocess.run(
+                ["edge-tts", "--voice", voice, "--rate=+4%", "--text", clean_text, "--write-media", out_mp3],
+                check=True,
+                capture_output=True,
+                timeout=25
+            )
+            if os.path.exists(out_mp3) and os.path.getsize(out_mp3) > 1000:
+                return
+        except Exception:
+            time.sleep(0.5)
+
+    # 2. Reliable fallback: gTTS (Indian English TLD 'co.in')
+    try:
+        tts = gTTS(text=clean_text, lang="en", tld="co.in", slow=False)
+        tts.save(out_mp3)
+        if os.path.exists(out_mp3) and os.path.getsize(out_mp3) > 1000:
+            return
+    except Exception as e:
+        print("gTTS fallback error:", e)
+
+    # 3. Last-resort offline fallback: espeak-ng + ffmpeg
+    wav_tmp = out_mp3 + ".wav"
+    subprocess.run(["espeak-ng", "-s", "155", "-w", wav_tmp, clean_text], check=True)
+    subprocess.run(["ffmpeg", "-y", "-i", wav_tmp, "-c:a", "libmp3lame", out_mp3], check=True)
 
 
 def get_audio_duration(mp3_path: str) -> float:
@@ -203,7 +228,7 @@ def render_quiz_segments(cards: list[dict]) -> list[str]:
         q_mp3 = os.path.join(WORK_DIR, f"quiz_q_{q_idx}.mp3")
         spoken_q = f"Prelims Quiz Question {q_idx}. {c['quizQ']}. " + ". ".join(opts)
         generate_tts(spoken_q, q_mp3)
-        q_dur = get_audio_duration(q_mp3) + 4.5  # 4.5s pause for viewers to think
+        q_dur = get_audio_duration(q_mp3) + 4.5
 
         q_mp4 = os.path.join(WORK_DIR, f"quiz_seg_q_{q_idx}.mp4")
         subprocess.run([
