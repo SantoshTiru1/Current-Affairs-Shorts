@@ -75,7 +75,7 @@ def fetch_latest_rss_items() -> list[dict]:
             if r.status_code != 200:
                 continue
             root = ET.fromstring(r.content)
-            for elem in root.findall(".//item")[:15]:
+            for elem in root.findall(".//item")[:10]:
                 title = clean_html(elem.findtext("title"))
                 link = (elem.findtext("link") or "").strip()
                 desc = clean_html(elem.findtext("description"))
@@ -102,7 +102,7 @@ def fetch_latest_rss_items() -> list[dict]:
                 items.append({
                     "source": source_name,
                     "title": title,
-                    "summary": desc[:600],
+                    "summary": desc[:320],
                     "url": link
                 })
         except Exception as e:
@@ -113,11 +113,12 @@ def fetch_latest_rss_items() -> list[dict]:
 
 
 def call_free_llm_json(prompt: str) -> dict:
-    """Calls free-tier Gemini Flash (without paid Search Grounding) with automatic Groq fallback."""
+    """Calls active Dec-2026 free-tier Gemini Flash models with active Groq GPT-OSS fallback."""
     last_err = ""
 
+    # 1. Active Google AI Studio models (without paid google_search tool)
     if GEMINI_API_KEY:
-        for model in ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-2.0-flash-lite"]:
+        for model in ["gemini-3.5-flash-lite", "gemini-3.8-flash"]:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
             payload = {
                 "contents": [{"parts": [{"text": prompt}]}],
@@ -127,7 +128,7 @@ def call_free_llm_json(prompt: str) -> dict:
                 }
             }
             try:
-                r = requests.post(url, headers={"Content-Type": "application/json"}, json=payload, timeout=55)
+                r = requests.post(url, headers={"Content-Type": "application/json"}, json=payload, timeout=60)
                 if r.status_code == 200:
                     parts = r.json()["candidates"][0]["content"]["parts"]
                     text = "".join(p.get("text", "") for p in parts).strip()
@@ -135,15 +136,16 @@ def call_free_llm_json(prompt: str) -> dict:
                     if match:
                         print(f"LLM succeeded via Gemini ({model}).")
                         return json.loads(match.group(0))
-                last_err = f"Gemini {model} HTTP {r.status_code}: {r.text[:220]}"
+                last_err = f"Gemini {model} HTTP {r.status_code}: {r.text[:240]}"
                 print(last_err)
             except Exception as e:
                 last_err = f"Gemini {model} exception: {e}"
                 print(last_err)
-            time.sleep(1.5)
+            time.sleep(2.0)
 
+    # 2. Active Groq free-tier models (openai/gpt-oss-120b and openai/gpt-oss-20b)
     if GROQ_API_KEY:
-        for model in ["llama-3.1-8b-instant", "llama-3.3-70b-versatile"]:
+        for model in ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]:
             try:
                 r = requests.post(
                     "https://api.groq.com/openai/v1/chat/completions",
@@ -151,37 +153,39 @@ def call_free_llm_json(prompt: str) -> dict:
                     json={
                         "model": model,
                         "temperature": 0.15,
-                        "max_tokens": 4000,
+                        "max_tokens": 4500,
                         "messages": [
                             {
                                 "role": "system",
-                                "content": "Output ONLY valid raw JSON starting with { and ending with }. No markdown fences."
+                                "content": "Output ONLY valid raw JSON starting with { and ending with }. No markdown fences or commentary."
                             },
                             {"role": "user", "content": prompt}
                         ]
                     },
-                    timeout=55
+                    timeout=60
                 )
                 if r.status_code == 200:
-                    text = r.json()["choices"][0]["message"]["content"].strip()
-                    match = re.search(r"\{.*\}", text, flags=re.S)
+                    raw_text = r.json()["choices"][0]["message"]["content"]
+                    cleaned = re.sub(r"<think>.*?</think>", "", raw_text, flags=re.S).strip()
+                    match = re.search(r"\{.*\}", cleaned, flags=re.S)
                     if match:
                         print(f"LLM succeeded via Groq ({model}).")
                         return json.loads(match.group(0))
-                last_err = f"Groq {model} HTTP {r.status_code}: {r.text[:220]}"
+                last_err = f"Groq {model} HTTP {r.status_code}: {r.text[:240]}"
                 print(last_err)
             except Exception as e:
                 last_err = f"Groq {model} exception: {e}"
                 print(last_err)
-            time.sleep(1.5)
+            time.sleep(2.0)
 
     raise RuntimeError(f"All free LLM endpoints failed. Last error: {last_err}")
 
 
 def build_daily_upsc_cards(rss_items: list[dict]) -> list[dict]:
+    # Keep top 36 items compact so prompt stays well under free-tier TPM limits
     digest = "\n".join(
         [f"[{i}] ({it['source']}) {it['title']} — {it['summary']} | URL: {it['url']}"
-         for i, it in enumerate(rss_items[:55], start=1)]
+         for i, it in enumerate(rss_items[:36], start=1)]
     )
 
     prompt = f"""
