@@ -30,6 +30,7 @@ jobs:
       - name: Step 1 — Fetch Grounded Daily Current Affairs (80 Words + Quiz)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python generate_feed.py
 
       - name: Step 2 — Commit & Publish JSON Feeds + YT Community Quizzes
