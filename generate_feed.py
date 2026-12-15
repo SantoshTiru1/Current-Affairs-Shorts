@@ -1,6 +1,6 @@
 import os
 import re
-import glob
+import sys
 import json
 import time
 import hashlib
@@ -12,19 +12,12 @@ NOW_IST = datetime.now(IST)
 TODAY_LABEL = NOW_IST.strftime("%d-%b-%Y")       # e.g., 15-Dec-2026
 TODAY_LONG = NOW_IST.strftime("%B %d, %Y")      # e.g., December 15, 2026
 
-GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 ARCHIVE_FILE = "data/archive_feed.json"
 DAILY_FILE = "data/daily_feed.json"
 YT_QUIZ_EXPORT = "data/youtube_community_quizzes.txt"
 
-SUBJECTS = [
-    ("POLITY", "Polity & Governance (Constitutional bodies, Supreme Court rulings, Parliament, Bills, Federalism, Welfare Schemes)"),
-    ("ECONOMICS", "Indian Economy (RBI Monetary Policy, Fiscal Policy, Inflation, Trade Agreements, Infrastructure, Agriculture)"),
-    ("GEOGRAPHY", "Geography & Environment (Climate, Biodiversity, National Parks, Rivers, Disasters, Critical Minerals, Mapping)"),
-    ("HISTORY", "History, Art & Culture (Archaeological discoveries, Heritage sites, GI tags, Historical anniversaries, Personalities in news)"),
-    ("S&T", "Science & Technology (ISRO space missions, Defence tech, Biotechnology, AI/Quantum computing, Health & Diseases)"),
-    ("CURRENT_AFFAIRS", "International Relations & APPSC/National Updates (Bilateral summits, Multilateral groupings, Defence exercises, Andhra Pradesh governance)")
-]
+MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
 
 
 def make_id(text: str) -> str:
@@ -51,75 +44,96 @@ def enforce_80_words(text: str) -> str:
     return res
 
 
-def call_gemini_grounded_json(prompt: str) -> dict:
-    """Calls Gemini Flash with live Google Search Grounding enabled to fetch real-time UPSC news."""
+def call_gemini(prompt: str, use_search: bool = False) -> str:
+    """Calls Gemini Flash via Google AI Studio REST API with clear diagnostics."""
     if not GEMINI_API_KEY:
-        print("ERROR: GEMINI_API_KEY is missing in GitHub Secrets!")
-        return {}
+        raise RuntimeError("GEMINI_API_KEY secret is empty or not set in GitHub Actions!")
 
-    # gemini-3.5-flash-lite is the active 2026 replacement for gemini-2.5-flash; gemini-3.8-flash is fallback
-    for model in ["gemini-3.5-flash-lite", "gemini-3.8-flash"]:
+    last_err = ""
+    for model in MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0.15}
+        }
+        if use_search:
+            payload["tools"] = [{"google_search": {}}]
+        else:
+            payload["generationConfig"]["responseMimeType"] = "application/json"
+
         try:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
-            payload = {
-                "contents": [{"parts": [{"text": prompt}]}],
-                "tools": [{"google_search": {}}],
-                "generationConfig": {
-                    "temperature": 0.15
-                }
-            }
-            r = requests.post(url, headers={"Content-Type": "application/json"}, json=payload, timeout=60)
+            r = requests.post(url, headers={"Content-Type": "application/json"}, json=payload, timeout=65)
             if r.status_code == 200:
                 candidates = r.json().get("candidates", [])
-                if not candidates:
-                    continue
-                parts = candidates[0].get("content", {}).get("parts", [])
-                full_text = "".join(p.get("text", "") for p in parts).strip()
-                # Extract JSON object cleanly (Google Search Grounding responses do not use responseMimeType=application/json)
-                match = re.search(r"\{.*\}", full_text, flags=re.S)
-                if match:
-                    return json.loads(match.group(0))
-                print(f"{model} returned non-JSON response: {full_text[:250]}")
-            else:
-                print(f"{model} HTTP {r.status_code}: {r.text[:250]}")
+                if candidates:
+                    parts = candidates[0].get("content", {}).get("parts", [])
+                    text = "".join(p.get("text", "") for p in parts).strip()
+                    if text:
+                        print(f"Gemini call succeeded using {model} (search={use_search}).")
+                        return text
+            last_err = f"{model} HTTP {r.status_code}: {r.text[:300]}"
+            print(last_err)
         except Exception as e:
-            print(f"{model} exception:", e)
-            time.sleep(1.5)
-    return {}
+            last_err = f"{model} exception: {e}"
+            print(last_err)
+        time.sleep(1.5)
+
+    raise RuntimeError(f"All Gemini models failed. Last error: {last_err}")
 
 
-def fetch_daily_upsc_cards() -> list[dict]:
-    """Fetches 2 verified UPSC-standard current affairs cards per subject (12 cards total) using Google Search Grounding."""
-    subject_spec = "\n".join([f"- {code}: {desc}" for code, desc in SUBJECTS])
-
+def stage1_fetch_raw_news_for_today() -> str:
+    """Stage 1: Uses Gemini + Google Search Grounding to gather verified UPSC news for TODAY_LABEL."""
     prompt = f"""
 Today's date is {TODAY_LONG} ({TODAY_LABEL}).
-Use Google Search to find the most important, verified Indian and global current affairs from the last 24 to 48 hours relevant to UPSC Civil Services Prelims/Mains and APPSC Group-1.
-Strictly avoid coaching-site promos, exam calendars, or unverified rumors. Rely on PIB, The Hindu, Indian Express, RBI, Supreme Court, ISRO, and official releases.
+Search Google for the most important, verified Indian and international news events from {TODAY_LONG} and the past 24 hours that are directly relevant to UPSC Civil Services (Prelims & Mains) and APPSC Group-1.
 
-Generate **12 cards total** — **exactly 2 distinct topics for each of the 6 categories** below:
-{subject_spec}
+Find at least 12 distinct, concrete news items covering:
+- Indian Polity, Governance, Supreme Court rulings, Parliament, Bills, Commissions
+- Indian Economy, RBI, Fiscal Policy, Trade, Infrastructure, Agriculture
+- Geography, Environment, Biodiversity, Climate, Rivers, Disasters, Mapping
+- History, Art & Culture, Archaeological finds, Heritage, GI Tags, Anniversaries
+- Science & Technology, ISRO, Defence, Biotechnology, AI/Quantum, Health
+- International Relations, Bilateral Summits, Treaties & Andhra Pradesh (APPSC) updates
 
-STRICT EDITORIAL RULES FOR EVERY CARD:
-1. "headline": Sharp 8–12 word factual news headline.
-2. "summary_80_words": **STRICTLY 75 to 82 words** (4 complete, dense factual sentences in Inshorts style):
+For each news item, list the factual headline, official source (PIB, The Hindu, Indian Express, RBI, ISRO, etc.), source URL, and all key factual details (exact names, Articles, Acts, numbers, dates, locations).
+"""
+    return call_gemini(prompt, use_search=True)
+
+
+def stage2_sort_summarize_and_quiz(raw_news_digest: str) -> list[dict]:
+    """Stage 2: Uses Gemini to sort by subject, summarize into strict 80 words, and craft UPSC Prelims MCQs."""
+    prompt = f"""
+You are a senior UPSC CSE & APPSC Group-1 faculty editor.
+From the verified news digest below for {TODAY_LONG} ({TODAY_LABEL}), select the 12 strongest exam-relevant topics and sort them across these 6 subjects (aim for 2 cards per subject):
+- POLITY
+- ECONOMICS
+- GEOGRAPHY
+- HISTORY
+- S&T
+- CURRENT_AFFAIRS
+
+STRICT RULES FOR EACH CARD:
+1. "category": Must be one of: "POLITY", "ECONOMICS", "GEOGRAPHY", "HISTORY", "S&T", "CURRENT_AFFAIRS".
+2. "tag": e.g. "Polity • {TODAY_LABEL}", "Economics • {TODAY_LABEL}", "Geography • {TODAY_LABEL}", "History • {TODAY_LABEL}", "S&T • {TODAY_LABEL}", or "Current Affairs • {TODAY_LABEL}".
+3. "headline": Crisp 8–12 word factual news headline.
+4. "summary_80_words": **STRICTLY 75 to 82 words** (4 complete, information-dense factual sentences in Inshorts style):
    - Sentence 1: Core event/policy/ruling + exact Ministry, Court, or institution.
-   - Sentence 2: Specific numbers, percentages, constitutional Articles, Acts, or treaty clauses.
-   - Sentence 3: Operational mechanism, geographical/economic significance, or static link.
-   - Sentence 4: Key background milestone or broader impact.
-3. "quizQ": A genuine, exam-standard UPSC Prelims MCQ testing a specific fact, Article, or provision from that news item. Prefer multi-statement format ("Consider the following statements:\\n1. ...\\n2. ...\\nWhich of the statements given above is/are correct?").
-4. "quizOptions": Exactly 4 options: ["A) 1 only", "B) 2 only", "C) Both 1 and 2", "D) Neither 1 nor 2"] (or 4 concise factual options).
-5. "quizA": Exact correct option + 1-sentence authoritative explanation.
+   - Sentence 2: Specific numbers, percentages, constitutional Articles, Acts, or dates.
+   - Sentence 3: Operational mechanism, geographical/economic impact, or static linkage.
+   - Sentence 4: Broader strategic, historical, or exam significance.
+5. "quizQ": A genuine UPSC Prelims standard MCQ testing a specific fact, Article, or provision from that news item. Prefer multi-statement format ("Consider the following statements:\\n1. ...\\n2. ...\\nWhich of the statements given above is/are correct?").
+6. "quizOptions": Exactly 4 options: ["A) 1 only", "B) 2 only", "C) Both 1 and 2", "D) Neither 1 nor 2"] (or 4 concise factual options).
+7. "quizA": Exact correct option + 1-sentence authoritative explanation.
 
-Output ONLY raw valid JSON (no markdown fences):
+Return ONLY valid JSON:
 {{
   "cards": [
     {{
       "category": "POLITY",
-      "tag": "Current Affairs • Polity",
+      "tag": "Polity • {TODAY_LABEL}",
       "headline": "...",
       "summary_80_words": "...",
-      "source_name": "e.g. PIB / The Hindu",
+      "source_name": "PIB / The Hindu",
       "source_url": "https://...",
       "quizQ": "...",
       "quizOptions": ["A) ...", "B) ...", "C) ...", "D) ..."],
@@ -127,9 +141,17 @@ Output ONLY raw valid JSON (no markdown fences):
     }}
   ]
 }}
+
+Verified News Digest for {TODAY_LABEL}:
+{raw_news_digest[:18000]}
 """
-    data = call_gemini_grounded_json(prompt)
-    raw_cards = data.get("cards", [])
+    raw_json = call_gemini(prompt, use_search=False)
+    match = re.search(r"\{.*\}", raw_json, flags=re.S)
+    if not match:
+        raise RuntimeError(f"Stage 2 did not return valid JSON: {raw_json[:300]}")
+
+    parsed = json.loads(match.group(0))
+    raw_cards = parsed.get("cards", [])
     final_cards = []
 
     for c in raw_cards:
@@ -142,9 +164,8 @@ Output ONLY raw valid JSON (no markdown fences):
         if not headline or not summary:
             continue
 
-        card_id = f"{TODAY_LABEL.lower()}-{make_id(cat + headline)}"
         final_cards.append({
-            "id": card_id,
+            "id": f"{TODAY_LABEL.lower()}-{make_id(cat + headline)}",
             "type": "CA" if cat == "CURRENT_AFFAIRS" else "STATIC",
             "category": cat,
             "tag": c.get("tag") or f"{cat.replace('_', ' ')} • {TODAY_LABEL}",
@@ -164,7 +185,6 @@ Output ONLY raw valid JSON (no markdown fences):
 
 
 def export_youtube_community_quizzes(cards: list[dict]):
-    """Saves ready-to-paste YouTube Community Tab Quiz blocks formatted to YouTube's character limits."""
     lines = [
         f"YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC ({TODAY_LABEL})",
         "Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:\n",
@@ -188,17 +208,19 @@ def export_youtube_community_quizzes(cards: list[dict]):
 
 def main():
     os.makedirs("data", exist_ok=True)
+    print(f"Starting Autonomous UPSC Current Affairs Pipeline for {TODAY_LABEL}...")
 
-    today_cards = fetch_daily_upsc_cards()
+    raw_news = stage1_fetch_raw_news_for_today()
+    today_cards = stage2_sort_summarize_and_quiz(raw_news)
+
     if not today_cards:
-        print("No cards generated today; keeping existing archive intact.")
-        return
+        raise RuntimeError(f"0 cards generated for {TODAY_LABEL}; aborting so stale data is not published.")
 
-    # Save today's cards for daily YouTube briefing video
+    # 1. Write ONLY today's cards to daily_feed.json (used by YouTube video renderer)
     with open(DAILY_FILE, "w", encoding="utf-8") as f:
         json.dump(today_cards, f, indent=2, ensure_ascii=False)
 
-    # Load full historical archive and prepend today's cards (preserving all previous dates)
+    # 2. Prepend today's cards to archive_feed.json (preserving 14-Dec-2026 and all past dates)
     existing_archive = []
     if os.path.exists(ARCHIVE_FILE) and os.path.getsize(ARCHIVE_FILE) > 5:
         try:
@@ -207,7 +229,6 @@ def main():
         except Exception:
             existing_archive = []
 
-    # Replace only today's date entries if re-run on the same day, keeping all past dates untouched
     past_cards = [item for item in existing_archive if item.get("date") != TODAY_LABEL]
     merged_archive = today_cards + past_cards
 
@@ -215,8 +236,12 @@ def main():
         json.dump(merged_archive[:2500], f, indent=2, ensure_ascii=False)
 
     export_youtube_community_quizzes(today_cards)
-    print(f"Generated {len(today_cards)} grounded UPSC cards for {TODAY_LABEL} (Total Archive: {len(merged_archive)}).")
+    print(f"SUCCESS: Published {len(today_cards)} cards for {TODAY_LABEL} (Total Archive: {len(merged_archive)}).")
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as exc:
+        print(f"PIPELINE ERROR: {exc}", file=sys.stderr)
+        sys.exit(1)
