@@ -4,6 +4,7 @@ import time
 import textwrap
 import subprocess
 import traceback
+from datetime import datetime, timezone, timedelta
 from gtts import gTTS
 from PIL import Image, ImageDraw, ImageFont
 from google.oauth2.credentials import Credentials
@@ -125,7 +126,6 @@ def render_segment(card: dict, idx: int, total: int) -> str:
     slide_png = make_clean_slide_png(card, idx, total)
     seg_mp4 = os.path.join(WORK_DIR, f"seg_{idx}.mp4")
 
-    # Gentle broadcast zoom motion on the clean study slide (no stock photos)
     cmd = [
         "ffmpeg", "-y", "-loop", "1", "-i", slide_png, "-i", mp3_path,
         "-vf", "scale=2016:1134,zoompan=z='min(zoom+0.0004,1.04)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1920x1080:fps=25",
@@ -231,7 +231,7 @@ def upload_to_youtube(video_path: str, date_str: str, cards: list[dict]):
     )
     youtube = build("youtube", "v3", credentials=creds)
 
-    topics = "\n".join([f"• {c.get('headline', '')}" for c in cards[:10]])
+    topics = "\n".join([f"• {c.get('headline', '')}" for c in cards[:12]])
     quiz_lines = "\n\n".join(
         [f"Q{i}. {c['quizQ']}\n" + "\n".join(c.get("quizOptions", []))
          for i, c in enumerate(cards[:5], 1) if c.get("quizQ")]
@@ -270,8 +270,15 @@ def main():
         print("Empty card list; skipping video render.")
         return
 
-    cards = cards[:10]
-    date_str = cards[0].get("date", "Daily Brief")
+    # Fail-fast guard: ensure daily_feed.json matches today's IST date
+    today_ist = datetime.now(timezone(timedelta(hours=5, minutes=30))).strftime("%d-%b-%Y")
+    if cards[0].get("date") != today_ist:
+        raise RuntimeError(
+            f"Refusing to render stale video: daily_feed.json is dated {cards[0].get('date')}, expected {today_ist}."
+        )
+
+    cards = cards[:12]
+    date_str = cards[0].get("date", today_ist)
     segments = []
 
     for idx, card in enumerate(cards, start=1):
