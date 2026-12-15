@@ -5,6 +5,8 @@ import json
 import time
 import hashlib
 import requests
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -13,15 +15,31 @@ TODAY_LABEL = NOW_IST.strftime("%d-%b-%Y")       # e.g., 15-Dec-2026
 TODAY_LONG = NOW_IST.strftime("%B %d, %Y")      # e.g., December 15, 2026
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
+
 ARCHIVE_FILE = "data/archive_feed.json"
 DAILY_FILE = "data/daily_feed.json"
 YT_QUIZ_EXPORT = "data/youtube_community_quizzes.txt"
 
-MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
+# Free, keyless official & national UPSC news RSS feeds
+RSS_FEEDS = [
+    ("PIB India", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"),
+    ("The Hindu National", "https://www.thehindu.com/news/national/feeder/default.rss"),
+    ("The Hindu Economy", "https://www.thehindu.com/business/Economy/feeder/default.rss"),
+    ("The Hindu Sci-Tech", "https://www.thehindu.com/sci-tech/feeder/default.rss"),
+    ("The Hindu International", "https://www.thehindu.com/news/international/feeder/default.rss"),
+    ("Indian Express Explained", "https://indianexpress.com/section/explained/feed/"),
+    ("Indian Express India", "https://indianexpress.com/section/india/feed/"),
+]
 
 
 def make_id(text: str) -> str:
     return hashlib.md5(text.encode("utf-8")).hexdigest()[:12]
+
+
+def clean_html(raw: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", raw or "")
+    return re.sub(r"\s+", " ", text).strip()
 
 
 def enforce_80_words(text: str) -> str:
@@ -44,67 +62,132 @@ def enforce_80_words(text: str) -> str:
     return res
 
 
-def call_gemini(prompt: str, use_search: bool = False) -> str:
-    """Calls Gemini Flash via Google AI Studio REST API with clear diagnostics."""
-    if not GEMINI_API_KEY:
-        raise RuntimeError("GEMINI_API_KEY secret is empty or not set in GitHub Actions!")
+def fetch_latest_rss_items() -> list[dict]:
+    """Fetches fresh articles from the last 36 hours across PIB, The Hindu, and Indian Express."""
+    headers = {"User-Agent": "Mozilla/5.0 (UPSC-APPSC-Shorts/1.0)"}
+    cutoff = NOW_IST - timedelta(hours=36)
+    items = []
+    seen_titles = set()
 
-    last_err = ""
-    for model in MODELS:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
-        payload = {
-            "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": 0.15}
-        }
-        if use_search:
-            payload["tools"] = [{"google_search": {}}]
-        else:
-            payload["generationConfig"]["responseMimeType"] = "application/json"
-
+    for source_name, feed_url in RSS_FEEDS:
         try:
-            r = requests.post(url, headers={"Content-Type": "application/json"}, json=payload, timeout=65)
-            if r.status_code == 200:
-                candidates = r.json().get("candidates", [])
-                if candidates:
-                    parts = candidates[0].get("content", {}).get("parts", [])
-                    text = "".join(p.get("text", "") for p in parts).strip()
-                    if text:
-                        print(f"Gemini call succeeded using {model} (search={use_search}).")
-                        return text
-            last_err = f"{model} HTTP {r.status_code}: {r.text[:300]}"
-            print(last_err)
+            r = requests.get(feed_url, headers=headers, timeout=15)
+            if r.status_code != 200:
+                continue
+            root = ET.fromstring(r.content)
+            for elem in root.findall(".//item")[:15]:
+                title = clean_html(elem.findtext("title"))
+                link = (elem.findtext("link") or "").strip()
+                desc = clean_html(elem.findtext("description"))
+                pub_raw = elem.findtext("pubDate") or ""
+
+                if not title or title.lower() in seen_titles:
+                    continue
+
+                is_recent = True
+                if pub_raw:
+                    try:
+                        pub_dt = parsedate_to_datetime(pub_raw)
+                        if pub_dt.tzinfo is None:
+                            pub_dt = pub_dt.replace(tzinfo=timezone.utc)
+                        if pub_dt < cutoff:
+                            is_recent = False
+                    except Exception:
+                        pass
+
+                if not is_recent:
+                    continue
+
+                seen_titles.add(title.lower())
+                items.append({
+                    "source": source_name,
+                    "title": title,
+                    "summary": desc[:600],
+                    "url": link
+                })
         except Exception as e:
-            last_err = f"{model} exception: {e}"
-            print(last_err)
-        time.sleep(1.5)
+            print(f"RSS fetch note ({source_name}):", e)
 
-    raise RuntimeError(f"All Gemini models failed. Last error: {last_err}")
-
-
-def stage1_fetch_raw_news_for_today() -> str:
-    """Stage 1: Uses Gemini + Google Search Grounding to gather verified UPSC news for TODAY_LABEL."""
-    prompt = f"""
-Today's date is {TODAY_LONG} ({TODAY_LABEL}).
-Search Google for the most important, verified Indian and international news events from {TODAY_LONG} and the past 24 hours that are directly relevant to UPSC Civil Services (Prelims & Mains) and APPSC Group-1.
-
-Find at least 12 distinct, concrete news items covering:
-- Indian Polity, Governance, Supreme Court rulings, Parliament, Bills, Commissions
-- Indian Economy, RBI, Fiscal Policy, Trade, Infrastructure, Agriculture
-- Geography, Environment, Biodiversity, Climate, Rivers, Disasters, Mapping
-- History, Art & Culture, Archaeological finds, Heritage, GI Tags, Anniversaries
-- Science & Technology, ISRO, Defence, Biotechnology, AI/Quantum, Health
-- International Relations, Bilateral Summits, Treaties & Andhra Pradesh (APPSC) updates
-
-For each news item, list the factual headline, official source (PIB, The Hindu, Indian Express, RBI, ISRO, etc.), source URL, and all key factual details (exact names, Articles, Acts, numbers, dates, locations).
-"""
-    return call_gemini(prompt, use_search=True)
+    print(f"Fetched {len(items)} fresh news items from RSS feeds for {TODAY_LABEL}.")
+    return items
 
 
-def stage2_sort_summarize_and_quiz(raw_news_digest: str) -> list[dict]:
-    """Stage 2: Uses Gemini to sort by subject, summarize into strict 80 words, and craft UPSC Prelims MCQs."""
+def call_free_llm_json(prompt: str) -> dict:
+    """Calls free-tier Gemini Flash (without paid Search Grounding) with automatic Groq fallback."""
+    last_err = ""
+
+    if GEMINI_API_KEY:
+        for model in ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-2.0-flash-lite"]:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
+            payload = {
+                "contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {
+                    "temperature": 0.15,
+                    "responseMimeType": "application/json"
+                }
+            }
+            try:
+                r = requests.post(url, headers={"Content-Type": "application/json"}, json=payload, timeout=55)
+                if r.status_code == 200:
+                    parts = r.json()["candidates"][0]["content"]["parts"]
+                    text = "".join(p.get("text", "") for p in parts).strip()
+                    match = re.search(r"\{.*\}", text, flags=re.S)
+                    if match:
+                        print(f"LLM succeeded via Gemini ({model}).")
+                        return json.loads(match.group(0))
+                last_err = f"Gemini {model} HTTP {r.status_code}: {r.text[:220]}"
+                print(last_err)
+            except Exception as e:
+                last_err = f"Gemini {model} exception: {e}"
+                print(last_err)
+            time.sleep(1.5)
+
+    if GROQ_API_KEY:
+        for model in ["llama-3.1-8b-instant", "llama-3.3-70b-versatile"]:
+            try:
+                r = requests.post(
+                    "https://api.groq.com/openai/v1/chat/completions",
+                    headers={"Authorization": f"Bearer {GROQ_API_KEY}", "Content-Type": "application/json"},
+                    json={
+                        "model": model,
+                        "temperature": 0.15,
+                        "max_tokens": 4000,
+                        "messages": [
+                            {
+                                "role": "system",
+                                "content": "Output ONLY valid raw JSON starting with { and ending with }. No markdown fences."
+                            },
+                            {"role": "user", "content": prompt}
+                        ]
+                    },
+                    timeout=55
+                )
+                if r.status_code == 200:
+                    text = r.json()["choices"][0]["message"]["content"].strip()
+                    match = re.search(r"\{.*\}", text, flags=re.S)
+                    if match:
+                        print(f"LLM succeeded via Groq ({model}).")
+                        return json.loads(match.group(0))
+                last_err = f"Groq {model} HTTP {r.status_code}: {r.text[:220]}"
+                print(last_err)
+            except Exception as e:
+                last_err = f"Groq {model} exception: {e}"
+                print(last_err)
+            time.sleep(1.5)
+
+    raise RuntimeError(f"All free LLM endpoints failed. Last error: {last_err}")
+
+
+def build_daily_upsc_cards(rss_items: list[dict]) -> list[dict]:
+    digest = "\n".join(
+        [f"[{i}] ({it['source']}) {it['title']} — {it['summary']} | URL: {it['url']}"
+         for i, it in enumerate(rss_items[:55], start=1)]
+    )
+
     prompt = f"""
 You are a senior UPSC CSE & APPSC Group-1 faculty editor.
-From the verified news digest below for {TODAY_LONG} ({TODAY_LABEL}), select the 12 strongest exam-relevant topics and sort them across these 6 subjects (aim for 2 cards per subject):
+Today's date is {TODAY_LONG} ({TODAY_LABEL}).
+From the verified news feed items below, select the 12 most exam-relevant topics and classify them across these 6 subjects (aim for 2 cards per subject):
 - POLITY
 - ECONOMICS
 - GEOGRAPHY
@@ -112,10 +195,10 @@ From the verified news digest below for {TODAY_LONG} ({TODAY_LABEL}), select the
 - S&T
 - CURRENT_AFFAIRS
 
-STRICT RULES FOR EACH CARD:
+STRICT EDITORIAL RULES:
 1. "category": Must be one of: "POLITY", "ECONOMICS", "GEOGRAPHY", "HISTORY", "S&T", "CURRENT_AFFAIRS".
 2. "tag": e.g. "Polity • {TODAY_LABEL}", "Economics • {TODAY_LABEL}", "Geography • {TODAY_LABEL}", "History • {TODAY_LABEL}", "S&T • {TODAY_LABEL}", or "Current Affairs • {TODAY_LABEL}".
-3. "headline": Crisp 8–12 word factual news headline.
+3. "headline": Sharp 8–12 word factual news headline.
 4. "summary_80_words": **STRICTLY 75 to 82 words** (4 complete, information-dense factual sentences in Inshorts style):
    - Sentence 1: Core event/policy/ruling + exact Ministry, Court, or institution.
    - Sentence 2: Specific numbers, percentages, constitutional Articles, Acts, or dates.
@@ -133,7 +216,7 @@ Return ONLY valid JSON:
       "tag": "Polity • {TODAY_LABEL}",
       "headline": "...",
       "summary_80_words": "...",
-      "source_name": "PIB / The Hindu",
+      "source_name": "PIB India",
       "source_url": "https://...",
       "quizQ": "...",
       "quizOptions": ["A) ...", "B) ...", "C) ...", "D) ..."],
@@ -142,15 +225,10 @@ Return ONLY valid JSON:
   ]
 }}
 
-Verified News Digest for {TODAY_LABEL}:
-{raw_news_digest[:18000]}
+News Feed Items for {TODAY_LABEL}:
+{digest}
 """
-    raw_json = call_gemini(prompt, use_search=False)
-    match = re.search(r"\{.*\}", raw_json, flags=re.S)
-    if not match:
-        raise RuntimeError(f"Stage 2 did not return valid JSON: {raw_json[:300]}")
-
-    parsed = json.loads(match.group(0))
+    parsed = call_free_llm_json(prompt)
     raw_cards = parsed.get("cards", [])
     final_cards = []
 
@@ -210,17 +288,17 @@ def main():
     os.makedirs("data", exist_ok=True)
     print(f"Starting Autonomous UPSC Current Affairs Pipeline for {TODAY_LABEL}...")
 
-    raw_news = stage1_fetch_raw_news_for_today()
-    today_cards = stage2_sort_summarize_and_quiz(raw_news)
+    rss_items = fetch_latest_rss_items()
+    if not rss_items:
+        raise RuntimeError(f"No fresh RSS news items fetched for {TODAY_LABEL}.")
 
+    today_cards = build_daily_upsc_cards(rss_items)
     if not today_cards:
         raise RuntimeError(f"0 cards generated for {TODAY_LABEL}; aborting so stale data is not published.")
 
-    # 1. Write ONLY today's cards to daily_feed.json (used by YouTube video renderer)
     with open(DAILY_FILE, "w", encoding="utf-8") as f:
         json.dump(today_cards, f, indent=2, ensure_ascii=False)
 
-    # 2. Prepend today's cards to archive_feed.json (preserving 14-Dec-2026 and all past dates)
     existing_archive = []
     if os.path.exists(ARCHIVE_FILE) and os.path.getsize(ARCHIVE_FILE) > 5:
         try:
