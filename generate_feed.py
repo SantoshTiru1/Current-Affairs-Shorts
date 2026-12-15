@@ -5,39 +5,36 @@ import json
 import time
 import hashlib
 import requests
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
+
+IST = timezone(timedelta(hours=5, minutes=30))
+NOW_IST = datetime.now(IST)
+TODAY_LABEL = NOW_IST.strftime("%d-%b-%Y")       # e.g., 15-Dec-2026
+TODAY_LONG = NOW_IST.strftime("%B %d, %Y")      # e.g., December 15, 2026
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
-OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434/api/generate")
-OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "llama3.1:8b")
-
-ARTICLES_DIR = "articles"
-CACHE_FILE = "data/processed_cache.json"
+ARCHIVE_FILE = "data/archive_feed.json"
+DAILY_FILE = "data/daily_feed.json"
 YT_QUIZ_EXPORT = "data/youtube_community_quizzes.txt"
 
-SECTION_MAP = {
-    "POLITY": "POLITY",
-    "HISTORY": "HISTORY",
-    "GEOGRAPHY": "GEOGRAPHY",
-    "ECONOMY": "ECONOMICS",
-    "ECONOMICS": "ECONOMICS",
-    "SCIENCE & TECHNOLOGY": "S&T",
-    "SCIENCE AND TECHNOLOGY": "S&T",
-    "S&T": "S&T",
-    "INTERNATIONAL RELATIONS": "CURRENT_AFFAIRS",
-    "CURRENT AFFAIRS": "CURRENT_AFFAIRS",
-    "APPSC": "APPSC"
-}
+SUBJECTS = [
+    ("POLITY", "Polity & Governance (Constitutional bodies, Supreme Court rulings, Parliament, Bills, Federalism, Welfare Schemes)"),
+    ("ECONOMICS", "Indian Economy (RBI Monetary Policy, Fiscal Policy, Inflation, Trade Agreements, Infrastructure, Agriculture)"),
+    ("GEOGRAPHY", "Geography & Environment (Climate, Biodiversity, National Parks, Rivers, Disasters, Critical Minerals, Mapping)"),
+    ("HISTORY", "History, Art & Culture (Archaeological discoveries, Heritage sites, GI tags, Historical anniversaries, Personalities in news)"),
+    ("S&T", "Science & Technology (ISRO space missions, Defence tech, Biotechnology, AI/Quantum computing, Health & Diseases)"),
+    ("CURRENT_AFFAIRS", "International Relations & APPSC/National Updates (Bilateral summits, Multilateral groupings, Defence exercises, Andhra Pradesh governance)")
+]
 
 
 def make_id(text: str) -> str:
     return hashlib.md5(text.encode("utf-8")).hexdigest()[:12]
 
 
-def sentence_trim_80_words(text: str) -> str:
+def enforce_80_words(text: str) -> str:
     clean = re.sub(r"\s+", " ", text).strip()
     words = clean.split()
-    if 68 <= len(words) <= 86:
+    if 70 <= len(words) <= 85:
         return clean
     sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", clean) if s.strip()]
     out, total = [], 0
@@ -48,193 +45,132 @@ def sentence_trim_80_words(text: str) -> str:
             total += w
         else:
             break
-    result = " ".join(out)
-    if len(result.split()) > 85:
-        result = " ".join(result.split()[:80]).rstrip(",;:") + "."
-    return result
+    res = " ".join(out)
+    if len(res.split()) > 85:
+        res = " ".join(res.split()[:80]).rstrip(",;:") + "."
+    return res
 
 
-def generate_card_with_gemini(category: str, title: str, body: str) -> dict:
-    """Uses Gemini 2.5 Flash (free tier) to produce an 80-word summary AND a serious UPSC/APPSC Prelims MCQ."""
-    prompt = f"""
-You are a senior UPSC CSE & APPSC Group-1 faculty member. Given the study article below, produce:
-1. "summary_80_words": Strictly 76 to 82 words (4 complete, fact-dense sentences keeping every constitutional Article, Act, year, percentage, and institution). If the input is already 72-84 words and well-written, keep its core facts intact at ~80 words.
-2. "quizQ": A genuine, exam-standard UPSC/APPSC Prelims multiple-choice question testing a specific constitutional, statutory, historical, geographical, economic, or scientific fact from the article. Prefer statement-based ("Consider the following statements: 1... 2...") or direct conceptual Prelims framing—never trivial or generic filler.
-3. "quizOptions": Exactly 4 concise options formatted as ["A) ...", "B) ...", "C) ...", "D) ..."].
-4. "quizA": Exact correct option + 1-sentence authoritative explanation (e.g., "Correct: B) 2 only — Article 21 fair trial rights apply to both victims and accused.").
+def call_gemini_grounded_json(prompt: str) -> dict:
+    """Calls Gemini Flash with live Google Search Grounding enabled to fetch real-time UPSC news."""
+    if not GEMINI_API_KEY:
+        print("ERROR: GEMINI_API_KEY is missing in GitHub Secrets!")
+        return {}
 
-Return ONLY valid JSON:
-{{
-  "summary_80_words": "...",
-  "quizQ": "...",
-  "quizOptions": ["A) ...", "B) ...", "C) ...", "D) ..."],
-  "quizA": "..."
-}}
-
-Subject: {category}
-Title: {title}
-Article: {body[:2600]}
-"""
-    # 1. Try Google AI Studio (Gemini 2.5 Flash)
-    if GEMINI_API_KEY:
+    # gemini-3.5-flash-lite is the active 2026 replacement for gemini-2.5-flash; gemini-3.8-flash is fallback
+    for model in ["gemini-3.5-flash-lite", "gemini-3.8-flash"]:
         try:
-            r = requests.post(
-                f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}",
-                headers={"Content-Type": "application/json"},
-                json={
-                    "contents": [{"parts": [{"text": prompt}]}],
-                    "generationConfig": {
-                        "temperature": 0.15,
-                        "responseMimeType": "application/json"
-                    }
-                },
-                timeout=35
-            )
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
+            payload = {
+                "contents": [{"parts": [{"text": prompt}]}],
+                "tools": [{"google_search": {}}],
+                "generationConfig": {
+                    "temperature": 0.15
+                }
+            }
+            r = requests.post(url, headers={"Content-Type": "application/json"}, json=payload, timeout=60)
             if r.status_code == 200:
-                raw_txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-                data = json.loads(raw_txt)
-                if data.get("summary_80_words") and data.get("quizQ"):
-                    return data
+                candidates = r.json().get("candidates", [])
+                if not candidates:
+                    continue
+                parts = candidates[0].get("content", {}).get("parts", [])
+                full_text = "".join(p.get("text", "") for p in parts).strip()
+                # Extract JSON object cleanly (Google Search Grounding responses do not use responseMimeType=application/json)
+                match = re.search(r"\{.*\}", full_text, flags=re.S)
+                if match:
+                    return json.loads(match.group(0))
+                print(f"{model} returned non-JSON response: {full_text[:250]}")
             else:
-                print(f"Gemini HTTP {r.status_code}: {r.text[:220]}")
+                print(f"{model} HTTP {r.status_code}: {r.text[:250]}")
         except Exception as e:
-            print("Gemini API exception:", e)
-
-    # 2. Try local Ollama (llama3.1:8b) if running locally on Windows
-    try:
-        r = requests.post(
-            OLLAMA_URL,
-            json={
-                "model": OLLAMA_MODEL,
-                "prompt": prompt,
-                "format": "json",
-                "stream": False,
-                "options": {"temperature": 0.15}
-            },
-            timeout=30
-        )
-        if r.status_code == 200:
-            data = json.loads(r.json().get("response", "{}"))
-            if data.get("summary_80_words") and data.get("quizQ"):
-                return data
-    except Exception:
-        pass
-
+            print(f"{model} exception:", e)
+            time.sleep(1.5)
     return {}
 
 
-def parse_date_from_filename(filepath: str) -> tuple[str, datetime]:
-    base = os.path.splitext(os.path.basename(filepath))[0]
-    for fmt in ("%d-%b-%Y", "%d-%m-%Y", "%Y-%m-%d"):
-        try:
-            dt = datetime.strptime(base, fmt)
-            return dt.strftime("%d-%b-%Y"), dt
-        except ValueError:
+def fetch_daily_upsc_cards() -> list[dict]:
+    """Fetches 2 verified UPSC-standard current affairs cards per subject (12 cards total) using Google Search Grounding."""
+    subject_spec = "\n".join([f"- {code}: {desc}" for code, desc in SUBJECTS])
+
+    prompt = f"""
+Today's date is {TODAY_LONG} ({TODAY_LABEL}).
+Use Google Search to find the most important, verified Indian and global current affairs from the last 24 to 48 hours relevant to UPSC Civil Services Prelims/Mains and APPSC Group-1.
+Strictly avoid coaching-site promos, exam calendars, or unverified rumors. Rely on PIB, The Hindu, Indian Express, RBI, Supreme Court, ISRO, and official releases.
+
+Generate **12 cards total** — **exactly 2 distinct topics for each of the 6 categories** below:
+{subject_spec}
+
+STRICT EDITORIAL RULES FOR EVERY CARD:
+1. "headline": Sharp 8–12 word factual news headline.
+2. "summary_80_words": **STRICTLY 75 to 82 words** (4 complete, dense factual sentences in Inshorts style):
+   - Sentence 1: Core event/policy/ruling + exact Ministry, Court, or institution.
+   - Sentence 2: Specific numbers, percentages, constitutional Articles, Acts, or treaty clauses.
+   - Sentence 3: Operational mechanism, geographical/economic significance, or static link.
+   - Sentence 4: Key background milestone or broader impact.
+3. "quizQ": A genuine, exam-standard UPSC Prelims MCQ testing a specific fact, Article, or provision from that news item. Prefer multi-statement format ("Consider the following statements:\\n1. ...\\n2. ...\\nWhich of the statements given above is/are correct?").
+4. "quizOptions": Exactly 4 options: ["A) 1 only", "B) 2 only", "C) Both 1 and 2", "D) Neither 1 nor 2"] (or 4 concise factual options).
+5. "quizA": Exact correct option + 1-sentence authoritative explanation.
+
+Output ONLY raw valid JSON (no markdown fences):
+{{
+  "cards": [
+    {{
+      "category": "POLITY",
+      "tag": "Current Affairs • Polity",
+      "headline": "...",
+      "summary_80_words": "...",
+      "source_name": "e.g. PIB / The Hindu",
+      "source_url": "https://...",
+      "quizQ": "...",
+      "quizOptions": ["A) ...", "B) ...", "C) ...", "D) ..."],
+      "quizA": "Correct: B) ... — explanation."
+    }}
+  ]
+}}
+"""
+    data = call_gemini_grounded_json(prompt)
+    raw_cards = data.get("cards", [])
+    final_cards = []
+
+    for c in raw_cards:
+        cat = (c.get("category") or "CURRENT_AFFAIRS").strip().upper()
+        if cat not in {"POLITY", "ECONOMICS", "GEOGRAPHY", "HISTORY", "S&T", "CURRENT_AFFAIRS", "APPSC"}:
+            cat = "CURRENT_AFFAIRS"
+
+        headline = (c.get("headline") or "").strip()
+        summary = enforce_80_words(c.get("summary_80_words") or "")
+        if not headline or not summary:
             continue
-    return base, datetime.min
+
+        card_id = f"{TODAY_LABEL.lower()}-{make_id(cat + headline)}"
+        final_cards.append({
+            "id": card_id,
+            "type": "CA" if cat == "CURRENT_AFFAIRS" else "STATIC",
+            "category": cat,
+            "tag": c.get("tag") or f"{cat.replace('_', ' ')} • {TODAY_LABEL}",
+            "date": TODAY_LABEL,
+            "headline": headline,
+            "summary": summary,
+            "word_count": len(summary.split()),
+            "image_url": "",
+            "source": c.get("source_name") or f"Daily UPSC Brief ({TODAY_LABEL})",
+            "url": c.get("source_url") or "https://pib.gov.in",
+            "quizQ": (c.get("quizQ") or "").strip(),
+            "quizOptions": (c.get("quizOptions") or [])[:4],
+            "quizA": (c.get("quizA") or "").strip()
+        })
+
+    return final_cards
 
 
-def normalize_category(raw_cat: str) -> str:
-    c = raw_cat.strip().upper()
-    if c in ("CA", "CURRENT_AFFAIRS", "UPSC", "INTERNATIONAL RELATIONS"):
-        return "CURRENT_AFFAIRS"
-    if c in ("ECONOMY", "ECONOMICS"):
-        return "ECONOMICS"
-    return c
-
-
-def parse_article_blocks(filepath: str) -> list[dict]:
-    with open(filepath, "r", encoding="utf-8") as f:
-        raw = f.read().strip()
-    if not raw:
-        return []
-
-    if re.search(r"\n\s*---+\s*\n", raw):
-        blocks = [b.strip() for b in re.split(r"\n\s*---+\s*\n", raw) if b.strip()]
-        parsed = []
-        for block in blocks:
-            lines = [l.strip() for l in block.splitlines() if l.strip()]
-            first_line = lines[0]
-            cat_match = re.search(
-                r"\[(CURRENT_AFFAIRS|CA|POLITY|HISTORY|GEOGRAPHY|ECONOMICS|ECONOMY|S&T|APPSC|UPSC)\]",
-                first_line,
-                re.I
-            )
-            category = normalize_category(cat_match.group(1)) if cat_match else "CURRENT_AFFAIRS"
-            card_type = "CA" if category == "CURRENT_AFFAIRS" else "STATIC"
-            clean_title = re.sub(r"\[[^\]]+\]", "", first_line).strip()
-            body = " ".join(lines[1:]).strip() if len(lines) > 1 else clean_title
-            parsed.append({
-                "type": card_type,
-                "category": category,
-                "raw_title": clean_title,
-                "raw_body": body,
-                "content_hash": make_id(f"{category}::{clean_title}::{body}")
-            })
-        return parsed
-
-    parsed = []
-    current_cat = "CURRENT_AFFAIRS"
-    current_title = ""
-    current_body = []
-
-    def flush():
-        if current_title and current_body:
-            body_txt = " ".join(current_body).strip()
-            card_type = "CA" if current_cat == "CURRENT_AFFAIRS" else "STATIC"
-            parsed.append({
-                "type": card_type,
-                "category": current_cat,
-                "raw_title": current_title,
-                "raw_body": body_txt,
-                "content_hash": make_id(f"{current_cat}::{current_title}::{body_txt}")
-            })
-
-    for line in raw.splitlines():
-        s = line.strip()
-        if not s or re.fullmatch(r"\d{1,2}-[A-Za-z]{3}-\d{4}", s):
-            continue
-        sec_m = re.match(r"^\d+\.\s*([A-Z &]+)$", s)
-        if sec_m and sec_m.group(1).strip() in SECTION_MAP:
-            flush()
-            current_title, current_body = "", []
-            current_cat = SECTION_MAP[sec_m.group(1).strip()]
-            continue
-        art_m = re.match(r"^\d+\.\s+(.+)$", s)
-        if art_m and len(s) < 120:
-            flush()
-            current_title = art_m.group(1).strip()
-            current_body = []
-            continue
-        current_body.append(s)
-
-    flush()
-    return parsed
-
-
-def load_cache() -> dict:
-    if os.path.exists(CACHE_FILE):
-        try:
-            with open(CACHE_FILE, "r", encoding="utf-8") as f:
-                return json.load(f)
-        except Exception:
-            return {}
-    return {}
-
-
-def save_cache(cache: dict):
-    with open(CACHE_FILE, "w", encoding="utf-8") as f:
-        json.dump(cache, f, indent=2, ensure_ascii=False)
-
-
-def export_youtube_community_quizzes(latest_cards: list[dict]):
+def export_youtube_community_quizzes(cards: list[dict]):
     """Saves ready-to-paste YouTube Community Tab Quiz blocks formatted to YouTube's character limits."""
     lines = [
-        f"YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC ({latest_cards[0].get('date', '') if latest_cards else ''})",
-        "Note: YouTube Data API v3 does not allow automated Community Quiz posting; copy-paste any quiz below into Posts -> Quiz.\n",
+        f"YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC ({TODAY_LABEL})",
+        "Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:\n",
         "=" * 72
     ]
-    for i, c in enumerate(latest_cards, start=1):
+    for i, c in enumerate(cards, start=1):
         if not c.get("quizQ"):
             continue
         q_short = c["quizQ"].replace("\n", " ")[:245]
@@ -250,73 +186,36 @@ def export_youtube_community_quizzes(latest_cards: list[dict]):
         f.write("\n".join(lines))
 
 
-def process_dated_file(filepath: str, cache: dict) -> list[dict]:
-    date_label, _ = parse_date_from_filename(filepath)
-    blocks = parse_article_blocks(filepath)
-    if not blocks:
-        return []
-
-    cards = []
-    for b in blocks:
-        cache_key = f"{date_label}:{b['content_hash']}"
-        if cache_key not in cache:
-            ai = generate_card_with_gemini(b["category"], b["raw_title"], b["raw_body"])
-            summary_80 = sentence_trim_80_words(ai.get("summary_80_words") or b["raw_body"])
-            cache[cache_key] = {
-                "id": f"{date_label.lower()}-{b['content_hash']}",
-                "type": b["type"],
-                "category": b["category"],
-                "tag": f"{b['category'].replace('_', ' ')} • {date_label}",
-                "date": date_label,
-                "headline": b["raw_title"],
-                "summary": summary_80,
-                "word_count": len(summary_80.split()),
-                "image_url": "",
-                "source": f"Daily Brief ({date_label})",
-                "url": f"https://github.com/SantoshTiru1/Current-Affairs-Shorts/blob/main/articles/{os.path.basename(filepath)}",
-                "quizQ": ai.get("quizQ", ""),
-                "quizOptions": ai.get("quizOptions", []),
-                "quizA": ai.get("quizA", "")
-            }
-            if GEMINI_API_KEY:
-                time.sleep(1.5)  # Respect free-tier RPM smoothly
-
-        cards.append(cache[cache_key])
-
-    return cards
-
-
 def main():
     os.makedirs("data", exist_ok=True)
-    os.makedirs(ARTICLES_DIR, exist_ok=True)
 
-    files = glob.glob(os.path.join(ARTICLES_DIR, "*.txt")) + glob.glob(os.path.join(ARTICLES_DIR, "*.md"))
-    if not files:
-        with open("data/daily_feed.json", "w", encoding="utf-8") as f:
-            json.dump([], f)
-        with open("data/archive_feed.json", "w", encoding="utf-8") as f:
-            json.dump([], f)
-        print("No files in articles/ yet. Reset feeds to [].")
+    today_cards = fetch_daily_upsc_cards()
+    if not today_cards:
+        print("No cards generated today; keeping existing archive intact.")
         return
 
-    files.sort(key=lambda p: parse_date_from_filename(p)[1], reverse=True)
-    cache = load_cache()
+    # Save today's cards for daily YouTube briefing video
+    with open(DAILY_FILE, "w", encoding="utf-8") as f:
+        json.dump(today_cards, f, indent=2, ensure_ascii=False)
 
-    latest_cards = process_dated_file(files[0], cache)
-    all_history_cards = []
-    for fp in files:
-        all_history_cards.extend(process_dated_file(fp, cache))
+    # Load full historical archive and prepend today's cards (preserving all previous dates)
+    existing_archive = []
+    if os.path.exists(ARCHIVE_FILE) and os.path.getsize(ARCHIVE_FILE) > 5:
+        try:
+            with open(ARCHIVE_FILE, "r", encoding="utf-8") as f:
+                existing_archive = json.load(f)
+        except Exception:
+            existing_archive = []
 
-    save_cache(cache)
+    # Replace only today's date entries if re-run on the same day, keeping all past dates untouched
+    past_cards = [item for item in existing_archive if item.get("date") != TODAY_LABEL]
+    merged_archive = today_cards + past_cards
 
-    with open("data/daily_feed.json", "w", encoding="utf-8") as f:
-        json.dump(latest_cards, f, indent=2, ensure_ascii=False)
+    with open(ARCHIVE_FILE, "w", encoding="utf-8") as f:
+        json.dump(merged_archive[:2500], f, indent=2, ensure_ascii=False)
 
-    with open("data/archive_feed.json", "w", encoding="utf-8") as f:
-        json.dump(all_history_cards, f, indent=2, ensure_ascii=False)
-
-    export_youtube_community_quizzes(latest_cards)
-    print(f"Latest ({os.path.basename(files[0])}): {len(latest_cards)} cards | Archive: {len(all_history_cards)} cards.")
+    export_youtube_community_quizzes(today_cards)
+    print(f"Generated {len(today_cards)} grounded UPSC cards for {TODAY_LABEL} (Total Archive: {len(merged_archive)}).")
 
 
 if __name__ == "__main__":
