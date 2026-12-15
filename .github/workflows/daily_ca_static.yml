@@ -2,7 +2,10 @@ name: Autonomous Daily UPSC & APPSC Brief + Video
 
 on:
   schedule:
-    - cron: "0 1 * * *"   # Every day at 6:30 AM IST
+    - cron: "0 1 * * *"   # Runs automatically every day at 6:30 AM IST (01:00 UTC)
+  push:
+    paths:
+      - "articles/**"
   workflow_dispatch:
 
 permissions:
