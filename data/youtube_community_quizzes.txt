@@ -1,112 +1,112 @@
-YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (16-Dec-2026)
+YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (17-Dec-2026)
 Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Home Minister Amit Shah reviews BBSSL activities and future plans]
-Question (max 250 chars): Consider the following statements: 1. The review was conducted by the Union Home and Co-operative Minister. 2. BBSSL's seed distribution in 2025-26 covered 28 states. Which of the statements given above is/are correct?
+QUIZ #1 [POLITY — National Commission for Scheduled Castes organises nationwide Constitution quiz]
+Question (max 250 chars): Consider the following statements regarding the National Commission for Scheduled Castes (NCSC): 1. It is a statutory body established under the National Commission for Scheduled Castes Act, 2005. 2. The conditions of service and tenure of the C
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Amit Shah led the review and BBSSL distributed seeds across 28 states.
+Explanation (shown after voting): Correct: B) 2 only — NCSC is a constitutional body established under Article 338 of the Constitution.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Vice‑President inaugurates ICC centenary monument at Chamber of Commerce event]
-Question (max 250 chars): Consider the following statements: 1. The ICC was founded in 1926. 2. The Vice‑President inaugurated a centenary monument for the ICC. Which of the statements given above is/are correct?
+QUIZ #2 [POLITY — Lok Sabha Speaker highlights strengthening of robust democratic institutions]
+Question (max 250 chars): Consider the following statements regarding the office of the Speaker of Lok Sabha: 1. The date of election of the Speaker is fixed by the President of India. 2. The Speaker derives powers of office directly from the Constitution of India. Which
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — ICC’s centenary dates to 1926 and the Vice‑President inaugurated the monument.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct regarding the constitutional office of the Lok Sabha Speaker.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — RBI conducts 14‑day Variable Rate Repo auction of ₹2 lakh crore]
-Question (max 250 chars): Consider the following statements: 1. The VRR auction on 16 Dec 2026 had a cut‑off rate of 6.01%. 2. Total bids received exceeded the notified amount. Which of the statements given above is/are correct?
+QUIZ #3 [ECONOMICS — RBI issues comprehensive branch authorisation amendment directions for banks]
+Question (max 250 chars): Consider the following statements regarding branch expansion of commercial banks in India: 1. Section 23 of the Banking Regulation Act, 1949 governs the opening of new places of business by banks. 2. Prior permission of the Reserve Bank of India
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Cut‑off was 6.01% and bids (₹1.837 lakh cr) were less than the ₹2 lakh cr notified, meaning full allotment.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Banks require statutory permission from RBI under Section 23 of the BR Act, 1949 to open branches.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — Treasury Bills auction results show 91‑day T‑Bill yield at 6.13%]
-Question (max 250 chars): Consider the following statements: 1. The 91‑day T‑Bill yield was 6.1342%. 2. The auction received 160 competitive bids. Which of the statements given above is/are correct?
+QUIZ #4 [ECONOMICS — Government conducts dated securities conversion operations with Reserve Bank]
+Question (max 250 chars): Consider the following statements regarding Government Securities (G-Secs) in India: 1. Dated securities are short-term instruments issued with maturities of less than 91 days. 2. The Reserve Bank of India manages the public debt of the Governme
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Yield was 6.1342% and 160 competitive bids were recorded.
+Explanation (shown after voting): Correct: B) 2 only — Dated securities are long-term instruments; short-term debt comprises Treasury Bills managed by RBI.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — DRI seizes over 4 kg foreign gold in Kolkata customs raid]
-Question (max 250 chars): Consider the following statements: 1. The gold seizure occurred at Kolkata airport. 2. The value of the seized gold was about ₹2.5 crore. Which of the statements given above is/are correct?
+QUIZ #5 [GEOGRAPHY — Niti Aayog releases comprehensive report on maritime infrastructure dredging]
+Question (max 250 chars): Consider the following statements regarding major ports in India: 1. Major ports are under the legislative jurisdiction of the Union List of the Seventh Schedule. 2. All major ports along the Indian coastline are administered directly by the Min
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — DRI seized gold at Kolkata airport valued near ₹2.5 crore.
+Explanation (shown after voting): Correct: A) 1 only — Major ports are on the Union List, but they operate as autonomous trusts/authorities under port Acts.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — DRI confiscates 453 kg cannabis in Bihar, highlighting north‑east supply chain]
-Question (max 250 chars): Consider the following statements: 1. The cannabis seizure took place in Bihar. 2. The quantity seized exceeded 400 kg. Which of the statements given above is/are correct?
-  Option 1: 1 only
-  Option 2: 2 only
-  Option 3: Both 1 and 2
-  Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — DRI seized >453 kg cannabis in Bihar.
+QUIZ #6 [GEOGRAPHY — Indian Air Force expands operational reach to highest border sectors]
+Question (max 250 chars): Consider the following mountain passes located in the Himalayan region: 1. Zoji La 2. Shipki La 3. Nathu La Which of the above passes connect India with the Tibet Autonomous Region of China?
+  Option 1: 1 and 2 only
+  Option 2: 2 and 3 only
+  Option 3: 1 and 3 only
+  Option 4: 1, 2 and 3
+Explanation (shown after voting): Correct: B) 2 and 3 only — Shipki La and Nathu La connect India with Tibet; Zoji La connects Srinagar with Leh.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — National SC Commission launches first nationwide Constitution Quiz competition]
-Question (max 250 chars): Consider the following statements: 1. The quiz was organized by the National SC Commission. 2. More than one million participants registered. Which of the statements given above is/are correct?
+QUIZ #7 [HISTORY — Vice President releases centenary commemorative souvenir for Indian Chamber]
+Question (max 250 chars): Consider the following statements regarding early industrial and commercial associations in British India: 1. The Indian Chamber of Commerce (ICC) was founded in 1925 with the support of prominent Indian nationalist industrialists. 2. Early cham
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — SC Commission led the quiz with 1.2 million registrations.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately reflect the history and advocacy role of early Indian business chambers.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Prime Minister reviews national heritage of Jain philosophy in Lok Sabha]
-Question (max 250 chars): Consider the following statements: 1. The address linked Jain philosophy to Article 21 of the Constitution. 2. It was delivered by the Lok Sabha Speaker. Which of the statements given above is/are correct?
+QUIZ #8 [HISTORY — Government mourns passing of prominent industrial statesman A.M. Naik]
+Question (max 250 chars): Consider the following awards conferred by the Government of India: 1. Bharat Ratna is the highest civilian award and includes a monetary grant. 2. Padma Vibhushan is awarded for exceptional and distinguished service without distinction of race 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Speaker connected Jain values with Article 21.
+Explanation (shown after voting): Correct: B) 2 only — Bharat Ratna carries no monetary grant; statement 2 correctly defines Padma Vibhushan criteria.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — MOHUA convenes national round‑table on waste‑to‑energy generation]
-Question (max 250 chars): Consider the following statements: 1. The round‑table aimed to generate 5 GW of waste‑derived power by 2030. 2. MOHUA is the convening ministry. Which of the statements given above is/are correct?
+QUIZ #9 [S&T — Department of Pharmaceuticals reviews PLI 2.0 scheme for medical devices]
+Question (max 250 chars): Consider the following statements regarding the Production Linked Incentive (PLI) scheme in India: 1. It is implemented by the Niti Aayog across all manufacturing sectors. 2. The primary objective is to enhance domestic manufacturing competitive
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — MOHUA set the 5 GW target.
+Explanation (shown after voting): Correct: B) 2 only — PLI schemes are implemented by respective line ministries/departments, not Niti Aayog.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — ISRO announces successful launch of 12‑satellite Earth observation mission]
-Question (max 250 chars): Consider the following statements: 1. The constellation consists of 12 satellites. 2. Each satellite weighs 150 kg. Which of the statements given above is/are correct?
+QUIZ #10 [S&T — Union Home Minister reviews operations of national seed cooperative society]
+Question (max 250 chars): Consider the following statements regarding cooperative societies in the Constitution of India: 1. The 97th Constitutional Amendment Act, 2011 gave constitutional status and protection to cooperative societies. 2. The right to form cooperative s
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — ISRO launched a 12‑satellite, 150 kg each, constellation.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct regarding the constitutional provisions for cooperatives introduced in 2011.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — One crore citizens update mobile numbers via Aadhaar app on 16‑Dec]
-Question (max 250 chars): Consider the following statements: 1. 1 crore Aadhaar users updated mobile numbers on the app. 2. 5.65 million users updated email IDs for free. Which of the statements given above is/are correct?
+QUIZ #11 [CURRENT_AFFAIRS — Ministry celebrates historical milestone of lifting citizens out of poverty]
+Question (max 250 chars): Consider the following statements regarding the Multidimensional Poverty Index (MPI): 1. It is published globally by the Niti Aayog in collaboration with state governments. 2. It measures deprivations across health, education, and standard of li
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — UIDAI data confirms both updates.
+Explanation (shown after voting): Correct: B) 2 only — Global MPI is published by UNDP and OPHI; Niti Aayog publishes the National MPI for India.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — ECI reviews Uttarakhand assembly election preparations ahead of 2027 polls]
-Question (max 250 chars): Consider the following statements: 1. Voter‑list completeness in Uttarakhand was reported at 98.7%. 2. The review was conducted by the Election Commission of India. Which of the statements given above is/are correct?
+QUIZ #12 [CURRENT_AFFAIRS — Ministry collaborates with spiritual bodies for senior citizen welfare]
+Question (max 250 chars): Consider the following provisions relating to senior citizens under the Constitution of India: 1. Article 41 directs the state to make effective provision for securing public assistance for old age within its economic capacity. 2. Maintenance of
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — ECI reported 98.7% completeness during its review.
+Explanation (shown after voting): Correct: A) 1 only — Article 41 is a Directive Principle; social security and social insurance fall under the Concurrent List.
 ------------------------------------------------------------------------
