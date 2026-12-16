@@ -3,110 +3,110 @@ Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — National Commission for Scheduled Castes organises nationwide Constitution quiz]
-Question (max 250 chars): Consider the following statements regarding the National Commission for Scheduled Castes (NCSC): 1. It is a statutory body established under the National Commission for Scheduled Castes Act, 2005. 2. The conditions of service and tenure of the C
+QUIZ #1 [POLITY — Supreme Court Directs ECI to Examine Voter ID Re-enrollment Discrepancies]
+Question (max 250 chars): Consider the following statements regarding the Election Commission of India: 1. The ECI is responsible for superintendence, direction, and preparation of electoral rolls for parliament and state legislatures. 2. The power of President to remove
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — NCSC is a constitutional body established under Article 338 of the Constitution.
+Explanation (shown after voting): Correct: A) 1 only — Article 324 vests superintendence and preparation of electoral rolls in the ECI, and Chief Election Commissioners enjoy removal protection similar to Supreme Court judges.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Lok Sabha Speaker highlights strengthening of robust democratic institutions]
-Question (max 250 chars): Consider the following statements regarding the office of the Speaker of Lok Sabha: 1. The date of election of the Speaker is fixed by the President of India. 2. The Speaker derives powers of office directly from the Constitution of India. Which
+QUIZ #2 [POLITY — Madras High Court Scrutinizes Expedited Mall Approval Process]
+Question (max 250 chars): Consider the following statements regarding the High Courts in India: 1. Every High Court has power of superintendence over all courts and tribunals throughout the territories in relation to which it exercises jurisdiction. 2. High Court judges 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct regarding the constitutional office of the Lok Sabha Speaker.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Article 227 grants supervisory jurisdiction to High Courts, and Article 217 governs High Court judge appointments by the President.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — RBI issues comprehensive branch authorisation amendment directions for banks]
-Question (max 250 chars): Consider the following statements regarding branch expansion of commercial banks in India: 1. Section 23 of the Banking Regulation Act, 1949 governs the opening of new places of business by banks. 2. Prior permission of the Reserve Bank of India
+QUIZ #3 [ECONOMICS — India and EU Sign Historic Free Trade Agreement Covering Two Billion]
+Question (max 250 chars): Consider the following statements regarding Free Trade Agreements (FTAs): 1. An FTA eliminates tariffs and quotas on majority of goods traded between participating countries. 2. India's FTA with the European Union includes integration into the H
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Banks require statutory permission from RBI under Section 23 of the BR Act, 1949 to open branches.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — FTAs reduce trade barriers, and the newly signed India-EU pact explicitly incorporates Horizon Europe participation.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — Government conducts dated securities conversion operations with Reserve Bank]
-Question (max 250 chars): Consider the following statements regarding Government Securities (G-Secs) in India: 1. Dated securities are short-term instruments issued with maturities of less than 91 days. 2. The Reserve Bank of India manages the public debt of the Governme
+QUIZ #4 [ECONOMICS — RBI Conducts 14-Day Variable Rate Repo Auction to Manage Liquidity]
+Question (max 250 chars): Consider the following statements regarding Variable Rate Repo (VRR) auctions: 1. VRR auctions are conducted by the RBI to inject or absorb liquidity from the banking system. 2. The interest rate in a VRR auction is fixed by the central bank bef
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — Dated securities are long-term instruments; short-term debt comprises Treasury Bills managed by RBI.
+Explanation (shown after voting): Correct: A) 1 only — VRR auctions are market-determined tools used by the RBI to manage liquidity, where banks bid at varying rates.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Niti Aayog releases comprehensive report on maritime infrastructure dredging]
-Question (max 250 chars): Consider the following statements regarding major ports in India: 1. Major ports are under the legislative jurisdiction of the Union List of the Seventh Schedule. 2. All major ports along the Indian coastline are administered directly by the Min
+QUIZ #5 [GEOGRAPHY — Rabi Crops Face Heightened El Niño Weather Stress and Farm Incomes Risk]
+Question (max 250 chars): Consider the following statements regarding the El Niño phenomenon: 1. El Niño is characterized by the unusual warming of surface waters in the eastern and central tropical Pacific Ocean. 2. El Niño events are universally known to enhance southw
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Major ports are on the Union List, but they operate as autonomous trusts/authorities under port Acts.
+Explanation (shown after voting): Correct: A) 1 only — El Niño involves Pacific warming and typically suppresses the Indian southwest monsoon, leading to droughts or deficient rainfall.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Indian Air Force expands operational reach to highest border sectors]
-Question (max 250 chars): Consider the following mountain passes located in the Himalayan region: 1. Zoji La 2. Shipki La 3. Nathu La Which of the above passes connect India with the Tibet Autonomous Region of China?
-  Option 1: 1 and 2 only
-  Option 2: 2 and 3 only
-  Option 3: 1 and 3 only
-  Option 4: 1, 2 and 3
-Explanation (shown after voting): Correct: B) 2 and 3 only — Shipki La and Nathu La connect India with Tibet; Zoji La connects Srinagar with Leh.
-------------------------------------------------------------------------
-
-QUIZ #7 [HISTORY — Vice President releases centenary commemorative souvenir for Indian Chamber]
-Question (max 250 chars): Consider the following statements regarding early industrial and commercial associations in British India: 1. The Indian Chamber of Commerce (ICC) was founded in 1925 with the support of prominent Indian nationalist industrialists. 2. Early cham
+QUIZ #6 [GEOGRAPHY — Greater Chennai Corporation Launches Intensive Urban Horticultural Waste Drive]
+Question (max 250 chars): Consider the following statements regarding Solid Waste Management Rules in India: 1. Segregation of waste at source into biodegradable, non-biodegradable, and domestic hazardous waste is mandatory. 2. Local bodies are legally responsible for th
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately reflect the history and advocacy role of early Indian business chambers.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — The Solid Waste Management Rules mandate source segregation and place operational duties squarely on local municipal authorities.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Government mourns passing of prominent industrial statesman A.M. Naik]
-Question (max 250 chars): Consider the following awards conferred by the Government of India: 1. Bharat Ratna is the highest civilian award and includes a monetary grant. 2. Padma Vibhushan is awarded for exceptional and distinguished service without distinction of race 
+QUIZ #7 [HISTORY — Celebrating Traditional Namasankeerthanam Heritage and Cultural Legacy in Tamil Nadu]
+Question (max 250 chars): Consider the following statements regarding the Bhakti Movement in medieval India: 1. Bhakti saints rejected ritualistic dominance and preached devotion in vernacular languages understandable by common masses. 2. The Alvars and Nayanars were pro
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — Bharat Ratna carries no monetary grant; statement 2 correctly defines Padma Vibhushan criteria.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Bhakti reformers used vernacular languages to connect with common people, and Alvars/Nayanars spearheaded South Indian bhakti traditions.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — Department of Pharmaceuticals reviews PLI 2.0 scheme for medical devices]
-Question (max 250 chars): Consider the following statements regarding the Production Linked Incentive (PLI) scheme in India: 1. It is implemented by the Niti Aayog across all manufacturing sectors. 2. The primary objective is to enhance domestic manufacturing competitive
+QUIZ #8 [HISTORY — Historical Sikh Heritage Preservation Sparks Legislative Debates Across Assemblies]
+Question (max 250 chars): Consider the following statements regarding Constitutional provisions for protecting national heritage in India: 1. Article 49 of the Constitution obligates the State to protect every monument or place of artistic or historic interest. 2. Protec
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — PLI schemes are implemented by respective line ministries/departments, not Niti Aayog.
+Explanation (shown after voting): Correct: A) 1 only — Article 49 is a Directive Principle of State Policy; however, ancient monuments of national importance fall under the Union List in the Seventh Schedule.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — Union Home Minister reviews operations of national seed cooperative society]
-Question (max 250 chars): Consider the following statements regarding cooperative societies in the Constitution of India: 1. The 97th Constitutional Amendment Act, 2011 gave constitutional status and protection to cooperative societies. 2. The right to form cooperative s
+QUIZ #9 [S&T — India Joins Horizon Europe Programme to Boost High-Tech Research]
+Question (max 250 chars): Consider the following statements regarding the Horizon Europe programme: 1. Horizon Europe is the European Union's key funding framework for research and innovation. 2. Non-EU countries are strictly barred from participating in any collaborativ
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct regarding the constitutional provisions for cooperatives introduced in 2011.
+Explanation (shown after voting): Correct: A) 1 only — Horizon Europe is the EU's flagship research funding mechanism, and international partner nations like India can associate with it.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — Ministry celebrates historical milestone of lifting citizens out of poverty]
-Question (max 250 chars): Consider the following statements regarding the Multidimensional Poverty Index (MPI): 1. It is published globally by the Niti Aayog in collaboration with state governments. 2. It measures deprivations across health, education, and standard of li
+QUIZ #10 [S&T — RBI Issues Updated Branch Authorization Framework for Cooperative Banks]
+Question (max 250 chars): Consider the following statements regarding Co-operative Banks in India: 1. Urban Co-operative Banks are regulated exclusively by the National Bank for Agriculture and Rural Development (NABARD). 2. The Reserve Bank of India regulates banking-re
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — Global MPI is published by UNDP and OPHI; Niti Aayog publishes the National MPI for India.
+Explanation (shown after voting): Correct: B) 2 only — The RBI regulates banking functions of urban and rural co-operative banks under the Banking Regulation Act, 1949, while NABARD handles developmental credit.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — Ministry collaborates with spiritual bodies for senior citizen welfare]
-Question (max 250 chars): Consider the following provisions relating to senior citizens under the Constitution of India: 1. Article 41 directs the state to make effective provision for securing public assistance for old age within its economic capacity. 2. Maintenance of
+QUIZ #11 [CURRENT_AFFAIRS — Tamil Nadu Government Emphasizes Societal Support for Public Mental Health]
+Question (max 250 chars): Consider the following statements regarding the National Mental Health Programme (NMHP) in India: 1. The NMHP was launched to ensure the availability and accessibility of minimum mental healthcare for all in the foreseeable future. 2. Mental hea
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Article 41 is a Directive Principle; social security and social insurance fall under the Concurrent List.
+Explanation (shown after voting): Correct: A) 1 only — NMHP aims to provide universal mental healthcare, implemented collaboratively through state health machinery and national resource centers.
+------------------------------------------------------------------------
+
+QUIZ #12 [CURRENT_AFFAIRS — Passport Authority Defends Scrutiny of Applicant Birth Data in Delhi High Court]
+Question (max 250 chars): Consider the following statements regarding the Passports Act, 1967: 1. The Act governs the issuance of passports and travel documents to citizens for travelling outside India. 2. The Central Government has absolute statutory power to refuse pas
+  Option 1: 1 only
+  Option 2: 2 only
+  Option 3: Both 1 and 2
+  Option 4: Neither 1 nor 2
+Explanation (shown after voting): Correct: C) Both 1 and 2 — The Passports Act, 1967 regulates foreign travel documents and empowers the government to deny passports under specified sovereign interest grounds.
 ------------------------------------------------------------------------
