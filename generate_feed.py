@@ -6,13 +6,14 @@ import time
 import hashlib
 import requests
 import xml.etree.ElementTree as ET
+from bs4 import BeautifulSoup
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 
 IST = timezone(timedelta(hours=5, minutes=30))
 NOW_IST = datetime.now(IST)
-TODAY_LABEL = NOW_IST.strftime("%d-%b-%Y")       # e.g., 15-Dec-2026
-TODAY_LONG = NOW_IST.strftime("%B %d, %Y")      # e.g., December 15, 2026
+TODAY_LABEL = NOW_IST.strftime("%d-%b-%Y")       # e.g., 16-Dec-2026
+TODAY_LONG = NOW_IST.strftime("%B %d, %Y")      # e.g., December 16, 2026
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
@@ -21,15 +22,17 @@ ARCHIVE_FILE = "data/archive_feed.json"
 DAILY_FILE = "data/daily_feed.json"
 YT_QUIZ_EXPORT = "data/youtube_community_quizzes.txt"
 
-# Free, keyless official & national UPSC news RSS feeds
+# Official Government & Statutory RSS Feeds prioritized first
 RSS_FEEDS = [
-    ("PIB India", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"),
+    ("PIB India (Official)", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"),
+    ("PIB Releases Mirror", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"),
+    ("RBI Press Releases", "https://rbi.org.in/pressreleases_rss.xml"),
+    ("RBI Notifications", "https://rbi.org.in/notifications_rss.xml"),
+    ("ISRO MOSDAC", "https://mosdac.gov.in/isrocast.xml"),
     ("The Hindu National", "https://www.thehindu.com/news/national/feeder/default.rss"),
     ("The Hindu Economy", "https://www.thehindu.com/business/Economy/feeder/default.rss"),
     ("The Hindu Sci-Tech", "https://www.thehindu.com/sci-tech/feeder/default.rss"),
-    ("The Hindu International", "https://www.thehindu.com/news/international/feeder/default.rss"),
     ("Indian Express Explained", "https://indianexpress.com/section/explained/feed/"),
-    ("Indian Express India", "https://indianexpress.com/section/india/feed/"),
 ]
 
 
@@ -62,8 +65,48 @@ def enforce_80_words(text: str) -> str:
     return res
 
 
-def fetch_latest_rss_items() -> list[dict]:
-    """Fetches fresh articles from the last 36 hours across PIB, The Hindu, and Indian Express."""
+def fetch_govt_web_updates(headers: dict) -> list[dict]:
+    """Fetches official updates from ISRO & PRS Legislative Research portals that lack standard RSS XML."""
+    extra = []
+    # 1. ISRO Official Recent Updates
+    try:
+        r = requests.get("https://www.isro.gov.in/recent_updates.html", headers=headers, timeout=15)
+        if r.status_code == 200:
+            soup = BeautifulSoup(r.text, "html.parser")
+            for a in soup.select("a[href]")[:25]:
+                txt = clean_html(a.get_text())
+                href = a.get("href", "").strip()
+                if len(txt) > 28 and not href.startswith("#"):
+                    full_url = href if href.startswith("http") else f"https://www.isro.gov.in/{href.lstrip('/')}"
+                    extra.append({"source": "ISRO Official", "title": txt, "summary": txt, "url": full_url})
+                    if len(extra) >= 4:
+                        break
+    except Exception as e:
+        print("ISRO fetch note:", e)
+
+    # 2. PRS Legislative Research (Parliamentary Bills & Policy)
+    try:
+        r = requests.get("https://prsindia.org/", headers=headers, timeout=15)
+        if r.status_code == 200:
+            soup = BeautifulSoup(r.text, "html.parser")
+            prs_count = 0
+            for a in soup.select("h2 a, h3 a, .views-field-title a")[:20]:
+                txt = clean_html(a.get_text())
+                href = a.get("href", "").strip()
+                if len(txt) > 22:
+                    full_url = href if href.startswith("http") else f"https://prsindia.org{href}"
+                    extra.append({"source": "PRS Legislative Research", "title": txt, "summary": txt, "url": full_url})
+                    prs_count += 1
+                    if prs_count >= 5:
+                        break
+    except Exception as e:
+        print("PRS fetch note:", e)
+
+    return extra
+
+
+def fetch_latest_official_items() -> list[dict]:
+    """Fetches fresh items from the last 36 hours across PIB, RBI, ISRO, PRS, and national dailies."""
     headers = {"User-Agent": "Mozilla/5.0 (UPSC-APPSC-Shorts/1.0)"}
     cutoff = NOW_IST - timedelta(hours=36)
     items = []
@@ -75,7 +118,7 @@ def fetch_latest_rss_items() -> list[dict]:
             if r.status_code != 200:
                 continue
             root = ET.fromstring(r.content)
-            for elem in root.findall(".//item")[:10]:
+            for elem in root.findall(".//item")[:12]:
                 title = clean_html(elem.findtext("title"))
                 link = (elem.findtext("link") or "").strip()
                 desc = clean_html(elem.findtext("description"))
@@ -102,13 +145,18 @@ def fetch_latest_rss_items() -> list[dict]:
                 items.append({
                     "source": source_name,
                     "title": title,
-                    "summary": desc[:320],
+                    "summary": desc[:350],
                     "url": link
                 })
         except Exception as e:
             print(f"RSS fetch note ({source_name}):", e)
 
-    print(f"Fetched {len(items)} fresh news items from RSS feeds for {TODAY_LABEL}.")
+    for g in fetch_govt_web_updates(headers):
+        if g["title"].lower() not in seen_titles:
+            seen_titles.add(g["title"].lower())
+            items.append(g)
+
+    print(f"Fetched {len(items)} verified items (PIB/RBI/ISRO/PRS + Dailies) for {TODAY_LABEL}.")
     return items
 
 
@@ -116,7 +164,6 @@ def call_free_llm_json(prompt: str) -> dict:
     """Calls active Dec-2026 free-tier Gemini Flash models with active Groq GPT-OSS fallback."""
     last_err = ""
 
-    # 1. Active Google AI Studio models (without paid google_search tool)
     if GEMINI_API_KEY:
         for model in ["gemini-3.5-flash-lite", "gemini-3.8-flash"]:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
@@ -143,7 +190,6 @@ def call_free_llm_json(prompt: str) -> dict:
                 print(last_err)
             time.sleep(2.0)
 
-    # 2. Active Groq free-tier models (openai/gpt-oss-120b and openai/gpt-oss-20b)
     if GROQ_API_KEY:
         for model in ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]:
             try:
@@ -181,17 +227,17 @@ def call_free_llm_json(prompt: str) -> dict:
     raise RuntimeError(f"All free LLM endpoints failed. Last error: {last_err}")
 
 
-def build_daily_upsc_cards(rss_items: list[dict]) -> list[dict]:
-    # Keep top 36 items compact so prompt stays well under free-tier TPM limits
+def build_daily_upsc_cards(feed_items: list[dict]) -> list[dict]:
     digest = "\n".join(
         [f"[{i}] ({it['source']}) {it['title']} — {it['summary']} | URL: {it['url']}"
-         for i, it in enumerate(rss_items[:36], start=1)]
+         for i, it in enumerate(feed_items[:40], start=1)]
     )
 
     prompt = f"""
 You are a senior UPSC CSE & APPSC Group-1 faculty editor.
 Today's date is {TODAY_LONG} ({TODAY_LABEL}).
-From the verified news feed items below, select the 12 most exam-relevant topics and classify them across these 6 subjects (aim for 2 cards per subject):
+Prioritize official government releases (PIB India, RBI, ISRO, PRS Legislative Research) first, followed by high-yield national news.
+Select the 12 most exam-relevant topics and classify them across these 6 subjects (aim for 2 cards per subject):
 - POLITY
 - ECONOMICS
 - GEOGRAPHY
@@ -204,7 +250,7 @@ STRICT EDITORIAL RULES:
 2. "tag": e.g. "Polity • {TODAY_LABEL}", "Economics • {TODAY_LABEL}", "Geography • {TODAY_LABEL}", "History • {TODAY_LABEL}", "S&T • {TODAY_LABEL}", or "Current Affairs • {TODAY_LABEL}".
 3. "headline": Sharp 8–12 word factual news headline.
 4. "summary_80_words": **STRICTLY 75 to 82 words** (4 complete, information-dense factual sentences in Inshorts style):
-   - Sentence 1: Core event/policy/ruling + exact Ministry, Court, or institution.
+   - Sentence 1: Core event/policy/ruling + exact Ministry, RBI, ISRO, Court, or institution.
    - Sentence 2: Specific numbers, percentages, constitutional Articles, Acts, or dates.
    - Sentence 3: Operational mechanism, geographical/economic impact, or static linkage.
    - Sentence 4: Broader strategic, historical, or exam significance.
@@ -220,7 +266,7 @@ Return ONLY valid JSON:
       "tag": "Polity • {TODAY_LABEL}",
       "headline": "...",
       "summary_80_words": "...",
-      "source_name": "PIB India",
+      "source_name": "PIB India (Official)",
       "source_url": "https://...",
       "quizQ": "...",
       "quizOptions": ["A) ...", "B) ...", "C) ...", "D) ..."],
@@ -229,7 +275,7 @@ Return ONLY valid JSON:
   ]
 }}
 
-News Feed Items for {TODAY_LABEL}:
+Verified Feed Items for {TODAY_LABEL}:
 {digest}
 """
     parsed = call_free_llm_json(prompt)
@@ -256,7 +302,7 @@ News Feed Items for {TODAY_LABEL}:
             "summary": summary,
             "word_count": len(summary.split()),
             "image_url": "",
-            "source": c.get("source_name") or f"Daily UPSC Brief ({TODAY_LABEL})",
+            "source": c.get("source_name") or f"PIB / Official Brief ({TODAY_LABEL})",
             "url": c.get("source_url") or "https://pib.gov.in",
             "quizQ": (c.get("quizQ") or "").strip(),
             "quizOptions": (c.get("quizOptions") or [])[:4],
@@ -290,13 +336,13 @@ def export_youtube_community_quizzes(cards: list[dict]):
 
 def main():
     os.makedirs("data", exist_ok=True)
-    print(f"Starting Autonomous UPSC Current Affairs Pipeline for {TODAY_LABEL}...")
+    print(f"Starting Autonomous UPSC Official Govt Pipeline for {TODAY_LABEL}...")
 
-    rss_items = fetch_latest_rss_items()
-    if not rss_items:
-        raise RuntimeError(f"No fresh RSS news items fetched for {TODAY_LABEL}.")
+    feed_items = fetch_latest_official_items()
+    if not feed_items:
+        raise RuntimeError(f"No fresh official/news items fetched for {TODAY_LABEL}.")
 
-    today_cards = build_daily_upsc_cards(rss_items)
+    today_cards = build_daily_upsc_cards(feed_items)
     if not today_cards:
         raise RuntimeError(f"0 cards generated for {TODAY_LABEL}; aborting so stale data is not published.")
 
