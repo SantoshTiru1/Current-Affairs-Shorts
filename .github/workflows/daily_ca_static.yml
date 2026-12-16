@@ -2,7 +2,8 @@ name: Autonomous Daily UPSC & APPSC Brief + Video
 
 on:
   schedule:
-    - cron: "0 1 * * *"   # Runs automatically every day at 6:30 AM IST (01:00 UTC)
+    - cron: "23 11 * * *"   # Primary run at 4:53 PM IST (finishes ~5:00 PM IST)
+    - cron: "17 12 * * *"   # Backup run at 5:47 PM IST if GitHub delays the first slot
   push:
     paths:
       - "articles/**"
@@ -25,9 +26,9 @@ jobs:
 
       - name: Install Python dependencies
         run: |
-          pip install requests edge-tts gTTS pillow google-api-python-client google-auth-oauthlib
+          pip install requests beautifulsoup4 edge-tts gTTS pillow google-api-python-client google-auth-oauthlib
 
-      - name: Step 1 — Fetch Grounded Daily Current Affairs (80 Words + Quiz)
+      - name: Step 1 — Fetch Official Govt & UPSC News (80 Words + Quiz)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
