@@ -22,7 +22,6 @@ ARCHIVE_FILE = "data/archive_feed.json"
 DAILY_FILE = "data/daily_feed.json"
 YT_QUIZ_EXPORT = "data/youtube_community_quizzes.txt"
 
-# Official Government & Statutory RSS Feeds prioritized first
 RSS_FEEDS = [
     ("PIB India (Official)", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"),
     ("PIB Releases Mirror", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"),
@@ -66,9 +65,7 @@ def enforce_80_words(text: str) -> str:
 
 
 def fetch_govt_web_updates(headers: dict) -> list[dict]:
-    """Fetches official updates from ISRO & PRS Legislative Research portals that lack standard RSS XML."""
     extra = []
-    # 1. ISRO Official Recent Updates
     try:
         r = requests.get("https://www.isro.gov.in/recent_updates.html", headers=headers, timeout=15)
         if r.status_code == 200:
@@ -84,7 +81,6 @@ def fetch_govt_web_updates(headers: dict) -> list[dict]:
     except Exception as e:
         print("ISRO fetch note:", e)
 
-    # 2. PRS Legislative Research (Parliamentary Bills & Policy)
     try:
         r = requests.get("https://prsindia.org/", headers=headers, timeout=15)
         if r.status_code == 200:
@@ -106,7 +102,6 @@ def fetch_govt_web_updates(headers: dict) -> list[dict]:
 
 
 def fetch_latest_official_items() -> list[dict]:
-    """Fetches fresh items from the last 36 hours across PIB, RBI, ISRO, PRS, and national dailies."""
     headers = {"User-Agent": "Mozilla/5.0 (UPSC-APPSC-Shorts/1.0)"}
     cutoff = NOW_IST - timedelta(hours=36)
     items = []
@@ -161,35 +156,38 @@ def fetch_latest_official_items() -> list[dict]:
 
 
 def call_free_llm_json(prompt: str) -> dict:
-    """Calls active Dec-2026 free-tier Gemini Flash models with active Groq GPT-OSS fallback."""
+    """Calls Gemini Flash (with 503 retry backoff) and falls back to Groq GPT-OSS with reasoning_effort='low'."""
     last_err = ""
 
+    # 1. Gemini Flash with exponential backoff for transient 503 demand spikes
     if GEMINI_API_KEY:
         for model in ["gemini-3.5-flash-lite", "gemini-3.8-flash"]:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
-            payload = {
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {
-                    "temperature": 0.15,
-                    "responseMimeType": "application/json"
+            for attempt, delay in enumerate([2, 6], start=1):
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_API_KEY}"
+                payload = {
+                    "contents": [{"parts": [{"text": prompt}]}],
+                    "generationConfig": {
+                        "temperature": 0.15,
+                        "responseMimeType": "application/json"
+                    }
                 }
-            }
-            try:
-                r = requests.post(url, headers={"Content-Type": "application/json"}, json=payload, timeout=60)
-                if r.status_code == 200:
-                    parts = r.json()["candidates"][0]["content"]["parts"]
-                    text = "".join(p.get("text", "") for p in parts).strip()
-                    match = re.search(r"\{.*\}", text, flags=re.S)
-                    if match:
-                        print(f"LLM succeeded via Gemini ({model}).")
-                        return json.loads(match.group(0))
-                last_err = f"Gemini {model} HTTP {r.status_code}: {r.text[:240]}"
-                print(last_err)
-            except Exception as e:
-                last_err = f"Gemini {model} exception: {e}"
-                print(last_err)
-            time.sleep(2.0)
+                try:
+                    r = requests.post(url, headers={"Content-Type": "application/json"}, json=payload, timeout=60)
+                    if r.status_code == 200:
+                        parts = r.json()["candidates"][0]["content"]["parts"]
+                        text = "".join(p.get("text", "") for p in parts).strip()
+                        match = re.search(r"\{.*\}", text, flags=re.S)
+                        if match:
+                            print(f"LLM succeeded via Gemini ({model}, attempt {attempt}).")
+                            return json.loads(match.group(0))
+                    last_err = f"Gemini {model} HTTP {r.status_code}: {r.text[:200]}"
+                    print(last_err)
+                except Exception as e:
+                    last_err = f"Gemini {model} exception: {e}"
+                    print(last_err)
+                time.sleep(delay)
 
+    # 2. Groq GPT-OSS fallback with reasoning_effort="low" & high completion budget so content is never empty
     if GROQ_API_KEY:
         for model in ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]:
             try:
@@ -199,25 +197,29 @@ def call_free_llm_json(prompt: str) -> dict:
                     json={
                         "model": model,
                         "temperature": 0.15,
-                        "max_tokens": 4500,
+                        "reasoning_effort": "low",
+                        "max_completion_tokens": 8192,
+                        "response_format": {"type": "json_object"},
                         "messages": [
                             {
                                 "role": "system",
-                                "content": "Output ONLY valid raw JSON starting with { and ending with }. No markdown fences or commentary."
+                                "content": "You are a JSON generator. Output ONLY a valid JSON object matching the requested schema."
                             },
                             {"role": "user", "content": prompt}
                         ]
                     },
-                    timeout=60
+                    timeout=75
                 )
                 if r.status_code == 200:
-                    raw_text = r.json()["choices"][0]["message"]["content"]
-                    cleaned = re.sub(r"<think>.*?</think>", "", raw_text, flags=re.S).strip()
-                    match = re.search(r"\{.*\}", cleaned, flags=re.S)
+                    msg = r.json()["choices"][0]["message"]
+                    raw_text = (msg.get("content") or "").strip()
+                    match = re.search(r"\{.*\}", raw_text, flags=re.S)
                     if match:
                         print(f"LLM succeeded via Groq ({model}).")
                         return json.loads(match.group(0))
-                last_err = f"Groq {model} HTTP {r.status_code}: {r.text[:240]}"
+                    last_err = f"Groq {model} returned empty content (finish_reason={r.json()['choices'][0].get('finish_reason')})"
+                else:
+                    last_err = f"Groq {model} HTTP {r.status_code}: {r.text[:220]}"
                 print(last_err)
             except Exception as e:
                 last_err = f"Groq {model} exception: {e}"
@@ -230,7 +232,7 @@ def call_free_llm_json(prompt: str) -> dict:
 def build_daily_upsc_cards(feed_items: list[dict]) -> list[dict]:
     digest = "\n".join(
         [f"[{i}] ({it['source']}) {it['title']} — {it['summary']} | URL: {it['url']}"
-         for i, it in enumerate(feed_items[:40], start=1)]
+         for i, it in enumerate(feed_items[:36], start=1)]
     )
 
     prompt = f"""
