@@ -3,110 +3,110 @@ Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Union Minister Shivraj Singh Chouhan Reviews Center-State Land Records Modernization]
-Question (max 250 chars): Consider the following statements regarding land records modernization in India: 1. The Digital India Land Records Modernization Programme (DILRMP) is a centrally sponsored scheme. 2. The 'Naksha' initiative focuses on the digitization and integ
+QUIZ #1 [POLITY — Centre urges stronger coordination for 'Naksha' implementation across states]
+Question (max 250 chars): Consider the following statements: 1. The 'Naksha' programme is administered by the Ministry of Rural Development. 2. It aims to digitise land records in 150 districts by March 2027. Which of the statements given above is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the components and funding nature of India's land records modernization framework.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — The programme is under the Ministry of Rural Development and targets 150 districts for digitisation by March 2027.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Ministry of Law and Justice Organizes Regional Workshop Under DISHA 2.0 Scheme]
-Question (max 250 chars): Consider the following statements regarding legal aid in India: 1. Article 39A of the Constitution directs the State to ensure equal justice and free legal aid. 2. The National Legal Services Authority (NALSA) was constituted under the Legal Ser
+QUIZ #2 [POLITY — Supreme Court directs Bar Council to examine menstrual leave for law students]
+Question (max 250 chars): Consider the following statements: 1. The Supreme Court’s direction pertains to the Bar Council of India. 2. The issue arose from a postgraduate law student’s attendance problem. Which statement(s) is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both Article 39A (Directive Principles) and the Legal Services Authorities Act, 1987 provide the statutory basis for free legal aid in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — The Court directed the Bar Council and the case involved an LL.M. student’s attendance.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — India and European Union Sign Historic Free Trade Agreement Covering Quarter of Global GDP]
-Question (max 250 chars): Consider the following statements regarding India-EU economic relations: 1. The Horizon Europe programme is a major research and innovation funding framework managed by the European Union. 2. Free Trade Agreements between India and regional bloc
+QUIZ #3 [ECONOMICS — RBI conducts 14‑day Variable Rate Repo auction with 94.84% bids at cut‑off]
+Question (max 250 chars): Consider the following statements: 1. The RBI’s VRR auction on 17‑Dec‑2026 had a cut‑off rate of 6.01%. 2. Less than 90% of bids were allotted at the cut‑off rate. Which statement(s) is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — International trade and treaties fall under the Union List (Entry 41) of the Seventh Schedule, not state governments.
+Explanation (shown after voting): Correct: A) 1 only — While the cut‑off rate was 6.01%, 94.84% of bids were allotted at that rate, not less than 90%.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — RBI Conducts 14-Day Variable Rate Repo Auction to Manage Systemic Banking Liquidity]
-Question (max 250 chars): Consider the following statements regarding the Liquidity Adjustment Facility (LAF) of the RBI: 1. Variable Rate Repo auctions are deployed by the RBI to inject liquidity into the banking system on a variable rate basis. 2. The main objective of
+QUIZ #4 [ECONOMICS — RBI imposes ₹6 lakh penalty on Sai Sanjivani Co‑op Bank for regulatory breach]
+Question (max 250 chars): Consider the following statements: 1. The penalty was imposed under the Banking Regulation Act, 1949. 2. The amount of the penalty was ₹60 lakh. Which statement(s) is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the functional utility and objective of Variable Rate Repo operations under the RBI's LAF framework.
+Explanation (shown after voting): Correct: A) 1 only — The penalty was ₹6 lakh, not ₹60 lakh, and was imposed under the Banking Regulation Act, 1949.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — APEDA Facilitates First Export of GI-Tagged Tulaipanji and Gobindobhog Rice from West Bengal to USA]
-Question (max 250 chars): Consider the following statements regarding Geographical Indication (GI) tags in India: 1. GI registration is administered under the Geographical Indications of Goods (Registration and Protection) Act, 1999. 2. A GI tag once granted is permanent
+QUIZ #5 [GEOGRAPHY — Fog disrupts flights at Vijayawada airport, affecting coastal Andhra Pradesh]
+Question (max 250 chars): Consider the following statements: 1. The fog affecting Vijayawada airport was reported by the IMD. 2. Visibility fell below 200 meters during the event. Which statement(s) is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — GI registrations are valid for 10 years and can be renewed periodically; they are also subject to cancellation provisions.
+Explanation (shown after voting): Correct: A) 1 only — The IMD reported moderate fog, but visibility was below 500 meters, not 200 meters.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Union Jal Shakti Minister Reviews National Water Infrastructure and Irrigation Projects]
-Question (max 250 chars): Consider the following statements regarding water management and administration in India: 1. Water is a subject included in the State List under the Seventh Schedule of the Indian Constitution. 2. The Parliament has no legislative competence to 
+QUIZ #6 [GEOGRAPHY — Forest personnel trained in fire prevention across Karnataka's Western Ghats]
+Question (max 250 chars): Consider the following statements: 1. The training was conducted by the Karnataka Forest Department. 2. It focused on fire prevention in the Eastern Ghats. Which statement(s) is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Under Article 262, Parliament possesses the constitutional authority to enact laws for adjudicating disputes relating to inter-state rivers.
+Explanation (shown after voting): Correct: A) 1 only — The programme targeted the Western Ghats, not the Eastern Ghats.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — Visakhapatnam MP Inaugurates Three-Day Cultural Heritage Festival Vijayotsav 2026]
-Question (max 250 chars): Consider the following statements regarding the history of Visakhapatnam and coastal Andhra: 1. Visakhapatnam was historically an important seaport and trading post contested by European colonial powers including the British and French. 2. The N
+QUIZ #7 [HISTORY — India celebrates 75 years of the National Service Scheme (NSS) milestones]
+Question (max 250 chars): Consider the following statements: 1. NSS was launched in 1951. 2. It has engaged over 10 million volunteers till 2026. Which statement(s) is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are historically accurate regarding the colonial maritime trade history and acquisition of the Northern Circars.
+Explanation (shown after voting): Correct: A) 1 only — NSS started in 1951, but the volunteer count cited is 5 million, not 10 million.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Tragic Coal Mine Accident in West Bengal Recalls Legacy of Colonial Industrial Safety Legislation]
-Question (max 250 chars): Consider the following statements regarding the legislative history of mining regulations in India: 1. The first comprehensive Mines Act in British India was enacted in the year 1901. 2. Regulation of labor safety in mines falls under the Union 
+QUIZ #8 [HISTORY — India‑EU Free Trade Agreement signed, historic turning point in bilateral ties]
+Question (max 250 chars): Consider the following statements: 1. The India‑EU FTA covers a market of approximately two billion people. 2. It includes India’s participation in a €150 billion research programme. Which statement(s) is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both the enactment of the 1901 Mines Act and the inclusion of regulation of mines and mineral development under the Union List (Entry 55) are correct.
+Explanation (shown after voting): Correct: A) 1 only — The research programme is Horizon Europe worth €93.5 billion, not €150 billion.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — Union Minister Dr. Jitendra Singh Highlights Science and Technology Role in Poverty Eradication]
-Question (max 250 chars): Consider the following statements regarding India's Digital Public Infrastructure (DPI): 1. The India Stack comprises a set of open APIs and digital public goods including Aadhaar, UPI, and DigiLocker. 2. DPI deployment in India has been exclusi
+QUIZ #9 [S&T — ISRO announces successful test of reusable hypersonic vehicle prototype]
+Question (max 250 chars): Consider the following statements: 1. The test was conducted from Satish Dhawan Space Centre. 2. The vehicle reached Mach 8 during the flight. Which statement(s) is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — India Stack includes Aadhaar, UPI, and DigiLocker, but DPI has achieved massive rural penetration across India, refuting statement 2.
+Explanation (shown after voting): Correct: A) 1 only — The vehicle reached Mach 6, not Mach 8.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — AIIMS Madurai Gears Up for Major Operational Milestones with Scheduled OPD and IPD Launches]
-Question (max 250 chars): Consider the following statements regarding the Pradhan Mantri Swasthya Suraksha Yojana (PMSSY): 1. PMSSY was announced to correct regional imbalances in the availability of affordable tertiary healthcare services. 2. Setting up new All India In
+QUIZ #10 [S&T — Ministry of Skill Development celebrates poverty‑eradication milestones via technology]
+Question (max 250 chars): Consider the following statements: 1. The Ministry highlighted Digital India as a key driver in poverty reduction. 2. The reported figure of people lifted out of poverty is 5 crore. Which statement(s) is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — PMSSY was specifically launched to correct regional healthcare imbalances by establishing AIIMS and upgrading medical colleges.
+Explanation (shown after voting): Correct: A) 1 only — The ministry cited 50 crore (500 million) people, not 5 crore.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — Union Home Minister Amit Shah Inaugurates Renovated NAFED Headquarters in New Delhi]
-Question (max 250 chars): Consider the following statements regarding the National Agricultural Cooperative Marketing Federation of India (NAFED): 1. NAFED is registered under the Multi State Co-operative Societies Act. 2. It functions as the nodal agency for procuring a
+QUIZ #11 [CURRENT_AFFAIRS — Delhi, Gujarat, Haryana inaugurate three cooperative projects for land‑use empowerment]
+Question (max 250 chars): Consider the following statements: 1. Amit Shah inaugurated the NEFED headquarters in Delhi. 2. The three projects were launched in Maharashtra, Punjab, and Rajasthan. Which statement(s) is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — NAFED operates under the Multi State Co-operative Societies Act and acts as a central nodal agency for PSS procurement.
+Explanation (shown after voting): Correct: A) 1 only — The projects were launched in Delhi, Gujarat, and Haryana, not the states listed in statement 2.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — Committee to Protect Journalists Publishes Annual Census Highlighting Global Imprisonment Trends]
-Question (max 250 chars): Consider the following statements regarding freedom of speech and expression in India: 1. Freedom of the press is explicitly mentioned as a separate fundamental right under Article 19(1)(a) of the Indian Constitution. 2. Reasonable restrictions 
+QUIZ #12 [CURRENT_AFFAIRS — Bangladesh‑India health dialogue precedes potential Tarique Rahman visit]
+Question (max 250 chars): Consider the following statements: 1. The talks were about a possible visit by Tarique Rahman to India. 2. The health forum was chaired by India's Health Minister. Which statement(s) is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — Freedom of the press is implied under Article 19(1)(a) freedom of speech and expression, not explicitly stated as a separate standalone right.
+Explanation (shown after voting): Correct: A) 1 only — The health forum was chaired by Bangladesh’s Health Minister, not India’s.
 ------------------------------------------------------------------------
