@@ -3,110 +3,110 @@ Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Supreme Court Directs ECI to Examine Voter ID Re-enrollment Discrepancies]
-Question (max 250 chars): Consider the following statements regarding the Election Commission of India: 1. The ECI is responsible for superintendence, direction, and preparation of electoral rolls for parliament and state legislatures. 2. The power of President to remove
+QUIZ #1 [POLITY — Union Minister Shivraj Singh Chouhan Reviews Center-State Land Records Modernization]
+Question (max 250 chars): Consider the following statements regarding land records modernization in India: 1. The Digital India Land Records Modernization Programme (DILRMP) is a centrally sponsored scheme. 2. The 'Naksha' initiative focuses on the digitization and integ
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Article 324 vests superintendence and preparation of electoral rolls in the ECI, and Chief Election Commissioners enjoy removal protection similar to Supreme Court judges.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the components and funding nature of India's land records modernization framework.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Madras High Court Scrutinizes Expedited Mall Approval Process]
-Question (max 250 chars): Consider the following statements regarding the High Courts in India: 1. Every High Court has power of superintendence over all courts and tribunals throughout the territories in relation to which it exercises jurisdiction. 2. High Court judges 
+QUIZ #2 [POLITY — Ministry of Law and Justice Organizes Regional Workshop Under DISHA 2.0 Scheme]
+Question (max 250 chars): Consider the following statements regarding legal aid in India: 1. Article 39A of the Constitution directs the State to ensure equal justice and free legal aid. 2. The National Legal Services Authority (NALSA) was constituted under the Legal Ser
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Article 227 grants supervisory jurisdiction to High Courts, and Article 217 governs High Court judge appointments by the President.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both Article 39A (Directive Principles) and the Legal Services Authorities Act, 1987 provide the statutory basis for free legal aid in India.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — India and EU Sign Historic Free Trade Agreement Covering Two Billion]
-Question (max 250 chars): Consider the following statements regarding Free Trade Agreements (FTAs): 1. An FTA eliminates tariffs and quotas on majority of goods traded between participating countries. 2. India's FTA with the European Union includes integration into the H
+QUIZ #3 [ECONOMICS — India and European Union Sign Historic Free Trade Agreement Covering Quarter of Global GDP]
+Question (max 250 chars): Consider the following statements regarding India-EU economic relations: 1. The Horizon Europe programme is a major research and innovation funding framework managed by the European Union. 2. Free Trade Agreements between India and regional bloc
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — FTAs reduce trade barriers, and the newly signed India-EU pact explicitly incorporates Horizon Europe participation.
+Explanation (shown after voting): Correct: A) 1 only — International trade and treaties fall under the Union List (Entry 41) of the Seventh Schedule, not state governments.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — RBI Conducts 14-Day Variable Rate Repo Auction to Manage Liquidity]
-Question (max 250 chars): Consider the following statements regarding Variable Rate Repo (VRR) auctions: 1. VRR auctions are conducted by the RBI to inject or absorb liquidity from the banking system. 2. The interest rate in a VRR auction is fixed by the central bank bef
+QUIZ #4 [ECONOMICS — RBI Conducts 14-Day Variable Rate Repo Auction to Manage Systemic Banking Liquidity]
+Question (max 250 chars): Consider the following statements regarding the Liquidity Adjustment Facility (LAF) of the RBI: 1. Variable Rate Repo auctions are deployed by the RBI to inject liquidity into the banking system on a variable rate basis. 2. The main objective of
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — VRR auctions are market-determined tools used by the RBI to manage liquidity, where banks bid at varying rates.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the functional utility and objective of Variable Rate Repo operations under the RBI's LAF framework.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Rabi Crops Face Heightened El Niño Weather Stress and Farm Incomes Risk]
-Question (max 250 chars): Consider the following statements regarding the El Niño phenomenon: 1. El Niño is characterized by the unusual warming of surface waters in the eastern and central tropical Pacific Ocean. 2. El Niño events are universally known to enhance southw
+QUIZ #5 [GEOGRAPHY — APEDA Facilitates First Export of GI-Tagged Tulaipanji and Gobindobhog Rice from West Bengal to USA]
+Question (max 250 chars): Consider the following statements regarding Geographical Indication (GI) tags in India: 1. GI registration is administered under the Geographical Indications of Goods (Registration and Protection) Act, 1999. 2. A GI tag once granted is permanent
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — El Niño involves Pacific warming and typically suppresses the Indian southwest monsoon, leading to droughts or deficient rainfall.
+Explanation (shown after voting): Correct: A) 1 only — GI registrations are valid for 10 years and can be renewed periodically; they are also subject to cancellation provisions.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Greater Chennai Corporation Launches Intensive Urban Horticultural Waste Drive]
-Question (max 250 chars): Consider the following statements regarding Solid Waste Management Rules in India: 1. Segregation of waste at source into biodegradable, non-biodegradable, and domestic hazardous waste is mandatory. 2. Local bodies are legally responsible for th
+QUIZ #6 [GEOGRAPHY — Union Jal Shakti Minister Reviews National Water Infrastructure and Irrigation Projects]
+Question (max 250 chars): Consider the following statements regarding water management and administration in India: 1. Water is a subject included in the State List under the Seventh Schedule of the Indian Constitution. 2. The Parliament has no legislative competence to 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — The Solid Waste Management Rules mandate source segregation and place operational duties squarely on local municipal authorities.
+Explanation (shown after voting): Correct: A) 1 only — Under Article 262, Parliament possesses the constitutional authority to enact laws for adjudicating disputes relating to inter-state rivers.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — Celebrating Traditional Namasankeerthanam Heritage and Cultural Legacy in Tamil Nadu]
-Question (max 250 chars): Consider the following statements regarding the Bhakti Movement in medieval India: 1. Bhakti saints rejected ritualistic dominance and preached devotion in vernacular languages understandable by common masses. 2. The Alvars and Nayanars were pro
+QUIZ #7 [HISTORY — Visakhapatnam MP Inaugurates Three-Day Cultural Heritage Festival Vijayotsav 2026]
+Question (max 250 chars): Consider the following statements regarding the history of Visakhapatnam and coastal Andhra: 1. Visakhapatnam was historically an important seaport and trading post contested by European colonial powers including the British and French. 2. The N
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Bhakti reformers used vernacular languages to connect with common people, and Alvars/Nayanars spearheaded South Indian bhakti traditions.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are historically accurate regarding the colonial maritime trade history and acquisition of the Northern Circars.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Historical Sikh Heritage Preservation Sparks Legislative Debates Across Assemblies]
-Question (max 250 chars): Consider the following statements regarding Constitutional provisions for protecting national heritage in India: 1. Article 49 of the Constitution obligates the State to protect every monument or place of artistic or historic interest. 2. Protec
+QUIZ #8 [HISTORY — Tragic Coal Mine Accident in West Bengal Recalls Legacy of Colonial Industrial Safety Legislation]
+Question (max 250 chars): Consider the following statements regarding the legislative history of mining regulations in India: 1. The first comprehensive Mines Act in British India was enacted in the year 1901. 2. Regulation of labor safety in mines falls under the Union 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Article 49 is a Directive Principle of State Policy; however, ancient monuments of national importance fall under the Union List in the Seventh Schedule.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both the enactment of the 1901 Mines Act and the inclusion of regulation of mines and mineral development under the Union List (Entry 55) are correct.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — India Joins Horizon Europe Programme to Boost High-Tech Research]
-Question (max 250 chars): Consider the following statements regarding the Horizon Europe programme: 1. Horizon Europe is the European Union's key funding framework for research and innovation. 2. Non-EU countries are strictly barred from participating in any collaborativ
+QUIZ #9 [S&T — Union Minister Dr. Jitendra Singh Highlights Science and Technology Role in Poverty Eradication]
+Question (max 250 chars): Consider the following statements regarding India's Digital Public Infrastructure (DPI): 1. The India Stack comprises a set of open APIs and digital public goods including Aadhaar, UPI, and DigiLocker. 2. DPI deployment in India has been exclusi
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Horizon Europe is the EU's flagship research funding mechanism, and international partner nations like India can associate with it.
+Explanation (shown after voting): Correct: A) 1 only — India Stack includes Aadhaar, UPI, and DigiLocker, but DPI has achieved massive rural penetration across India, refuting statement 2.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — RBI Issues Updated Branch Authorization Framework for Cooperative Banks]
-Question (max 250 chars): Consider the following statements regarding Co-operative Banks in India: 1. Urban Co-operative Banks are regulated exclusively by the National Bank for Agriculture and Rural Development (NABARD). 2. The Reserve Bank of India regulates banking-re
+QUIZ #10 [S&T — AIIMS Madurai Gears Up for Major Operational Milestones with Scheduled OPD and IPD Launches]
+Question (max 250 chars): Consider the following statements regarding the Pradhan Mantri Swasthya Suraksha Yojana (PMSSY): 1. PMSSY was announced to correct regional imbalances in the availability of affordable tertiary healthcare services. 2. Setting up new All India In
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — The RBI regulates banking functions of urban and rural co-operative banks under the Banking Regulation Act, 1949, while NABARD handles developmental credit.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — PMSSY was specifically launched to correct regional healthcare imbalances by establishing AIIMS and upgrading medical colleges.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — Tamil Nadu Government Emphasizes Societal Support for Public Mental Health]
-Question (max 250 chars): Consider the following statements regarding the National Mental Health Programme (NMHP) in India: 1. The NMHP was launched to ensure the availability and accessibility of minimum mental healthcare for all in the foreseeable future. 2. Mental hea
+QUIZ #11 [CURRENT_AFFAIRS — Union Home Minister Amit Shah Inaugurates Renovated NAFED Headquarters in New Delhi]
+Question (max 250 chars): Consider the following statements regarding the National Agricultural Cooperative Marketing Federation of India (NAFED): 1. NAFED is registered under the Multi State Co-operative Societies Act. 2. It functions as the nodal agency for procuring a
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — NMHP aims to provide universal mental healthcare, implemented collaboratively through state health machinery and national resource centers.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — NAFED operates under the Multi State Co-operative Societies Act and acts as a central nodal agency for PSS procurement.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — Passport Authority Defends Scrutiny of Applicant Birth Data in Delhi High Court]
-Question (max 250 chars): Consider the following statements regarding the Passports Act, 1967: 1. The Act governs the issuance of passports and travel documents to citizens for travelling outside India. 2. The Central Government has absolute statutory power to refuse pas
+QUIZ #12 [CURRENT_AFFAIRS — Committee to Protect Journalists Publishes Annual Census Highlighting Global Imprisonment Trends]
+Question (max 250 chars): Consider the following statements regarding freedom of speech and expression in India: 1. Freedom of the press is explicitly mentioned as a separate fundamental right under Article 19(1)(a) of the Indian Constitution. 2. Reasonable restrictions 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — The Passports Act, 1967 regulates foreign travel documents and empowers the government to deny passports under specified sovereign interest grounds.
+Explanation (shown after voting): Correct: B) 2 only — Freedom of the press is implied under Article 19(1)(a) freedom of speech and expression, not explicitly stated as a separate standalone right.
 ------------------------------------------------------------------------
