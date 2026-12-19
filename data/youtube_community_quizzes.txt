@@ -3,110 +3,110 @@ Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Government invites public feedback on child‑safety guidelines for social media and gaming]
-Question (max 250 chars): Consider the following statements: 1. The draft guidelines mandate age‑verification for all users of social media platforms. 2. The guidelines are issued under the Information Technology (Intermediary Guidelines) Rules, 2023. Which of the statem
+QUIZ #1 [POLITY — Kerala High Court informed about operational RTI online portal facilities]
+Question (max 250 chars): Consider the following statements regarding the Right to Information (RTI) Act, 2005: 1. The Central Information Commission consists of a Chief Information Commissioner and up to 10 Information Commissioners. 2. Information concerning corruption
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — the draft explicitly requires age‑verification and is framed under the 2023 IT Rules.
+Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because the proviso to Section 24 of the RTI Act explicitly states that information concerning allegations of corruption and human rights violations shall not be excluded even for intelligence and security organizations.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Vice‑President C.P. Radhakrishnan hosts Christmas banquet at Vice‑President’s House]
-Question (max 250 chars): Consider the following statements: 1. The Vice‑President is the ex‑officio Chairman of the Rajya Sabha. 2. The Vice‑President’s House banquet is organized by the Ministry of External Affairs. Which of the statements given above is/are correct?
+QUIZ #2 [POLITY — Opposition leaders write to PM seeking parliamentary debate on tribal unrest]
+Question (max 250 chars): Consider the following statements regarding the Fifth Schedule of the Indian Constitution: 1. It contains provisions regarding the administration and control of Scheduled Areas and Scheduled Tribes in any State except Assam, Meghalaya, Tripura, 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — the banquet is under the Ministry of Home Affairs, not External Affairs.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe constitutional provisions under Article 244(1) and the Fifth Schedule concerning Scheduled Areas.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — RBI to conduct 28‑day Variable Rate Repo auction on 21‑Dec‑2026]
-Question (max 250 chars): Consider the following statements: 1. The VRR auction amount is ₹1,00,000 crore. 2. The reversal date of the VRR auction is 18 January 2027. Which of the statements given above is/are correct?
+QUIZ #3 [ECONOMICS — RBI Monetary Policy Committee minutes reveal 5-1 vote for rate hike]
+Question (max 250 chars): Consider the following statements regarding the Monetary Policy Committee (MPC) of India: 1. It is a statutory body constituted under Section 45ZB of the Reserve Bank of India Act, 1934. 2. The committee consists of six members, with the Union F
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — both figures are stated in the RBI release.
+Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because the Governor of the Reserve Bank of India serves as the ex-officio chairperson of the MPC, not the Union Finance Minister.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — Government accelerates export‑credit scheme to boost overseas sales]
-Question (max 250 chars): Consider the following statements: 1. The new export‑credit scheme adds ₹5,000 crore to existing resources. 2. It aims for a 12 % increase in export growth in FY 2027‑28. Which of the statements given above is/are correct?
+QUIZ #4 [ECONOMICS — Bank unions oppose proposed legislation to raise FDI limits in PSU banks]
+Question (max 250 chars): Consider the following statements regarding bank nationalization in India: 1. The major nationalization of commercial banks took place in two phases, first in 1969 and subsequently in 1980. 2. The primary objective behind nationalizing commercia
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — the press release specifies both the amount and target growth.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are historically correct regarding the waves of bank nationalization and their core developmental mandates.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Indian Navy commissions INS Amini and DSC E22 shallow‑water craft]
-Question (max 250 chars): Consider the following statements: 1. INS Amini is an anti‑submarine warfare shallow‑water craft. 2. DSC E22 is a diving support craft. Which of the statements given above is/are correct?
+QUIZ #5 [GEOGRAPHY — HYDRAA clears unauthorized farmhouse encroachments around Osmansagar lake]
+Question (max 250 chars): Consider the following statements regarding urban water reservoirs and management: 1. Full Tank Level refers to the maximum designed water storage capacity level of a reservoir or irrigation tank. 2. Encroachments on lake beds and buffer zones g
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — the release identifies INS Amini as ASW and DSC E22 as a diving support craft.
+Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because construction and encroachments on lake beds severely impede natural drainage, increase runoff, and destroy groundwater recharge zones.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Visakhapatnam civic body unveils 24 sanitation vehicles worth ₹4.25 crore]
-Question (max 250 chars): Consider the following statements: 1. The sanitation fleet costs ₹4.25 crore. 2. The vehicles will serve 12 zones covering 1,500 sq km. Which of the statements given above is/are correct?
+QUIZ #6 [GEOGRAPHY — Rescue operations enter final stages following West Bengal coal mine blast]
+Question (max 250 chars): Consider the following statements regarding mineral resources and coal distribution in India: 1. Gondwana coalfields account for the vast majority of total coal reserves and production in the country. 2. Tertiary coal deposits are predominantly 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — both figures are mentioned in the article.
+Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because Tertiary coal deposits are primarily located in Northeastern states and Jammu & Kashmir, whereas Gondwana coal occurs in peninsular river valleys.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — 8th annual convocation of National Institute of Ayurvedic Pharmaceutical Education held]
-Question (max 250 chars): Consider the following statements: 1. The convocation awarded gold medals to four students. 2. It was the 8th annual ceremony of NIAIPER. Which of the statements given above is/are correct?
+QUIZ #7 [HISTORY — Traditional Teppotsavam celebrated in Bhadrachalam ahead of Mukkoti Ekadasi]
+Question (max 250 chars): Consider the following statements regarding the Bhadrachalam Temple and its historical association: 1. The historic Sri Rama temple at Bhadrachalam is closely associated with the saint-composer Bhakta Ramadasu. 2. Bhakta Ramadasu lived during th
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — the release confirms both details.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are historically accurate regarding Bhakta Ramadasu and his contemporary ties with the Golconda Sultanate.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Senior citizens care course ‘Geriatric Care Provider’ launched by National Social Protection Institute]
-Question (max 250 chars): Consider the following statements: 1. The course is titled ‘Geriatric Care Provider’. 2. India’s elderly population is projected to be 19 % by 2050. Which of the statements given above is/are correct?
+QUIZ #8 [HISTORY — Historical evolution of cooperative federalism highlighted in national forums]
+Question (max 250 chars): Consider the following statements regarding Indian Federalism: 1. Article 1 of the Constitution describes India as a 'Federation of States' rather than a 'Union of States'. 2. The Indian Constitution provides for a single integrated judicial sys
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — both statements are factual per the release.
+Explanation (shown after voting): Correct: B) 2 only — Statement 1 is incorrect because Article 1 explicitly describes India as a 'Union of States', reflecting a specific federal design.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — CSIR‑HRDC hosts orientation programme for newly appointed scientists]
-Question (max 250 chars): Consider the following statements: 1. The orientation programme ran from 14‑19 December 2026. 2. It was held at the CSIR‑HRDC campus in Ghaziabad. Which of the statements given above is/are correct?
+QUIZ #9 [S&T — Indian Navy commissions new ASW shallow water craft and diving support vessel]
+Question (max 250 chars): Consider the following statements regarding Anti-Submarine Warfare (ASW) capabilities: 1. Active sonar systems emit acoustic pulses and listen for echoes to detect underwater targets like submarines. 2. Passive sonar systems emit high-power sign
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — dates and location are specified in the release.
+Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because passive sonar only listens to sounds made by targets without transmitting any signals, whereas active sonar transmits pulses.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — Minister Dr. Jitendra Singh highlights AI, deep‑tech and quantum as next industrial revolution]
-Question (max 250 chars): Consider the following statements: 1. The minister announced a ₹10,000 crore fund for quantum research. 2. AI is expected to boost productivity by 30 % by 2030. Which of the statements given above is/are correct?
+QUIZ #10 [S&T — CSIR organizes advanced orientation program for newly inducted research scientists]
+Question (max 250 chars): Consider the following statements regarding the Council of Scientific and Industrial Research (CSIR): 1. It is an autonomous premier research and development organization funded primarily by the Ministry of Science and Technology. 2. The Prime M
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — both figures were mentioned in the statement.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the institutional structure and leadership of CSIR as India's premier R&D body.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — Prime Minister congratulates Dominica’s re‑elected Prime Minister on Roosevelt Skerrit’s victory]
-Question (max 250 chars): Consider the following statements: 1. The congratulatory message was issued by the Ministry of External Affairs. 2. The event occurred on 19 December 2026. Which of the statements given above is/are correct?
+QUIZ #11 [CURRENT_AFFAIRS — Government invites public feedback on draft child safety guidelines for social media]
+Question (max 250 chars): Consider the following statements regarding digital child safety and data protection in India: 1. The Digital Personal Data Protection Act, 2023 mandates verifiable parental consent before processing personal data of children. 2. Under the Act, 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — both details are in the release.
+Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because the DPDP Act defines a child as any person below the age of 18 years, not 21 years.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — RBI conducts 171st Special State Level Bankers’ Committee meeting for Rajasthan]
-Question (max 250 chars): Consider the following statements: 1. The 171st SLBC meeting was held in Jaipur. 2. It was chaired by RBI Governor Sanjay Malhotra. Which of the statements given above is/are correct?
+QUIZ #12 [CURRENT_AFFAIRS — National Institute of Social Defence launches specialized geriatric care curriculum]
+Question (max 250 chars): Considerel the following statements regarding demographic trends and elderly welfare in India: 1. Article 41 of the Directive Principles of State Policy directs the State to make effective provision for public assistance in cases of old age. 2. 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — the release confirms location and chairperson.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are legally and constitutionally correct regarding senior citizen welfare provisions in India.
 ------------------------------------------------------------------------
