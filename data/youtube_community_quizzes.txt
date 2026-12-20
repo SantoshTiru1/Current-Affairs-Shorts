@@ -3,110 +3,110 @@ Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Government introduces legislative bill to raise FDI limit in PSU banks]
-Question (max 250 chars): Consider the following statements regarding Foreign Direct Investment in Public Sector Banks in India: 1. The current statutory framework places absolute ceilings on foreign shareholding in nationalized banks. 2. Any amendment to raise FDI limit
+QUIZ #1 [POLITY — Parliament Winter Session All-Party Meeting Focuses on Key Legislative Bills]
+Question (max 250 chars): Consider the following statements regarding the summoning of Parliament: 1. Article 85 of the Constitution empowers the President to summon each House of Parliament. 2. The maximum gap between two sessions of Parliament cannot exceed six months.
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct as raising FDI caps in public sector banks necessitates parliamentary amendments to existing banking laws.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both Article 85 provisions regarding parliamentary sessions are constitutionally accurate.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Lok Sabha Speaker emphasizes universal accessibility and equity in school education]
-Question (max 250 chars): Consider the following statements: 1. Article 21A of the Constitution was inserted by the 86th Constitutional Amendment Act, 2002. 2. It makes elementary education a fundamental right for children between the ages of six and fourteen years. Whic
+QUIZ #2 [POLITY — West Bengal Draft Voter List Published Ahead of Assembly Elections]
+Question (max 250 chars): Consider the following statements regarding the Election Commission of India: 1. Article 324 of the Constitution provides for the establishment of the Election Commission. 2. The Chief Election Commissioner holds office during the pleasure of th
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the constitutional provisions regarding the right to education in India.
+Explanation (shown after voting): Correct: A) 1 only — The CEC enjoys security of tenure similar to a Supreme Court judge and does not hold office during pleasure.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — RBI Governor advocates firm monetary response as MPC minutes reveal rate hike]
-Question (max 250 chars): Consider the following statements regarding the Monetary Policy Committee (MPC): 1. It is a statutory body constituted under the Reserve Bank of India Act, 1934. 2. The Governor of RBI has a casting vote in the event of a tie among MPC members. 
+QUIZ #3 [ECONOMICS — Reserve Bank of India Monetary Policy Committee Reveals 5-1 Repo Rate Hike]
+Question (max 250 chars): Consider the following statements regarding the Monetary Policy Committee (MPC): 1. It is a statutory body constituted under the Reserve Bank of India Act, 1934. 2. The MPC determines the policy interest rate required to achieve the inflation ta
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct regarding the constitution and voting powers within the RBI Monetary Policy Committee.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the statutory origin and mandate of the RBI Monetary Policy Committee.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — India-EU Free Trade Agreement permits 15 European bank branches over four years]
-Question (max 250 chars): Consider the following statements: 1. Unified Payments Interface (UPI) is developed and regulated by the National Payments Corporation of India. 2. Cross-border retail payments via UPI allow seamless interoperability with foreign payment network
+QUIZ #4 [ECONOMICS — Bank Unions Oppose Legislative Moves Raising Foreign Direct Investment Limits]
+Question (max 250 chars): Consider the following statements regarding Foreign Direct Investment in Indian Public Sector Banks: 1. FDI up to a specified statutory limit requires prior approval from the Reserve Bank of India and SEBI. 2. Bank nationalisation in India occur
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly identify the institutional backing and functional scope of the Unified Payments Interface.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements regarding FDI regulations and historical bank nationalisation timelines are accurate.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Kashmir valley experiences sub-zero temperatures as Chillai Kalan winter period begins]
-Question (max 250 chars): Consider the following statements regarding Western Disturbances: 1. They are non-monsoon precipitation patterns driven by the Westerlies originating over the Mediterranean region. 2. They are vital for the cultivation of Rabi crops across the n
+QUIZ #5 [GEOGRAPHY — Harsh Winter Chillai Kalan Commences Across Kashmir Valley with Snowfall]
+Question (max 250 chars): Consider the following statements regarding Western Disturbances: 1. They are extratropical storms originating in the Mediterranean region bringing winter rain to northwestern India. 2. They are crucial for the cultivation of rabi crops in the I
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the origin, nature, and agricultural significance of Western Disturbances in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Western disturbances originate in the Mediterranean and provide essential winter moisture for rabi agriculture.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — National Biodiversity Authority distributes funds under Access and Benefit Sharing framework]
-Question (max 250 chars): Consider the following statements regarding the Biological Diversity Act, 2002: 1. It provides for a three-tier institutional structure comprising National Biodiversity Authority, State Biodiversity Boards, and Biodiversity Management Committees
+QUIZ #6 [GEOGRAPHY — National Biodiversity Authority Distributes Access and Benefit Sharing Funds]
+Question (max 250 chars): Consider the following statements regarding the Biological Diversity Act, 2002: 1. It provides for the establishment of the National Biodiversity Authority at the national level. 2. Biodiversity Management Committees are constituted exclusively 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly outline the statutory bodies and international treaty objectives of the Biological Diversity Act.
+Explanation (shown after voting): Correct: A) 1 only — Biodiversity Management Committees are constituted at local body levels (villages/urban local bodies), not district level.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — Nation commemorates Gita Jayanti celebrating timeless philosophical teachings of Bhagavad Gita]
-Question (max 250 chars): Consider the following statements regarding the Bhagavad Gita: 1. It is embedded as a chapter within the Bhishma Parva of the epic Mahabharata. 2. The text primarily presents a synthesis of Jnana Yoga, Bhakti Yoga, and Karma Yoga. Which of the s
+QUIZ #7 [HISTORY — West Bengal Educational Authorities Drop Historical Agitation from Textbooks]
+Question (max 250 chars): Consider the following statements regarding school education curriculum in India: 1. Education is listed in the Concurrent List of the Seventh Schedule of the Constitution. 2. State governments have no legislative competence to alter textbooks p
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct regarding the literary placement and philosophical synthesis taught in the Bhagavad Gita.
+Explanation (shown after voting): Correct: A) 1 only — Education was moved to the Concurrent List via the 42nd Constitutional Amendment Act, 1976; states manage their own school boards.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Nation observes historic Siddha Day highlighting ancient medical heritage and One Health]
-Question (max 250 chars): Consider the following statements regarding traditional medical systems in India: 1. The Siddha system of medicine is predominantly practiced in southern peninsular regions, particularly Tamil Nadu. 2. The Ministry of Ayush oversees the developm
+QUIZ #8 [HISTORY — Commemoration of Siddha Medicine Tradition Highlights Ancient Healthcare Heritage]
+Question (max 250 chars): Consider the following statements regarding the Siddha system of medicine: 1. It is one of the oldest traditional systems of medicine indigenous to South India. 2. The Ministry of Ayush oversees the promotion and standardization of Siddha medici
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately represent the geographical roots of Siddha and the administrative mandate of the Ministry of Ayush.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the origin and administrative oversight of the Siddha medical system.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — SpaceX prepares for innovative double catch maneuver on upcoming Starship rocket launch]
-Question (max 250 chars): Consider the following statements regarding reusable launch vehicle technology: 1. Reusability significantly lowers the per-kilogram payload launch cost by eliminating the need to manufacture new boosters for every mission. 2. Propulsive landing
+QUIZ #9 [S&T — SpaceX Prepares Innovative Mechanical Catch System for Starship Rocket Launch]
+Question (max 250 chars): Consider the following statements regarding reusable launch vehicle technology: 1. Reusability significantly lowers the per-kilogram cost of launching payloads into Earth orbit. 2. Propulsive landing and mechanical arm recovery are techniques us
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct regarding the economic and technological principles of reusable rocket launch systems.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately reflect the economic and engineering principles of modern reusable rocket systems.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — Union Minister highlights India's transition toward global pharmaceutical manufacturing powerhouse]
-Question (max 250 chars): Consider the following statements regarding India's pharmaceutical sector: 1. India is the world's largest provider of generic medicines by volume. 2. The Department of Pharmaceuticals operates under the Ministry of Science and Technology. Which
+QUIZ #10 [S&T — Pioneering Contributions of HIV Researcher Flossie Wong-Staal Highlighted]
+Question (max 250 chars): Consider the following statements regarding molecular cloning: 1. It is a set of experimental methods in molecular biology used to assemble recombinant DNA molecules. 2. It is exclusively used for producing synthetic hormones and has no applicat
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 1 is correct, but statement 2 is incorrect because the Department of Pharmaceuticals functions under the Ministry of Chemicals and Fertilizers.
+Explanation (shown after voting): Correct: A) 1 only — Molecular cloning is widely used in virology and genetics to isolate and study viral genomes, making statement 2 incorrect.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — Massive cyber fraud investigation uncovers illegal funds routed through 11,000 accounts]
-Question (max 250 chars): Consider the following statements regarding digital banking security protocols in India: 1. The 'Maker-Checker' protocol requires two distinct individuals to initiate and authorize sensitive financial transactions to prevent fraud. 2. The Indian
+QUIZ #11 [CURRENT_AFFAIRS — Union Science Minister Promotes India's Transition to Global Pharma Powerhouse]
+Question (max 250 chars): Consider the following statements regarding India's pharmaceutical sector: 1. India is a leading global supplier of generic medicines, often referred to as the 'Pharmacy of the World'. 2. The Indian pharmaceutical industry ranks among the top pr
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe core institutional and operational safeguards utilized in India's financial cybersecurity framework.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — India is globally recognized for its generic drug production capacity and high manufacturing volume.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — Karnataka police seize massive consignment of synthetic drugs worth 724 crores]
-Question (max 250 chars): Consider the following statements regarding drug law enforcement in India: 1. The Narcotic Drugs and Psychotropic Substances Act prohibits the production, manufacture, and sale of narcotic drugs except for medical purposes. 2. The Narcotics Cont
+QUIZ #12 [CURRENT_AFFAIRS — Ministry of Health Reviews Nationwide De-addiction and Treatment Services]
+Question (max 250 chars): Consider the following statements regarding public health initiatives in India: 1. The National Drug Dependence Treatment Centre functions under the administrative umbrella of AIIMS New Delhi. 2. Health is exclusively a central subject listed un
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly define the statutory mandate of the NDPS Act and the operational role of the Narcotics Control Bureau.
+Explanation (shown after voting): Correct: A) 1 only — Health is primarily in the State List (with certain concurrent aspects), making statement 2 incorrect.
 ------------------------------------------------------------------------
