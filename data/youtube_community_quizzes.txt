@@ -1,112 +1,112 @@
-YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (19-Dec-2026)
+YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (20-Dec-2026)
 Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Kerala High Court informed about operational RTI online portal facilities]
-Question (max 250 chars): Consider the following statements regarding the Right to Information (RTI) Act, 2005: 1. The Central Information Commission consists of a Chief Information Commissioner and up to 10 Information Commissioners. 2. Information concerning corruption
+QUIZ #1 [POLITY — Government introduces legislative bill to raise FDI limit in PSU banks]
+Question (max 250 chars): Consider the following statements regarding Foreign Direct Investment in Public Sector Banks in India: 1. The current statutory framework places absolute ceilings on foreign shareholding in nationalized banks. 2. Any amendment to raise FDI limit
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because the proviso to Section 24 of the RTI Act explicitly states that information concerning allegations of corruption and human rights violations shall not be excluded even for intelligence and security organizations.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct as raising FDI caps in public sector banks necessitates parliamentary amendments to existing banking laws.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Opposition leaders write to PM seeking parliamentary debate on tribal unrest]
-Question (max 250 chars): Consider the following statements regarding the Fifth Schedule of the Indian Constitution: 1. It contains provisions regarding the administration and control of Scheduled Areas and Scheduled Tribes in any State except Assam, Meghalaya, Tripura, 
+QUIZ #2 [POLITY — Lok Sabha Speaker emphasizes universal accessibility and equity in school education]
+Question (max 250 chars): Consider the following statements: 1. Article 21A of the Constitution was inserted by the 86th Constitutional Amendment Act, 2002. 2. It makes elementary education a fundamental right for children between the ages of six and fourteen years. Whic
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe constitutional provisions under Article 244(1) and the Fifth Schedule concerning Scheduled Areas.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the constitutional provisions regarding the right to education in India.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — RBI Monetary Policy Committee minutes reveal 5-1 vote for rate hike]
-Question (max 250 chars): Consider the following statements regarding the Monetary Policy Committee (MPC) of India: 1. It is a statutory body constituted under Section 45ZB of the Reserve Bank of India Act, 1934. 2. The committee consists of six members, with the Union F
+QUIZ #3 [ECONOMICS — RBI Governor advocates firm monetary response as MPC minutes reveal rate hike]
+Question (max 250 chars): Consider the following statements regarding the Monetary Policy Committee (MPC): 1. It is a statutory body constituted under the Reserve Bank of India Act, 1934. 2. The Governor of RBI has a casting vote in the event of a tie among MPC members. 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because the Governor of the Reserve Bank of India serves as the ex-officio chairperson of the MPC, not the Union Finance Minister.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct regarding the constitution and voting powers within the RBI Monetary Policy Committee.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — Bank unions oppose proposed legislation to raise FDI limits in PSU banks]
-Question (max 250 chars): Consider the following statements regarding bank nationalization in India: 1. The major nationalization of commercial banks took place in two phases, first in 1969 and subsequently in 1980. 2. The primary objective behind nationalizing commercia
+QUIZ #4 [ECONOMICS — India-EU Free Trade Agreement permits 15 European bank branches over four years]
+Question (max 250 chars): Consider the following statements: 1. Unified Payments Interface (UPI) is developed and regulated by the National Payments Corporation of India. 2. Cross-border retail payments via UPI allow seamless interoperability with foreign payment network
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are historically correct regarding the waves of bank nationalization and their core developmental mandates.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly identify the institutional backing and functional scope of the Unified Payments Interface.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — HYDRAA clears unauthorized farmhouse encroachments around Osmansagar lake]
-Question (max 250 chars): Consider the following statements regarding urban water reservoirs and management: 1. Full Tank Level refers to the maximum designed water storage capacity level of a reservoir or irrigation tank. 2. Encroachments on lake beds and buffer zones g
+QUIZ #5 [GEOGRAPHY — Kashmir valley experiences sub-zero temperatures as Chillai Kalan winter period begins]
+Question (max 250 chars): Consider the following statements regarding Western Disturbances: 1. They are non-monsoon precipitation patterns driven by the Westerlies originating over the Mediterranean region. 2. They are vital for the cultivation of Rabi crops across the n
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because construction and encroachments on lake beds severely impede natural drainage, increase runoff, and destroy groundwater recharge zones.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the origin, nature, and agricultural significance of Western Disturbances in India.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Rescue operations enter final stages following West Bengal coal mine blast]
-Question (max 250 chars): Consider the following statements regarding mineral resources and coal distribution in India: 1. Gondwana coalfields account for the vast majority of total coal reserves and production in the country. 2. Tertiary coal deposits are predominantly 
+QUIZ #6 [GEOGRAPHY — National Biodiversity Authority distributes funds under Access and Benefit Sharing framework]
+Question (max 250 chars): Consider the following statements regarding the Biological Diversity Act, 2002: 1. It provides for a three-tier institutional structure comprising National Biodiversity Authority, State Biodiversity Boards, and Biodiversity Management Committees
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because Tertiary coal deposits are primarily located in Northeastern states and Jammu & Kashmir, whereas Gondwana coal occurs in peninsular river valleys.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly outline the statutory bodies and international treaty objectives of the Biological Diversity Act.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — Traditional Teppotsavam celebrated in Bhadrachalam ahead of Mukkoti Ekadasi]
-Question (max 250 chars): Consider the following statements regarding the Bhadrachalam Temple and its historical association: 1. The historic Sri Rama temple at Bhadrachalam is closely associated with the saint-composer Bhakta Ramadasu. 2. Bhakta Ramadasu lived during th
+QUIZ #7 [HISTORY — Nation commemorates Gita Jayanti celebrating timeless philosophical teachings of Bhagavad Gita]
+Question (max 250 chars): Consider the following statements regarding the Bhagavad Gita: 1. It is embedded as a chapter within the Bhishma Parva of the epic Mahabharata. 2. The text primarily presents a synthesis of Jnana Yoga, Bhakti Yoga, and Karma Yoga. Which of the s
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are historically accurate regarding Bhakta Ramadasu and his contemporary ties with the Golconda Sultanate.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct regarding the literary placement and philosophical synthesis taught in the Bhagavad Gita.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Historical evolution of cooperative federalism highlighted in national forums]
-Question (max 250 chars): Consider the following statements regarding Indian Federalism: 1. Article 1 of the Constitution describes India as a 'Federation of States' rather than a 'Union of States'. 2. The Indian Constitution provides for a single integrated judicial sys
+QUIZ #8 [HISTORY — Nation observes historic Siddha Day highlighting ancient medical heritage and One Health]
+Question (max 250 chars): Consider the following statements regarding traditional medical systems in India: 1. The Siddha system of medicine is predominantly practiced in southern peninsular regions, particularly Tamil Nadu. 2. The Ministry of Ayush oversees the developm
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — Statement 1 is incorrect because Article 1 explicitly describes India as a 'Union of States', reflecting a specific federal design.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately represent the geographical roots of Siddha and the administrative mandate of the Ministry of Ayush.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — Indian Navy commissions new ASW shallow water craft and diving support vessel]
-Question (max 250 chars): Consider the following statements regarding Anti-Submarine Warfare (ASW) capabilities: 1. Active sonar systems emit acoustic pulses and listen for echoes to detect underwater targets like submarines. 2. Passive sonar systems emit high-power sign
+QUIZ #9 [S&T — SpaceX prepares for innovative double catch maneuver on upcoming Starship rocket launch]
+Question (max 250 chars): Consider the following statements regarding reusable launch vehicle technology: 1. Reusability significantly lowers the per-kilogram payload launch cost by eliminating the need to manufacture new boosters for every mission. 2. Propulsive landing
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because passive sonar only listens to sounds made by targets without transmitting any signals, whereas active sonar transmits pulses.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct regarding the economic and technological principles of reusable rocket launch systems.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — CSIR organizes advanced orientation program for newly inducted research scientists]
-Question (max 250 chars): Consider the following statements regarding the Council of Scientific and Industrial Research (CSIR): 1. It is an autonomous premier research and development organization funded primarily by the Ministry of Science and Technology. 2. The Prime M
+QUIZ #10 [S&T — Union Minister highlights India's transition toward global pharmaceutical manufacturing powerhouse]
+Question (max 250 chars): Consider the following statements regarding India's pharmaceutical sector: 1. India is the world's largest provider of generic medicines by volume. 2. The Department of Pharmaceuticals operates under the Ministry of Science and Technology. Which
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the institutional structure and leadership of CSIR as India's premier R&D body.
+Explanation (shown after voting): Correct: A) 1 only — Statement 1 is correct, but statement 2 is incorrect because the Department of Pharmaceuticals functions under the Ministry of Chemicals and Fertilizers.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — Government invites public feedback on draft child safety guidelines for social media]
-Question (max 250 chars): Consider the following statements regarding digital child safety and data protection in India: 1. The Digital Personal Data Protection Act, 2023 mandates verifiable parental consent before processing personal data of children. 2. Under the Act, 
+QUIZ #11 [CURRENT_AFFAIRS — Massive cyber fraud investigation uncovers illegal funds routed through 11,000 accounts]
+Question (max 250 chars): Consider the following statements regarding digital banking security protocols in India: 1. The 'Maker-Checker' protocol requires two distinct individuals to initiate and authorize sensitive financial transactions to prevent fraud. 2. The Indian
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because the DPDP Act defines a child as any person below the age of 18 years, not 21 years.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe core institutional and operational safeguards utilized in India's financial cybersecurity framework.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — National Institute of Social Defence launches specialized geriatric care curriculum]
-Question (max 250 chars): Considerel the following statements regarding demographic trends and elderly welfare in India: 1. Article 41 of the Directive Principles of State Policy directs the State to make effective provision for public assistance in cases of old age. 2. 
+QUIZ #12 [CURRENT_AFFAIRS — Karnataka police seize massive consignment of synthetic drugs worth 724 crores]
+Question (max 250 chars): Consider the following statements regarding drug law enforcement in India: 1. The Narcotic Drugs and Psychotropic Substances Act prohibits the production, manufacture, and sale of narcotic drugs except for medical purposes. 2. The Narcotics Cont
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are legally and constitutionally correct regarding senior citizen welfare provisions in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly define the statutory mandate of the NDPS Act and the operational role of the Narcotics Control Bureau.
 ------------------------------------------------------------------------
