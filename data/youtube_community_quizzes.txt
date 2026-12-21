@@ -1,112 +1,112 @@
-YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (20-Dec-2026)
+YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (22-Dec-2026)
 Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Parliament Winter Session All-Party Meeting Focuses on Key Legislative Bills]
-Question (max 250 chars): Consider the following statements regarding the summoning of Parliament: 1. Article 85 of the Constitution empowers the President to summon each House of Parliament. 2. The maximum gap between two sessions of Parliament cannot exceed six months.
+QUIZ #1 [POLITY — Karnataka Assembly unanimously passes historic State Symbols Bill recognising official flag]
+Question (max 250 chars): Consider the following statements regarding State symbols in India: 1. The Constitution of India explicitly prohibits States from having an official separate State flag. 2. The Karnataka State Symbols Bill was passed unanimously to grant statuto
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both Article 85 provisions regarding parliamentary sessions are constitutionally accurate.
+Explanation (shown after voting): Correct: B) 2 only — Statement 2 is correct as Karnataka passed the Bill giving statutory backing to its symbols, while the Constitution does not explicitly ban a State flag provided it does not disrespect the National Flag.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — West Bengal Draft Voter List Published Ahead of Assembly Elections]
-Question (max 250 chars): Consider the following statements regarding the Election Commission of India: 1. Article 324 of the Constitution provides for the establishment of the Election Commission. 2. The Chief Election Commissioner holds office during the pleasure of th
+QUIZ #2 [POLITY — Union Home Ministry bars foreign nationals and OCIs from anti-government protests]
+Question (max 250 chars): Consider the following statements: 1. Overseas Citizens of India (OCI) cardholders enjoy fundamental rights guaranteed under Article 19 of the Indian Constitution on par with Indian citizens. 2. The Ministry of Home Affairs recently barred forei
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The CEC enjoys security of tenure similar to a Supreme Court judge and does not hold office during pleasure.
+Explanation (shown after voting): Correct: B) 2 only — Fundamental freedoms under Article 19 are exclusively available to citizens of India, not to foreigners or OCI cardholders.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — Reserve Bank of India Monetary Policy Committee Reveals 5-1 Repo Rate Hike]
-Question (max 250 chars): Consider the following statements regarding the Monetary Policy Committee (MPC): 1. It is a statutory body constituted under the Reserve Bank of India Act, 1934. 2. The MPC determines the policy interest rate required to achieve the inflation ta
+QUIZ #3 [ECONOMICS — Government introduces three GST amendment bills in Lok Sabha to ease compliance]
+Question (max 250 chars): Consider the following statements regarding the recent GST reforms: 1. The new amendments propose to remove the power of arrest from GST officers completely. 2. The threshold for launching prosecution under GST has been raised to ₹5 crore. Which
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the statutory origin and mandate of the RBI Monetary Policy Committee.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately reflect the legislative changes introduced via the three GST amendment Bills in Parliament.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — Bank Unions Oppose Legislative Moves Raising Foreign Direct Investment Limits]
-Question (max 250 chars): Consider the following statements regarding Foreign Direct Investment in Indian Public Sector Banks: 1. FDI up to a specified statutory limit requires prior approval from the Reserve Bank of India and SEBI. 2. Bank nationalisation in India occur
+QUIZ #4 [ECONOMICS — Four key projects approved under the ambitious ₹37,500-crore coal gasification scheme]
+Question (max 250 chars): Consider the following statements about coal gasification: 1. The process converts coal into synthesis gas containing carbon monoxide and hydrogen. 2. India has launched a multi-thousand-crore incentive scheme to promote commercial coal gasifica
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements regarding FDI regulations and historical bank nationalisation timelines are accurate.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are factually correct regarding the chemical nature of coal gasification and India's recent policy push.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Harsh Winter Chillai Kalan Commences Across Kashmir Valley with Snowfall]
-Question (max 250 chars): Consider the following statements regarding Western Disturbances: 1. They are extratropical storms originating in the Mediterranean region bringing winter rain to northwestern India. 2. They are crucial for the cultivation of rabi crops in the I
-  Option 1: 1 only
-  Option 2: 2 only
-  Option 3: Both 1 and 2
-  Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Western disturbances originate in the Mediterranean and provide essential winter moisture for rabi agriculture.
+QUIZ #5 [GEOGRAPHY — Strict round-the-clock traffic curbs tightened on the vulnerable Thamarassery ghat road]
+Question (max 250 chars): The Thamarassery ghat road, known for its hairpin bends and strategic mountain pass connectivity, connects Kozhikode with which of the following destinations in Kerala?
+  Option 1: Munnar
+  Option 2: Wayanad
+  Option 3: Vagamon
+  Option 4: Idukki
+Explanation (shown after voting): Correct: B) Wayanad — Thamarassery ghat road is a vital mountain pass connecting Kozhikode to the Wayanad hill district.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — National Biodiversity Authority Distributes Access and Benefit Sharing Funds]
-Question (max 250 chars): Consider the following statements regarding the Biological Diversity Act, 2002: 1. It provides for the establishment of the National Biodiversity Authority at the national level. 2. Biodiversity Management Committees are constituted exclusively 
+QUIZ #6 [GEOGRAPHY — Tourism Ministry releases comprehensive AI report to boost domestic tourism economy]
+Question (max 250 chars): Consider the following statements regarding inbound tourism in India: 1. The Ministry of Tourism recently released a report focusing on AI applications for the tourism economy. 2. Sustainable tourism planning is vital for ecologically sensitive 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Biodiversity Management Committees are constituted at local body levels (villages/urban local bodies), not district level.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly highlight the Tourism Ministry's initiatives and the ecological necessity of sustainable tourism.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — West Bengal Educational Authorities Drop Historical Agitation from Textbooks]
-Question (max 250 chars): Consider the following statements regarding school education curriculum in India: 1. Education is listed in the Concurrent List of the Seventh Schedule of the Constitution. 2. State governments have no legislative competence to alter textbooks p
+QUIZ #7 [HISTORY — Custodial death of undertrial filmmaker renews national debate on pre-trial detention laws]
+Question (max 250 chars): Consider the following statements regarding the Unlawful Activities (Prevention) Act (UAPA): 1. Bail provisions under Section 43D(5) of the UAPA make it exceptionally difficult for undertrials to secure bail if the court opines the accusation is
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Education was moved to the Concurrent List via the 42nd Constitutional Amendment Act, 1976; states manage their own school boards.
+Explanation (shown after voting): Correct: A) 1 only — Statement 1 is correct regarding stringent UAPA bail conditions, while Statement 2 is incorrect because the Act is administered by the Ministry of Home Affairs.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Commemoration of Siddha Medicine Tradition Highlights Ancient Healthcare Heritage]
-Question (max 250 chars): Consider the following statements regarding the Siddha system of medicine: 1. It is one of the oldest traditional systems of medicine indigenous to South India. 2. The Ministry of Ayush oversees the promotion and standardization of Siddha medici
-  Option 1: 1 only
-  Option 2: 2 only
-  Option 3: Both 1 and 2
-  Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the origin and administrative oversight of the Siddha medical system.
+QUIZ #8 [HISTORY — President inaugurates third edition of Udyan Utsav-2027 at historic Rashtrapati Nilayam]
+Question (max 250 chars): Rashtrapati Nilayam, the official presidential retreat where Udyan Utsav is hosted, is historically located in which city?
+  Option 1: New Delhi
+  Option 2: Hyderabad
+  Option 3: Mysuru
+  Option 4: Pune
+Explanation (shown after voting): Correct: B) Hyderabad — Rashtrapati Nilayam is the presidential retreat situated in Bolarum, Hyderabad (Secunderabad).
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — SpaceX Prepares Innovative Mechanical Catch System for Starship Rocket Launch]
-Question (max 250 chars): Consider the following statements regarding reusable launch vehicle technology: 1. Reusability significantly lowers the per-kilogram cost of launching payloads into Earth orbit. 2. Propulsive landing and mechanical arm recovery are techniques us
+QUIZ #9 [S&T — Government evaluates PLI-MD 2.0 framework to strengthen domestic medical device manufacturing]
+Question (max 250 chars): Consider the following statements regarding the Production Linked Incentive (PLI) scheme for Medical Devices: 1. The scheme aims to boost domestic manufacturing and reduce heavy import dependence for medical equipment. 2. It is implemented by th
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately reflect the economic and engineering principles of modern reusable rocket systems.
+Explanation (shown after voting): Correct: A) 1 only — Statement 1 is correct, but Statement 2 is incorrect because the PLI scheme for medical devices is anchored by the Department of Pharmaceuticals under the Ministry of Chemicals and Fertilizers.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — Pioneering Contributions of HIV Researcher Flossie Wong-Staal Highlighted]
-Question (max 250 chars): Consider the following statements regarding molecular cloning: 1. It is a set of experimental methods in molecular biology used to assemble recombinant DNA molecules. 2. It is exclusively used for producing synthetic hormones and has no applicat
+QUIZ #10 [S&T — Madras High Court launches citizen-centric e-services through indigenous Arattai mobile app]
+Question (max 250 chars): Consider the following statements regarding Digital Judiciary initiatives in India: 1. The Arattai application utilized by the Madras High Court for e-services is an indigenous communication platform developed in India. 2. The e-Courts project i
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Molecular cloning is widely used in virology and genetics to isolate and study viral genomes, making statement 2 incorrect.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are entirely correct regarding the origin of the Arattai app and the governance framework of e-Courts in India.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — Union Science Minister Promotes India's Transition to Global Pharma Powerhouse]
-Question (max 250 chars): Consider the following statements regarding India's pharmaceutical sector: 1. India is a leading global supplier of generic medicines, often referred to as the 'Pharmacy of the World'. 2. The Indian pharmaceutical industry ranks among the top pr
+QUIZ #11 [CURRENT_AFFAIRS — Pradhan Mantri Ujjwala Yojana records 6.5% growth in LPG refills reaching 49.21 crore]
+Question (max 250 chars): Consider the following statements regarding the Pradhan Mantri Ujjwala Yojana (PMUY): 1. The scheme provides targeted financial support for obtaining LPG connections to women from Below Poverty Line (BPL) households. 2. It is implemented by the 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — India is globally recognized for its generic drug production capacity and high manufacturing volume.
+Explanation (shown after voting): Correct: A) 1 only — Statement 1 is correct, while Statement 2 is incorrect because PMUY is implemented by the Ministry of Petroleum and Natural Gas.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — Ministry of Health Reviews Nationwide De-addiction and Treatment Services]
-Question (max 250 chars): Consider the following statements regarding public health initiatives in India: 1. The National Drug Dependence Treatment Centre functions under the administrative umbrella of AIIMS New Delhi. 2. Health is exclusively a central subject listed un
+QUIZ #12 [CURRENT_AFFAIRS — Ministry of Social Justice strengthens nation-wide demand reduction plan against substance abuse]
+Question (max 250 chars): Consider the following statements regarding the National Action Plan for Drug Demand Reduction (NAPDDR): 1. The scheme is spearheaded by the Ministry of Social Justice and Empowerment. 2. Its core objective includes preventive education, awarene
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Health is primarily in the State List (with certain concurrent aspects), making statement 2 incorrect.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the nodal ministry and primary objectives of the NAPDDR framework.
 ------------------------------------------------------------------------
