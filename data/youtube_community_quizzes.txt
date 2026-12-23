@@ -1,112 +1,112 @@
-YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (23-Dec-2026)
+YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (24-Dec-2026)
 Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Prime Minister Modi meets Captain Smita Machhar, lauds bravery]
-Question (max 250 chars): Consider the following statements: 1. The meeting was conducted at the President's official residence. 2. Captain Smita Machhar was honored for her role in a 2026 border skirmish. Which of the statements given above is/are correct?
+QUIZ #1 [POLITY — NHRC takes suo motu cognizance of West Bengal coal mine fatalities]
+Question (max 250 chars): Consider the following statements regarding the National Human Rights Commission (NHRC): 1. It is a constitutional body established under Article 323 of the Constitution. 2. It has the power to inquire suo motu or on a petition presented to it b
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — The meeting took place at Rashtrapati Bhavan and the honor pertained to the 2026 border incident.
+Explanation (shown after voting): Correct: B) 2 only — NHRC is a statutory body established under the Protection of Human Rights Act, 1993, not a constitutional body.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Amendment Directions issued for RBI’s Asset Reconstruction Companies]
-Question (max 250 chars): Consider the following statements: 1. The 2026 amendment introduces higher capital adequacy requirements for ARCs. 2. The amendment was issued under the RBI Act, 1934. Which of the statements given above is/are correct?
+QUIZ #2 [POLITY — Government operationalizes Disaster Management Amendment Act for accelerated relief]
+Question (max 250 chars): Consider the following statements: 1. The National Disaster Management Authority (NDMA) is headed by the Union Minister of Home Affairs as its Chairperson. 2. The Disaster Management Act was originally enacted in the year 2005. Which of the stat
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — The amendment raises capital norms and is issued under the RBI Act.
+Explanation (shown after voting): Correct: B) 2 only — The Prime Minister of India is the ex-officio Chairperson of the NDMA under the Disaster Management Act, 2005.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — RBI conducts 1‑day Variable Rate Repo auction of ₹50,000 crore]
-Question (max 250 chars): Consider the following statements: 1. The VRR auction was conducted under the Liquidity Adjustment Facility. 2. The cut‑off rate was higher than the weighted average rate. Which of the statements given above is/are correct?
+QUIZ #3 [ECONOMICS — Finance Minister tables GST reform bills to slash compliance and prosecution limits]
+Question (max 250 chars): Consider the following statements regarding the Goods and Services Tax (GST) Council: 1. It is a constitutional body created under Article 279A. 2. The Union Finance Minister serves as the chairperson of the Council. Which of the statements give
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The cut‑off and weighted average rates were both 6.01%, so statement 2 is false.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Article 279A establishes the GST Council with the Union Finance Minister as chairperson and state finance ministers as members.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — Treasury Bills auction results show 91‑day cut‑off price at 98.5001]
-Question (max 250 chars): Consider the following statements: 1. The 91‑day T‑Bill auction received bids exceeding the notified amount by more than six times. 2. The implicit yield was below 6%.  Which of the statements given above is/are correct?
+QUIZ #4 [ECONOMICS — RBI conducts variable rate repo auctions to fine-tune system liquidity]
+Question (max 250 chars): Consider the following statements: 1. Variable Rate Repo (VRR) auctions are utilized by the RBI to inject liquidity into the banking system. 2. An increase in the repo rate typically leads to a tightening of liquidity in the money market. Which 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Bids were over six times the notified amount, while the yield was 6.1077%, above 6%.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the central bank's liquidity management tools and monetary policy transmission mechanisms.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Ladakh mission mode plan to boost agriculture and rural development]
-Question (max 250 chars): Consider the following statements: 1. The mission‑mode plan allocates ₹12,000 crore for Ladakh. 2. It includes development of cold‑chain infrastructure. Which of the statements given above is/are correct?
+QUIZ #5 [GEOGRAPHY — Union Agriculture Ministry rolls out mission mode development plan for Ladakh]
+Question (max 250 chars): Consider the following statements regarding the Union Territory of Ladakh: 1. It shares international borders with both Pakistan and China. 2. The Indus River flows through the region, carving deep gorges in the landscape. Which of the statement
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — The announcement mentions ₹12,000 crore and cold‑chain facilities.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Ladakh shares borders with Pakistan (POK) and China (Aksai Chin/Tibet), and the Indus River is the principal drainage system of the region.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Census 2027 to incorporate disability enumeration for first time]
-Question (max 250 chars): Consider the following statements: 1. Census 2027 will collect data on four categories of disability. 2. The initiative is led by the Ministry of Statistics and Programme Implementation. Which of the statements given above is/are correct?
+QUIZ #6 [GEOGRAPHY — Tamil Nadu drafts pre-summer action plan to augment urban water reserves]
+Question (max 250 chars): Consider the following statements regarding the Northeast Monsoon in India: 1. Tamil Nadu receives a major portion of its annual rainfall during the Northeast Monsoon. 2. The retreating monsoon winds blow from the sea to the land over the Bay of
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The census directive comes from the Ministry of Home Affairs, not Statistics.
+Explanation (shown after voting): Correct: A) 1 only — Retreating/Northeast monsoon winds blow from land to sea, bringing rainfall primarily to Tamil Nadu and parts of Andhra Pradesh and Kerala.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — India commemorates 75th anniversary of the 1951 Constitution amendment]
-Question (max 250 chars): Consider the following statements: 1. The First Amendment of 1951 dealt with restrictions on freedom of speech. 2. It introduced the Ninth Schedule for agrarian reforms. Which of the statements given above is/are correct?
+QUIZ #7 [HISTORY — Ministry highlights targeted socioeconomic support structures for marginalized communities]
+Question (max 250 chars): Consider the following constitutional provisions related to Scheduled Castes and Scheduled Tribes: 1. Article 338 provides for a National Commission for Scheduled Castes. 2. Article 340 empowers the President to appoint a Commission to investiga
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The Ninth Schedule was introduced by the First Amendment, but the statement mixes two separate provisions; the amendment primarily addressed speech restrictions.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both Article 338 (NCSC) and Article 340 (Backward Classes Commission) are foundational constitutional provisions for social justice.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Release of declassified documents on 1947 Partition negotiations]
-Question (max 250 chars): Consider the following statements: 1. The Mountbatten Plan was finalized on 3‑June‑1947. 2. The declassified cables were released by the Ministry of External Affairs. Which of the statements given above is/are correct?
+QUIZ #8 [HISTORY — State Handloom Expo showcases rich heritage of traditional Indian textiles in Jaipur]
+Question (max 250 chars): Consider the following statements regarding the Handloom sector in India: 1. National Handloom Day is observed annually to commemorate the Swadeshi Movement launched in 1905. 2. Geographical Indication (GI) tags are legally used to protect authe
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The release was by the Ministry of Culture, not External Affairs.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — National Handloom Day (August 7) marks the Swadeshi Movement of 1905, and GI tags legally protect unique regional products.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — ISRO launches GSAT‑45 with advanced broadband payload]
-Question (max 250 chars): Consider the following statements: 1. GSAT‑45 operates in the Ka‑band frequency. 2. Its total broadband capacity is 150 Gbps. Which of the statements given above is/are correct?
+QUIZ #9 [S&T — Telangana partners with ElevenLabs to deploy advanced Voice AI Telugu models]
+Question (max 250 chars): Consider the following statements regarding Artificial Intelligence and Natural Language Processing in India: 1. Bhashini is an initiative launched by the Government of India to build a national digital public platform for language translation. 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — The press release confirms Ka‑band operation and 150 Gbps capacity.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Project Bhashini democratizes language technology, and Telugu was granted Classical Language status in 2008.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — RBI introduces new guidelines for fintech payments banks]
-Question (max 250 chars): Consider the following statements: 1. The new guidelines set a minimum capital of ₹500 crore for payments banks. 2. They introduce mandatory AI‑based fraud monitoring. Which of the statements given above is/are correct?
+QUIZ #10 [S&T — Telangana secures top rank in deploying indigenous AI tools for governance]
+Question (max 250 chars): Consider the following statements regarding Panchayati Raj institutions in India: 1. Part IX of the Constitution of India deals with Panchayats and was added by the 73rd Constitutional Amendment Act. 2. Gram Sabha comprises all persons registere
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both capital and AI‑based monitoring requirements are stipulated.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Part IX (Articles 243-243O) established the three-tier Panchayati Raj system via the 73rd Amendment, defining Gram Sabha under Article 243A.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — National Human Rights Commission takes cognizance of West Bengal mine tragedy]
-Question (max 250 chars): Consider the following statements: 1. The NHRC acted under the Protection of Human Rights Act, 1993. 2. The incident involved a steel plant in West Bengal. Which of the statements given above is/are correct?
+QUIZ #11 [CURRENT_AFFAIRS — Census 2027 framework to incorporate comprehensive enumeration metrics for disability]
+Question (max 250 chars): Consider the following statements regarding the Census in India: 1. Census is a Union subject listed under Entry 69 of the Union List in the Seventh Schedule of the Constitution. 2. The Census Act was enacted in the year 1948. Which of the state
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The tragedy was a coal mine accident, not a steel plant.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Census is a Union subject under Article 246 (Entry 69, Union List) and is governed statutorily by the Census Act, 1948.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — Vice Admiral Anil Jaggi assumes role as Chief of Staff, Western Naval Command]
-Question (max 250 chars): Consider the following statements: 1. Vice Admiral Anil Jaggi previously commanded the Western Fleet. 2. He was appointed as Chief of Staff of the Eastern Naval Command. Which of the statements given above is/are correct?
+QUIZ #12 [CURRENT_AFFAIRS — Government deploys streamlined immigration protocols to accelerate passenger transit]
+Question (max 250 chars): Consider the following statements regarding immigration and citizenship laws in India: 1. Entry into and departure from India are exclusively regulated by the Union Government under the Foreigners Act. 2. India grants dual citizenship to Persons
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — He was appointed to the Western Naval Command, not Eastern.
+Explanation (shown after voting): Correct: A) 1 only — Regulation of foreigners and immigration is a central subject under the Foreigners Act, 1946, and India does not permit dual citizenship.
 ------------------------------------------------------------------------
