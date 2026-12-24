@@ -3,110 +3,110 @@ Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — NHRC takes suo motu cognizance of West Bengal coal mine fatalities]
-Question (max 250 chars): Consider the following statements regarding the National Human Rights Commission (NHRC): 1. It is a constitutional body established under Article 323 of the Constitution. 2. It has the power to inquire suo motu or on a petition presented to it b
+QUIZ #1 [POLITY — Parliament introduces Bill to allow states to opt out of NEET]
+Question (max 250 chars): Consider the following statements regarding the legislative competence of Education in India: 1. Education was transferred from the State List to the Concurrent List by the 42nd Constitutional Amendment Act, 1976. 2. Medical education standards 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — NHRC is a statutory body established under the Protection of Human Rights Act, 1993, not a constitutional body.
+Explanation (shown after voting): Correct: A) 1 only — Education was moved to the Concurrent List (Entry 25) via the 42nd Amendment, but Parliament maintains primacy over determination of standards in higher education under Entry 66 of the Union List.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Government operationalizes Disaster Management Amendment Act for accelerated relief]
-Question (max 250 chars): Consider the following statements: 1. The National Disaster Management Authority (NDMA) is headed by the Union Minister of Home Affairs as its Chairperson. 2. The Disaster Management Act was originally enacted in the year 2005. Which of the stat
+QUIZ #2 [POLITY — PESA Act completes 30 years with new app and postal stamps]
+Question (max 250 chars): Consider the following statements regarding the PESA Act, 1996: 1. It extends the provisions of Part IX of the Constitution to areas specified under the Fifth Schedule of India. 2. The Gram Sabha is vested with powers to approve developmental pl
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — The Prime Minister of India is the ex-officio Chairperson of the NDMA under the Disaster Management Act, 2005.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — PESA explicitly extends Panchayati Raj institutions to Fifth Schedule areas, empowering Gram Sabhas with ownership over minor forest produce and local planning.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — Finance Minister tables GST reform bills to slash compliance and prosecution limits]
-Question (max 250 chars): Consider the following statements regarding the Goods and Services Tax (GST) Council: 1. It is a constitutional body created under Article 279A. 2. The Union Finance Minister serves as the chairperson of the Council. Which of the statements give
+QUIZ #3 [ECONOMICS — Banking reforms bill to raise FDI limit in PSU banks]
+Question (max 250 chars): Consider the following statements regarding Foreign Direct Investment in Indian Public Sector Banks: 1. FDI up to a specified statutory limit in banking companies is regulated under FEMA guidelines and Banking Regulation Act provisions. 2. Raisi
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Article 279A establishes the GST Council with the Union Finance Minister as chairperson and state finance ministers as members.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Changes to ownership ceilings in public sector banks necessitate statutory amendments passed by Parliament in addition to regulatory oversight by RBI and FEMA.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — RBI conducts variable rate repo auctions to fine-tune system liquidity]
-Question (max 250 chars): Consider the following statements: 1. Variable Rate Repo (VRR) auctions are utilized by the RBI to inject liquidity into the banking system. 2. An increase in the repo rate typically leads to a tightening of liquidity in the money market. Which 
+QUIZ #4 [ECONOMICS — RBI releases December 2026 bulletin highlighting macroeconomic trends]
+Question (max 250 chars): Consider the following statements regarding the Monetary Policy Framework in India: 1. The inflation-targeting framework is legally mandated under the Reserve Bank of India Act, 1934. 2. The Monetary Policy Committee determines the policy intere
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the central bank's liquidity management tools and monetary policy transmission mechanisms.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Section 45ZA of the RBI Act provides the statutory basis for inflation targeting, and the MPC executes this mandate via benchmark interest rates.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Union Agriculture Ministry rolls out mission mode development plan for Ladakh]
-Question (max 250 chars): Consider the following statements regarding the Union Territory of Ladakh: 1. It shares international borders with both Pakistan and China. 2. The Indus River flows through the region, carving deep gorges in the landscape. Which of the statement
+QUIZ #5 [GEOGRAPHY — Dense fog blankets Delhi with zero visibility disrupting transit]
+Question (max 250 chars): Consider the following statements regarding the formation of radiation fog over the Indo-Gangetic Plains: 1. It typically occurs during winter nights under clear skies, calm winds, and high relative humidity. 2. Surface cooling leads to the cond
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Ladakh shares borders with Pakistan (POK) and China (Aksai Chin/Tibet), and the Indus River is the principal drainage system of the region.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Radiation fog forms when rapid terrestrial radiation cools the earth's surface, causing moist air above it to condense into fog droplets under calm atmospheric conditions.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Tamil Nadu drafts pre-summer action plan to augment urban water reserves]
-Question (max 250 chars): Consider the following statements regarding the Northeast Monsoon in India: 1. Tamil Nadu receives a major portion of its annual rainfall during the Northeast Monsoon. 2. The retreating monsoon winds blow from the sea to the land over the Bay of
+QUIZ #6 [GEOGRAPHY — Centre raises job guarantee days in drought-affected rural areas]
+Question (max 250 chars): Consider the following statements regarding the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA): 1. It guarantees at least 100 days of manual wage employment in every financial year to every rural household whose adult members v
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Retreating/Northeast monsoon winds blow from land to sea, bringing rainfall primarily to Tamil Nadu and parts of Andhra Pradesh and Kerala.
+Explanation (shown after voting): Correct: A) 1 only — MGNREGA guarantees 100 days of unskilled manual work per rural household, but material costs are shared between the Centre and States in a 75:25 ratio.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — Ministry highlights targeted socioeconomic support structures for marginalized communities]
-Question (max 250 chars): Consider the following constitutional provisions related to Scheduled Castes and Scheduled Tribes: 1. Article 338 provides for a National Commission for Scheduled Castes. 2. Article 340 empowers the President to appoint a Commission to investiga
+QUIZ #7 [HISTORY — First World Girmitiya Games launched to honor diaspora heritage]
+Question (max 250 chars): Consider the following statements regarding the 'Girmitiya' labourers during the British colonial period: 1. They were indentured labourers sent under contracts to work in sugar plantations in distant British colonies. 2. The system of Indian in
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both Article 338 (NCSC) and Article 340 (Backward Classes Commission) are foundational constitutional provisions for social justice.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — 'Girmitiyas' derived their name from agreement or 'girmits', and the abusive indenture system was abolished in 1917 due to intense pressure from Indian nationalist leaders.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — State Handloom Expo showcases rich heritage of traditional Indian textiles in Jaipur]
-Question (max 250 chars): Consider the following statements regarding the Handloom sector in India: 1. National Handloom Day is observed annually to commemorate the Swadeshi Movement launched in 1905. 2. Geographical Indication (GI) tags are legally used to protect authe
+QUIZ #8 [HISTORY — Andhra Pradesh schools to observe Veer Baal Diwas]
+Question (max 250 chars): Consider the following statements regarding Guru Gobind Singh, the tenth Sikh Guru: 1. He instituted the Khalsa Panth in 1699 at Anandpur Sahib to defend righteousness and faith. 2. He authored the Dasam Granth, containing devotional and philoso
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — National Handloom Day (August 7) marks the Swadeshi Movement of 1905, and GI tags legally protect unique regional products.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Guru Gobind Singh founded the Khalsa fraternity in 1699 and is traditionally credited with compiling the extensive poetic and philosophical works in the Dasam Granth.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — Telangana partners with ElevenLabs to deploy advanced Voice AI Telugu models]
-Question (max 250 chars): Consider the following statements regarding Artificial Intelligence and Natural Language Processing in India: 1. Bhashini is an initiative launched by the Government of India to build a national digital public platform for language translation. 
+QUIZ #9 [S&T — Parliamentary panel reviews National Quantum Mission progress]
+Question (max 250 chars): Consider the following statements regarding the National Quantum Mission in India: 1. It aims to develop quantum computers with a capacity of scaling up to thousands of physical qubits in various platforms. 2. The mission is exclusively implemen
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Project Bhashini democratizes language technology, and Telugu was granted Classical Language status in 2008.
+Explanation (shown after voting): Correct: A) 1 only — The National Quantum Mission aims to seed R&D in quantum technologies, but it is spearheaded by the Department of Science and Technology in partnership with academic and research institutions, not exclusively ISRO.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — Telangana secures top rank in deploying indigenous AI tools for governance]
-Question (max 250 chars): Consider the following statements regarding Panchayati Raj institutions in India: 1. Part IX of the Constitution of India deals with Panchayats and was added by the 73rd Constitutional Amendment Act. 2. Gram Sabha comprises all persons registere
+QUIZ #10 [S&T — Parliament introduces legislation to curb AI deepfakes and misuse]
+Question (max 250 chars): Consider the following statements regarding Artificial Intelligence 'Deepfakes': 1. They utilize deep learning techniques such as Generative Adversarial Networks to create hyper-realistic forged video and audio content. 2. Personality rights and
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Part IX (Articles 243-243O) established the three-tier Panchayati Raj system via the 73rd Amendment, defining Gram Sabha under Article 243A.
+Explanation (shown after voting): Correct: A) 1 only — Deepfakes rely on neural network architectures like GANs, whereas personality and publicity rights in India are primarily derived from judicial precedents rather than being explicitly codified as distinct statutory rights under the IT Act.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — Census 2027 framework to incorporate comprehensive enumeration metrics for disability]
-Question (max 250 chars): Consider the following statements regarding the Census in India: 1. Census is a Union subject listed under Entry 69 of the Union List in the Seventh Schedule of the Constitution. 2. The Census Act was enacted in the year 1948. Which of the state
+QUIZ #11 [CURRENT_AFFAIRS — TRAI releases independent drive test findings for telecom quality]
+Question (max 250 chars): Consider the following statements regarding the Telecom Regulatory Authority of India: 1. It is a statutory body established under the Telecom Regulatory Authority of India Act, 1997. 2. TRAI's recommendations on telecommunication policies are b
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Census is a Union subject under Article 246 (Entry 69, Union List) and is governed statutorily by the Census Act, 1948.
+Explanation (shown after voting): Correct: A) 1 only — TRAI is a statutory regulatory body created by an Act of Parliament, but its recommendations are advisory and not strictly binding on the Central Government.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — Government deploys streamlined immigration protocols to accelerate passenger transit]
-Question (max 250 chars): Consider the following statements regarding immigration and citizenship laws in India: 1. Entry into and departure from India are exclusively regulated by the Union Government under the Foreigners Act. 2. India grants dual citizenship to Persons
+QUIZ #12 [CURRENT_AFFAIRS — Gujarat adopts ECOFIX technology for sustainable road infrastructure]
+Question (max 250 chars): Consider the following statements regarding sustainable road construction materials in India: 1. Soil stabilization techniques reduce the reliance on virgin aggregates and lower lifecycle carbon footprints. 2. Plastic waste is legally prohibited
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Regulation of foreigners and immigration is a central subject under the Foreigners Act, 1946, and India does not permit dual citizenship.
+Explanation (shown after voting): Correct: A) 1 only — Soil stabilization improves road durability and reduces resource extraction, but plastic waste usage is actually encouraged by MoRTH guidelines for bitumen modification to enhance pavement life.
 ------------------------------------------------------------------------
