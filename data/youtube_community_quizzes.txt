@@ -1,112 +1,112 @@
-YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (24-Dec-2026)
+YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (25-Dec-2026)
 Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Parliament introduces Bill to allow states to opt out of NEET]
-Question (max 250 chars): Consider the following statements regarding the legislative competence of Education in India: 1. Education was transferred from the State List to the Concurrent List by the 42nd Constitutional Amendment Act, 1976. 2. Medical education standards 
+QUIZ #1 [POLITY — Government Marks 30 Years of PESA Act with App Launch]
+Question (max 250 chars): Consider the following statements regarding the PESA Act, 1996: 1. It extends the provisions of Part IX of the Constitution to the Scheduled Areas of India. 2. The Act empowers Gram Sabhas with ownership rights over minor forest produce. Which o
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Education was moved to the Concurrent List (Entry 25) via the 42nd Amendment, but Parliament maintains primacy over determination of standards in higher education under Entry 66 of the Union List.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the core provisions and decentralized empowerment framework mandated under the PESA Act, 1996.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — PESA Act completes 30 years with new app and postal stamps]
-Question (max 250 chars): Consider the following statements regarding the PESA Act, 1996: 1. It extends the provisions of Part IX of the Constitution to areas specified under the Fifth Schedule of India. 2. The Gram Sabha is vested with powers to approve developmental pl
+QUIZ #2 [POLITY — Parliamentary Debate Focuses on Public Research Commercialization]
+Question (max 250 chars): Consider the following statements: 1. Utilization certificates are mandatory financial instruments submitted by research institutions to account for public grants. 2. Translating public research directly supports the Atmanirbhar Bharat framework
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — PESA explicitly extends Panchayati Raj institutions to Fifth Schedule areas, empowering Gram Sabhas with ownership over minor forest produce and local planning.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Utilization certificates ensure financial accountability, while commercializing indigenous research directly drives national technological self-reliance.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — Banking reforms bill to raise FDI limit in PSU banks]
-Question (max 250 chars): Consider the following statements regarding Foreign Direct Investment in Indian Public Sector Banks: 1. FDI up to a specified statutory limit in banking companies is regulated under FEMA guidelines and Banking Regulation Act provisions. 2. Raisi
+QUIZ #3 [ECONOMICS — RBI Releases Comprehensive Directions on Digital Payments Customer Protection]
+Question (max 250 chars): Consider the following statements regarding RBI regulatory powers: 1. The Reserve Bank of India issues payment system directions under statutory powers derived from the Payment and Settlement Systems Act, 2007. 2. Customer protection guidelines 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Changes to ownership ceilings in public sector banks necessitate statutory amendments passed by Parliament in addition to regulatory oversight by RBI and FEMA.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — The RBI regulates payment systems via the PSS Act, 2007, and continuously issues consumer protection and grievance redressal mandates.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — RBI releases December 2026 bulletin highlighting macroeconomic trends]
-Question (max 250 chars): Consider the following statements regarding the Monetary Policy Framework in India: 1. The inflation-targeting framework is legally mandated under the Reserve Bank of India Act, 1934. 2. The Monetary Policy Committee determines the policy intere
+QUIZ #4 [ECONOMICS — Centre Enhances MGNREGS Job Guarantee in Drought-Hit Regions]
+Question (max 250 chars): Consider the following statements about MGNREGS: 1. It provides a legal guarantee for at least 100 days of wage employment in every financial year to adult members of rural households. 2. Additional employment days in drought-affected areas are 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Section 45ZA of the RBI Act provides the statutory basis for inflation targeting, and the MPC executes this mandate via benchmark interest rates.
+Explanation (shown after voting): Correct: A) 1 only — MGNREGS guarantees 100 days nationally under law, whereas central interventions during droughts involve central-state fiscal coordination.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Dense fog blankets Delhi with zero visibility disrupting transit]
-Question (max 250 chars): Consider the following statements regarding the formation of radiation fog over the Indo-Gangetic Plains: 1. It typically occurs during winter nights under clear skies, calm winds, and high relative humidity. 2. Surface cooling leads to the cond
+QUIZ #5 [GEOGRAPHY — Andhra Pradesh Targets Power Sector Efficiency and Loss Reduction]
+Question (max 250 chars): Consider the following statements regarding power sector losses: 1. Aggregate Technical and Commercial (AT&C) losses comprise both technical transmission losses and commercial collection inefficiencies. 2. Reducing AT&C losses improves the finan
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Radiation fog forms when rapid terrestrial radiation cools the earth's surface, causing moist air above it to condense into fog droplets under calm atmospheric conditions.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — AT&C losses encompass physical power dissipation and commercial billing deficits, making their reduction crucial for discom financial viability.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Centre raises job guarantee days in drought-affected rural areas]
-Question (max 250 chars): Consider the following statements regarding the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA): 1. It guarantees at least 100 days of manual wage employment in every financial year to every rural household whose adult members v
+QUIZ #6 [GEOGRAPHY — Gujarat Advances Sustainable Road Infrastructure Using ECOFIX Technology]
+Question (max 250 chars): Consider the following statements regarding soil stabilization in road construction: 1. Soil stabilization techniques reduce the necessity of transporting heavy aggregates over long distances. 2. ECOFIX technology is primarily designed to increa
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — MGNREGA guarantees 100 days of unskilled manual work per rural household, but material costs are shared between the Centre and States in a 75:25 ratio.
+Explanation (shown after voting): Correct: A) 1 only — Soil stabilization reduces aggregate transport and lowers carbon emissions, making statement 2 factually incorrect.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — First World Girmitiya Games launched to honor diaspora heritage]
-Question (max 250 chars): Consider the following statements regarding the 'Girmitiya' labourers during the British colonial period: 1. They were indentured labourers sent under contracts to work in sugar plantations in distant British colonies. 2. The system of Indian in
+QUIZ #7 [HISTORY — Statue of Ahom General Lachit Barphukan Unveiled in Madhya Pradesh]
+Question (max 250 chars): Consider the following statements regarding Lachit Barphukan: 1. He was a celebrated military commander of the Ahom kingdom in Assam. 2. He successfully commanded the Ahom forces against the Mughal Empire in the Battle of Saraighat. Which of the
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — 'Girmitiyas' derived their name from agreement or 'girmits', and the abusive indenture system was abolished in 1917 due to intense pressure from Indian nationalist leaders.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Lachit Barphukan was an iconic Ahom general who successfully defended Assam against Mughal forces in the 1671 Battle of Saraighat.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Andhra Pradesh schools to observe Veer Baal Diwas]
-Question (max 250 chars): Consider the following statements regarding Guru Gobind Singh, the tenth Sikh Guru: 1. He instituted the Khalsa Panth in 1699 at Anandpur Sahib to defend righteousness and faith. 2. He authored the Dasam Granth, containing devotional and philoso
+QUIZ #8 [HISTORY — First World Girmitiya Games Inaugurated in West Bengal]
+Question (max 250 chars): Consider the following statements regarding the 'Girmitiya' diaspora: 1. The term originates from the indenture agreement ('agreement' corrupted as 'girmit') signed by Indian laborers. 2. Indentured Indian laborers were primarily sent to British
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Guru Gobind Singh founded the Khalsa fraternity in 1699 and is traditionally credited with compiling the extensive poetic and philosophical works in the Dasam Granth.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Girmitiyas refers to indentured laborers bound by 'girmits' who migrated to various British colonies across the globe.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — Parliamentary panel reviews National Quantum Mission progress]
-Question (max 250 chars): Consider the following statements regarding the National Quantum Mission in India: 1. It aims to develop quantum computers with a capacity of scaling up to thousands of physical qubits in various platforms. 2. The mission is exclusively implemen
+QUIZ #9 [S&T — IT Ministry Releases Comprehensive Consultation Paper on AI Regulation]
+Question (max 250 chars): Consider the following statements regarding artificial intelligence governance: 1. Large language models operate primarily on deep neural network architectures trained on vast textual datasets. 2. Regulatory consultation papers are issued solely
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The National Quantum Mission aims to seed R&D in quantum technologies, but it is spearheaded by the Department of Science and Technology in partnership with academic and research institutions, not exclusively ISRO.
+Explanation (shown after voting): Correct: A) 1 only — Large language models rely on deep learning architectures, while consultation papers are executive policy instruments issued by ministries.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — Parliament introduces legislation to curb AI deepfakes and misuse]
-Question (max 250 chars): Consider the following statements regarding Artificial Intelligence 'Deepfakes': 1. They utilize deep learning techniques such as Generative Adversarial Networks to create hyper-realistic forged video and audio content. 2. Personality rights and
+QUIZ #10 [S&T — Parliamentary Panel Reviews Progress of National Quantum Mission]
+Question (max 250 chars): Consider the following statements regarding the National Quantum Mission: 1. It aims to develop quantum computers with capacities ranging from hundreds to thousands of physical qubits. 2. Quantum key distribution technology under the mission enh
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Deepfakes rely on neural network architectures like GANs, whereas personality and publicity rights in India are primarily derived from judicial precedents rather than being explicitly codified as distinct statutory rights under the IT Act.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — The National Quantum Mission focuses on quantum computing scalability and secure quantum communication protocols like QKD.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — TRAI releases independent drive test findings for telecom quality]
-Question (max 250 chars): Consider the following statements regarding the Telecom Regulatory Authority of India: 1. It is a statutory body established under the Telecom Regulatory Authority of India Act, 1997. 2. TRAI's recommendations on telecommunication policies are b
+QUIZ #11 [CURRENT_AFFAIRS — TRAI Publishes Independent Drive Test Findings for Tirupati Urban Area]
+Question (max 250 chars): Consider the following statements regarding TRAI: 1. The Telecom Regulatory Authority of India is a statutory body established under the TRAI Act, 1997. 2. TRAI has the final authority to adjudicate disputes between telecom licensors and license
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — TRAI is a statutory regulatory body created by an Act of Parliament, but its recommendations are advisory and not strictly binding on the Central Government.
+Explanation (shown after voting): Correct: A) 1 only — TRAI is a statutory regulator established in 1997, whereas telecom disputes are adjudicated by TDSAT, not TRAI directly.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — Gujarat adopts ECOFIX technology for sustainable road infrastructure]
-Question (max 250 chars): Consider the following statements regarding sustainable road construction materials in India: 1. Soil stabilization techniques reduce the reliance on virgin aggregates and lower lifecycle carbon footprints. 2. Plastic waste is legally prohibited
+QUIZ #12 [CURRENT_AFFAIRS — Puducherry Gandhi Thidal Food Street Modernized to International Standards]
+Question (max 250 chars): Consider the following statements regarding FSSAI: 1. The Food Safety and Standards Authority of India operates under the Ministry of Health and Family Welfare. 2. It is established as a statutory body under the Food Safety and Standards Act, 20
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Soil stabilization improves road durability and reduces resource extraction, but plastic waste usage is actually encouraged by MoRTH guidelines for bitumen modification to enhance pavement life.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — FSSAI is a statutory apex food regulator functioning under the aegis of the Ministry of Health and Family Welfare.
 ------------------------------------------------------------------------

@@ -1,5 +1,257 @@
 [
   {
+    "id": "25-dec-2026-60378c180e88",
+    "type": "STATIC",
+    "category": "POLITY",
+    "tag": "Polity • 25-Dec-2026",
+    "date": "25-Dec-2026",
+    "headline": "Government Marks 30 Years of PESA Act with App Launch",
+    "summary": "The Ministry of Panchayati Raj hosted a grand celebration to mark thirty years of the Panchayats Extension to Scheduled Areas Act, 1996. During the event, officials released a commemorative postal stamp and launched the dedicated PESA mobile application. This landmark legislation extends Part IX of the Constitution to Scheduled Areas across ten states. It empowers tribal communities with self-governance rights over local resources and customary dispute resolution mechanisms. This institutional milestone strengthens grassroots democracy.",
+    "word_count": 74,
+    "image_url": "",
+    "source": "PIB India (Official)",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354993",
+    "quizQ": "Consider the following statements regarding the PESA Act, 1996:\n1. It extends the provisions of Part IX of the Constitution to the Scheduled Areas of India.\n2. The Act empowers Gram Sabhas with ownership rights over minor forest produce.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Both statements accurately describe the core provisions and decentralized empowerment framework mandated under the PESA Act, 1996."
+  },
+  {
+    "id": "25-dec-2026-73a39b429262",
+    "type": "STATIC",
+    "category": "POLITY",
+    "tag": "Polity • 25-Dec-2026",
+    "date": "25-Dec-2026",
+    "headline": "Parliamentary Debate Focuses on Public Research Commercialization",
+    "summary": "The Union Government addressed critical questions in Parliament regarding transitioning public-funded scientific research into commercial applications. The discussions highlighted institutional mechanisms required to bridge the gap between academic laboratories and market industries. Funding agencies emphasized strict compliance guidelines and utilization certificates for research grants disbursed nationwide. Effective translation of public innovations into commercial products remains vital for boosting India’s indigenous manufacturing and technological self-reliance.",
+    "word_count": 64,
+    "image_url": "",
+    "source": "PIB India (Official)",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354981",
+    "quizQ": "Consider the following statements:\n1. Utilization certificates are mandatory financial instruments submitted by research institutions to account for public grants.\n2. Translating public research directly supports the Atmanirbhar Bharat framework.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Utilization certificates ensure financial accountability, while commercializing indigenous research directly drives national technological self-reliance."
+  },
+  {
+    "id": "25-dec-2026-128a86f8a507",
+    "type": "STATIC",
+    "category": "ECONOMICS",
+    "tag": "Economics • 25-Dec-2026",
+    "date": "25-Dec-2026",
+    "headline": "RBI Releases Comprehensive Directions on Digital Payments Customer Protection",
+    "summary": "The Reserve Bank of India issued the comprehensive Digital Payments Customer Protection Directions, 2026. These regulations harmonize dispute resolution timelines and standardize compensation frameworks across all authorized payment system operators. Financial entities must adopt robust technological safeguards to protect retail customers from unauthorized electronic banking transactions. The updated guidelines aim to enhance consumer trust, ensure transparency, and fortify the security architecture of India’s rapidly expanding digital payment ecosystem.",
+    "word_count": 68,
+    "image_url": "",
+    "source": "RBI Notifications",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+    "quizQ": "Consider the following statements regarding RBI regulatory powers:\n1. The Reserve Bank of India issues payment system directions under statutory powers derived from the Payment and Settlement Systems Act, 2007.\n2. Customer protection guidelines mandate uniform dispute resolution frameworks.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — The RBI regulates payment systems via the PSS Act, 2007, and continuously issues consumer protection and grievance redressal mandates."
+  },
+  {
+    "id": "25-dec-2026-e68317dd9951",
+    "type": "STATIC",
+    "category": "ECONOMICS",
+    "tag": "Economics • 25-Dec-2026",
+    "date": "25-Dec-2026",
+    "headline": "Centre Enhances MGNREGS Job Guarantee in Drought-Hit Regions",
+    "summary": "The Ministry of Rural Affairs announced an increase in the guaranteed wage employment under MGNREGS from 100 to 175 days in drought-hit areas across five states. This strategic intervention directly responds to recent agricultural distress studies revealing sharp employment declines in vulnerable rural gram panchayats. State administrations must ensure timely work allocation and wage disbursement to alleviate rural migration pressures. This special provision reinforces the social safety net for agrarian households during severe climatic shocks.",
+    "word_count": 75,
+    "image_url": "",
+    "source": "The Hindu National",
+    "url": "https://www.thehindu.com/news/national/centre-raises-job-guarantee-to-175-days-in-drought-hit-areas-of-five-states/article71853653.ece",
+    "quizQ": "Consider the following statements about MGNREGS:\n1. It provides a legal guarantee for at least 100 days of wage employment in every financial year to adult members of rural households.\n2. Additional employment days in drought-affected areas are funded entirely by respective state governments.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: A) 1 only — MGNREGS guarantees 100 days nationally under law, whereas central interventions during droughts involve central-state fiscal coordination."
+  },
+  {
+    "id": "25-dec-2026-d7fbd6d0326f",
+    "type": "STATIC",
+    "category": "GEOGRAPHY",
+    "tag": "Geography • 25-Dec-2026",
+    "date": "25-Dec-2026",
+    "headline": "Andhra Pradesh Targets Power Sector Efficiency and Loss Reduction",
+    "summary": "The Government of Andhra Pradesh initiated structural reforms to reduce Aggregate Technical and Commercial losses in the power sector from 9.1% to under 4%. Chief Minister N. Chandrababu Naidu emphasized upgrading grid transmission infrastructure and deploying modern smart metering technologies across distribution circles. Enhanced energy efficiency directly mitigates commercial leakages and ensures financial viability for state discoms. These regional measures align with national goals of sustainable energy management and loss minimization.",
+    "word_count": 71,
+    "image_url": "",
+    "source": "The Hindu National",
+    "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-urges-new-aees-to-boost-ap-power-sector-efficiency/article71854085.ece",
+    "quizQ": "Consider the following statements regarding power sector losses:\n1. Aggregate Technical and Commercial (AT&C) losses comprise both technical transmission losses and commercial collection inefficiencies.\n2. Reducing AT&C losses improves the financial health of electricity distribution companies (discoms).\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — AT&C losses encompass physical power dissipation and commercial billing deficits, making their reduction crucial for discom financial viability."
+  },
+  {
+    "id": "25-dec-2026-f8e51bfc04eb",
+    "type": "STATIC",
+    "category": "GEOGRAPHY",
+    "tag": "Geography • 25-Dec-2026",
+    "date": "25-Dec-2026",
+    "headline": "Gujarat Advances Sustainable Road Infrastructure Using ECOFIX Technology",
+    "summary": "The Government of Gujarat signed a tripartite agreement to deploy advanced ECOFIX technology for constructing sustainable and climate-resilient road infrastructure. This innovative soil stabilization technique minimizes reliance on traditional quarried aggregates and significantly lowers carbon emissions during construction. The initiative supports eco-friendly civil engineering practices across fragile terrain and heavy rainfall corridors in the state. Such green infrastructure models serve as benchmarks for national highway and rural road engineering projects.",
+    "word_count": 70,
+    "image_url": "",
+    "source": "PIB India (Official)",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354972",
+    "quizQ": "Consider the following statements regarding soil stabilization in road construction:\n1. Soil stabilization techniques reduce the necessity of transporting heavy aggregates over long distances.\n2. ECOFIX technology is primarily designed to increase carbon emissions in heavy traffic corridors.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: A) 1 only — Soil stabilization reduces aggregate transport and lowers carbon emissions, making statement 2 factually incorrect."
+  },
+  {
+    "id": "25-dec-2026-df7198e5d55c",
+    "type": "STATIC",
+    "category": "HISTORY",
+    "tag": "History • 25-Dec-2026",
+    "date": "25-Dec-2026",
+    "headline": "Statue of Ahom General Lachit Barphukan Unveiled in Madhya Pradesh",
+    "summary": "A grand statue of legendary Ahom general Lachit Barphukan was unveiled at the historic CRPF central training center in Neemuch, Madhya Pradesh. The paramilitary institution itself traces its colonial origins back to the Crown Representative's Police established at Neemuch in 1939. General Barphukan remains celebrated across Indian history for his exceptional military leadership during the historic Battle of Saraighat in 1671. This cultural tribute honors pan-Indian historical icons and promotes national integration.",
+    "word_count": 72,
+    "image_url": "",
+    "source": "The Hindu National",
+    "url": "https://www.thehindu.com/news/national/madhya-pradesh/ahom-general-lachit-barphukans-statue-to-be-unveiled-by-amit-shah-in-madhya-pradesh-assam-cm/article71852933.ece",
+    "quizQ": "Consider the following statements regarding Lachit Barphukan:\n1. He was a celebrated military commander of the Ahom kingdom in Assam.\n2. He successfully commanded the Ahom forces against the Mughal Empire in the Battle of Saraighat.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Lachit Barphukan was an iconic Ahom general who successfully defended Assam against Mughal forces in the 1671 Battle of Saraighat."
+  },
+  {
+    "id": "25-dec-2026-5f46af54dd6a",
+    "type": "STATIC",
+    "category": "HISTORY",
+    "tag": "History • 25-Dec-2026",
+    "date": "25-Dec-2026",
+    "headline": "First World Girmitiya Games Inaugurated in West Bengal",
+    "summary": "The inaugural World Girmitiya Games commenced in West Bengal, bringing global attention to the enduring legacy of Indian indenture diaspora. Dignitaries emphasized that the international sporting event serves as a profound medium to highlight ancestral heritage and historical resilience. Millions of Indian indentured laborers were transported to distant British colonies under the indenture system starting in the nineteenth century. This cultural initiative fosters deep civilizational connections between the global Indian diaspora and their homeland.",
+    "word_count": 74,
+    "image_url": "",
+    "source": "PIB India (Official)",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355014",
+    "quizQ": "Consider the following statements regarding the 'Girmitiya' diaspora:\n1. The term originates from the indenture agreement ('agreement' corrupted as 'girmit') signed by Indian laborers.\n2. Indentured Indian laborers were primarily sent to British colonies like Fiji, Trinidad, and Mauritius.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Girmitiyas refers to indentured laborers bound by 'girmits' who migrated to various British colonies across the globe."
+  },
+  {
+    "id": "25-dec-2026-5448ba3f96f6",
+    "type": "STATIC",
+    "category": "S&T",
+    "tag": "S&T • 25-Dec-2026",
+    "date": "25-Dec-2026",
+    "headline": "IT Ministry Releases Comprehensive Consultation Paper on AI Regulation",
+    "summary": "The Ministry of Electronics and Information Technology released a public consultation paper addressing critical governance challenges in artificial intelligence. The policy document seeks multi-stakeholder inputs on complex risks posed by large language models, algorithmic bias, and digital misinformation. Lawmakers are concurrently examining legislative safeguards to protect citizens against unauthorized personality likeness exploitation and deepfake generation. These proactive regulatory measures aim to balance technological innovation with robust cybersecurity and ethical standards.",
+    "word_count": 70,
+    "image_url": "",
+    "source": "The Hindu National",
+    "url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece",
+    "quizQ": "Consider the following statements regarding artificial intelligence governance:\n1. Large language models operate primarily on deep neural network architectures trained on vast textual datasets.\n2. Regulatory consultation papers are issued solely by the judiciary without executive participation.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: A) 1 only — Large language models rely on deep learning architectures, while consultation papers are executive policy instruments issued by ministries."
+  },
+  {
+    "id": "25-dec-2026-77293f96c859",
+    "type": "STATIC",
+    "category": "S&T",
+    "tag": "S&T • 25-Dec-2026",
+    "date": "25-Dec-2026",
+    "headline": "Parliamentary Panel Reviews Progress of National Quantum Mission",
+    "summary": "The Union Government presented a detailed progress status report on the ambitious National Quantum Mission before Parliament. The mission aims to seed, nurture, and scale scientific R&D in quantum computing, communication, and sensing technologies. Inter-disciplinary research hubs are actively collaborating to develop secure cryptographic protocols and ultra-sensitive quantum sensors across national laboratories. This strategic S&T initiative positions India among the leading global frontrunners in disruptive quantum information systems.",
+    "word_count": 68,
+    "image_url": "",
+    "source": "PIB India (Official)",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354956",
+    "quizQ": "Consider the following statements regarding the National Quantum Mission:\n1. It aims to develop quantum computers with capacities ranging from hundreds to thousands of physical qubits.\n2. Quantum key distribution technology under the mission enhances secure military and financial communications.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — The National Quantum Mission focuses on quantum computing scalability and secure quantum communication protocols like QKD."
+  },
+  {
+    "id": "25-dec-2026-7276e8aa1bb6",
+    "type": "CA",
+    "category": "CURRENT_AFFAIRS",
+    "tag": "Current Affairs • 25-Dec-2026",
+    "date": "25-Dec-2026",
+    "headline": "TRAI Publishes Independent Drive Test Findings for Tirupati Urban Area",
+    "summary": "The Telecom Regulatory Authority of India released comprehensive findings from its Independent Drive Test conducted across Tirupati and surrounding sectors. The rigorous performance audit evaluated cellular voice quality, dropped call rates, and 4G/5G data throughput speeds across multiple telecom service providers. Telecom operators failing to meet prescribed Quality of Service benchmarks received formal notices for network optimization. Such transparent regulatory testing ensures high-grade digital connectivity and consumer protection for urban citizens and visiting pilgrims.",
+    "word_count": 74,
+    "image_url": "",
+    "source": "PIB India (Official)",
+    "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355001",
+    "quizQ": "Consider the following statements regarding TRAI:\n1. The Telecom Regulatory Authority of India is a statutory body established under the TRAI Act, 1997.\n2. TRAI has the final authority to adjudicate disputes between telecom licensors and licensees.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: A) 1 only — TRAI is a statutory regulator established in 1997, whereas telecom disputes are adjudicated by TDSAT, not TRAI directly."
+  },
+  {
+    "id": "25-dec-2026-884645a0b905",
+    "type": "CA",
+    "category": "CURRENT_AFFAIRS",
+    "tag": "Current Affairs • 25-Dec-2026",
+    "date": "25-Dec-2026",
+    "headline": "Puducherry Gandhi Thidal Food Street Modernized to International Standards",
+    "summary": "The iconic food street at Puducherry’s Gandhi Thidal is undergoing a major modernization initiative with an allocated outlay of 6.17 crore rupees. Executed under central urban development schemes, the project aims to upgrade local culinary hygiene and infrastructure to international benchmarks. Food Safety and Standards Authority of India certification protocols will be strictly enforced across all vendor stalls. This urban renewal project boosts culinary tourism while ensuring strict public health and food safety standards.",
+    "word_count": 74,
+    "image_url": "",
+    "source": "The Hindu National",
+    "url": "https://www.thehindu.com/news/cities/puducherry/food-street-at-puducherry-s-gandhi-thidal-to-get-a-swanky-makeover-at-617-cr/article71851966.ece",
+    "quizQ": "Consider the following statements regarding FSSAI:\n1. The Food Safety and Standards Authority of India operates under the Ministry of Health and Family Welfare.\n2. It is established as a statutory body under the Food Safety and Standards Act, 2006.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — FSSAI is a statutory apex food regulator functioning under the aegis of the Ministry of Health and Family Welfare."
+  },
+  {
     "id": "24-dec-2026-34f5cea65aa0",
     "type": "STATIC",
     "category": "POLITY",
