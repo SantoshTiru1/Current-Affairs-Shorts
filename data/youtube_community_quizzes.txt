@@ -3,110 +3,110 @@ Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Government Marks 30 Years of PESA Act with App Launch]
-Question (max 250 chars): Consider the following statements regarding the PESA Act, 1996: 1. It extends the provisions of Part IX of the Constitution to the Scheduled Areas of India. 2. The Act empowers Gram Sabhas with ownership rights over minor forest produce. Which o
+QUIZ #1 [POLITY — Cabinet Approves Revamped Model Bilateral Investment Treaty to Boost Foreign Investment]
+Question (max 250 chars): Consider the following statements regarding Bilateral Investment Treaties (BITs) in India: 1. The revamped model BIT replaces the older version approved by the Union Cabinet in 2015. 2. BITs exclusively protect foreign investors without accounti
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the core provisions and decentralized empowerment framework mandated under the PESA Act, 1996.
+Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because modern Indian model BITs explicitly balance investor protection with the sovereign right of governments to regulate in the public interest.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Parliamentary Debate Focuses on Public Research Commercialization]
-Question (max 250 chars): Consider the following statements: 1. Utilization certificates are mandatory financial instruments submitted by research institutions to account for public grants. 2. Translating public research directly supports the Atmanirbhar Bharat framework
+QUIZ #2 [POLITY — Lok Sabha to Take Up Joint Parliamentary Committee Extension Motions on December 28]
+Question (max 250 chars): Consider the following statements regarding Joint Parliamentary Committees (JPCs) in India: 1. A JPC is constituted through a joint sitting of both Houses of Parliament. 2. The recommendations of a JPC are legally binding on the Union Government
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Utilization certificates ensure financial accountability, while commercializing indigenous research directly drives national technological self-reliance.
+Explanation (shown after voting): Correct: D) Neither 1 nor 2 — JPCs are formed by a motion adopted in one House and concurred by the other, and their recommendations are purely advisory and non-binding.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — RBI Releases Comprehensive Directions on Digital Payments Customer Protection]
-Question (max 250 chars): Consider the following statements regarding RBI regulatory powers: 1. The Reserve Bank of India issues payment system directions under statutory powers derived from the Payment and Settlement Systems Act, 2007. 2. Customer protection guidelines 
+QUIZ #3 [ECONOMICS — RBI Releases Comprehensive Payment Systems and Customer Protection Directions for 2026]
+Question (max 250 chars): Consider the following statements regarding the Payment and Settlement Systems Act, 2007 in India: 1. The Reserve Bank of India is designated as the regulator for payment systems under this Act. 2. All digital payment intermediaries must obtain 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — The RBI regulates payment systems via the PSS Act, 2007, and continuously issues consumer protection and grievance redressal mandates.
+Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because the RBI, not SEBI, regulates and supervises payment systems under the Payment and Settlement Systems Act, 2007.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — Centre Enhances MGNREGS Job Guarantee in Drought-Hit Regions]
-Question (max 250 chars): Consider the following statements about MGNREGS: 1. It provides a legal guarantee for at least 100 days of wage employment in every financial year to adult members of rural households. 2. Additional employment days in drought-affected areas are 
+QUIZ #4 [ECONOMICS — Reserve Bank of India Publishes December 2026 Bulletin Highlighting State of Economy]
+Question (max 250 chars): Consider the following statements regarding the Flexible Inflation Targeting (FIT) framework in India: 1. The inflation target is set by the Central Government in consultation with the Reserve Bank of India. 2. The statutory framework for FIT is
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — MGNREGS guarantees 100 days nationally under law, whereas central interventions during droughts involve central-state fiscal coordination.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct as the amended RBI Act, 1934 provides the statutory backing for the inflation target notified by the Central Government.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Andhra Pradesh Targets Power Sector Efficiency and Loss Reduction]
-Question (max 250 chars): Consider the following statements regarding power sector losses: 1. Aggregate Technical and Commercial (AT&C) losses comprise both technical transmission losses and commercial collection inefficiencies. 2. Reducing AT&C losses improves the finan
+QUIZ #5 [GEOGRAPHY — West Bengal Initiates Dewatering at Chinakuri Mine Following Recovery of Workers]
+Question (max 250 chars): Consider the following statements regarding the Raniganj Coalfield: 1. It is primarily situated in the Gondwana sedimentary rock system of India. 2. It lies along the valley basin of the Mahanadi river. Which of the statements given above is/are
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — AT&C losses encompass physical power dissipation and commercial billing deficits, making their reduction crucial for discom financial viability.
+Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because the Raniganj coalfield is located primarily in the Damodar river valley basin, not the Mahanadi river basin.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Gujarat Advances Sustainable Road Infrastructure Using ECOFIX Technology]
-Question (max 250 chars): Consider the following statements regarding soil stabilization in road construction: 1. Soil stabilization techniques reduce the necessity of transporting heavy aggregates over long distances. 2. ECOFIX technology is primarily designed to increa
+QUIZ #6 [GEOGRAPHY — Manipur Ally Raises Concerns Over Cut-Off Years and Pacing of National Register of Statistics]
+Question (max 250 chars): Consider the following statements regarding Article 371C of the Constitution of India: 1. It contains special provisions with respect to the State of Manipur. 2. It empowers the President to provide for the constitution of a committee of the Leg
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Soil stabilization reduces aggregate transport and lowers carbon emissions, making statement 2 factually incorrect.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct as Article 371C grants special protections to the hill areas of Manipur and mandates a dedicated committee of hill MLAs.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — Statue of Ahom General Lachit Barphukan Unveiled in Madhya Pradesh]
-Question (max 250 chars): Consider the following statements regarding Lachit Barphukan: 1. He was a celebrated military commander of the Ahom kingdom in Assam. 2. He successfully commanded the Ahom forces against the Mughal Empire in the Battle of Saraighat. Which of the
+QUIZ #7 [HISTORY — Union Home Minister Unveils Statue of Legendary Ahom General Lachit Borphukan in Madhya Pradesh]
+Question (max 250 chars): Consider the following statements regarding Lachit Borphukan: 1. He was a prominent military commander of the Ahom kingdom in medieval Assam. 2. He successfully commanded Ahom forces against the Mughal army in the Battle of Saraighat. Which of t
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Lachit Barphukan was an iconic Ahom general who successfully defended Assam against Mughal forces in the 1671 Battle of Saraighat.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct; Lachit Borphukan led the Ahom forces to victory against the Mughals under Mir Jumla/Raja Ram Singh at Saraighat in 1671.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — First World Girmitiya Games Inaugurated in West Bengal]
-Question (max 250 chars): Consider the following statements regarding the 'Girmitiya' diaspora: 1. The term originates from the indenture agreement ('agreement' corrupted as 'girmit') signed by Indian laborers. 2. Indentured Indian laborers were primarily sent to British
+QUIZ #8 [HISTORY — Nation Commemorates Birth Anniversary of Former Prime Minister Bharat Ratna Atal Bihari Vajpayee]
+Question (max 250 chars): Consider the following initiatives associated with the tenure of Prime Minister Atal Bihari Vajpayee: 1. Golden Quadrilateral highway network project 2. Pradhan Mantri Gram Sadak Yojana for rural road connectivity Which of the statements given a
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Girmitiyas refers to indentured laborers bound by 'girmits' who migrated to various British colonies across the globe.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both landmark infrastructure projects, the Golden Quadrilateral and PMGSY, were launched and significantly advanced during Vajpayee's tenure.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — IT Ministry Releases Comprehensive Consultation Paper on AI Regulation]
-Question (max 250 chars): Consider the following statements regarding artificial intelligence governance: 1. Large language models operate primarily on deep neural network architectures trained on vast textual datasets. 2. Regulatory consultation papers are issued solely
+QUIZ #9 [S&T — Bureau of Indian Standards Introduces Safety Standard IS 20326:2026 for Children Plastic Tableware]
+Question (max 250 chars): Consider the following statements regarding the Bureau of Indian Standards (BIS): 1. BIS operates as the national standard-setting body of India under the administrative control of the Ministry of Consumer Affairs. 2. The BIS Act empowers the ag
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Large language models rely on deep learning architectures, while consultation papers are executive policy instruments issued by ministries.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct as BIS functions under the Ministry of Consumer Affairs, Food and Public Distribution with statutory quality control powers.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — Parliamentary Panel Reviews Progress of National Quantum Mission]
-Question (max 250 chars): Consider the following statements regarding the National Quantum Mission: 1. It aims to develop quantum computers with capacities ranging from hundreds to thousands of physical qubits. 2. Quantum key distribution technology under the mission enh
+QUIZ #10 [S&T — Interpol Issues Silver Notice Against International Drug Trafficker Operating Across Jurisdictions]
+Question (max 250 chars): Consider the following statements regarding the International Criminal Police Organization (INTERPOL): 1. It is an intergovernmental organization with headquarters located in Lyon, France. 2. Interpol issues internationally binding arrest warran
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — The National Quantum Mission focuses on quantum computing scalability and secure quantum communication protocols like QKD.
+Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because Interpol notices are requests for cooperation, and execution depends on the domestic laws of the respective member countries.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — TRAI Publishes Independent Drive Test Findings for Tirupati Urban Area]
-Question (max 250 chars): Consider the following statements regarding TRAI: 1. The Telecom Regulatory Authority of India is a statutory body established under the TRAI Act, 1997. 2. TRAI has the final authority to adjudicate disputes between telecom licensors and license
+QUIZ #11 [CURRENT_AFFAIRS — Government Unveils 'One Pensioner, One Portal' Initiative to Streamline Digital Pension Services]
+Question (max 250 chars): Consider the following statements regarding Digital Public Infrastructure (DPI) in India: 1. DPI frameworks in India are exclusively restricted to financial transactions and Unified Payments Interface. 2. Integrated portals like 'One Pensioner, 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — TRAI is a statutory regulator established in 1997, whereas telecom disputes are adjudicated by TDSAT, not TRAI directly.
+Explanation (shown after voting): Correct: B) 2 only — Statement 1 is incorrect because Indian DPI spans diverse sectors including identity (Aadhaar), health, and governance services, not just payments.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — Puducherry Gandhi Thidal Food Street Modernized to International Standards]
-Question (max 250 chars): Consider the following statements regarding FSSAI: 1. The Food Safety and Standards Authority of India operates under the Ministry of Health and Family Welfare. 2. It is established as a statutory body under the Food Safety and Standards Act, 20
+QUIZ #12 [CURRENT_AFFAIRS — West Bengal Chief Minister Launches Atal Krishak Samman Nidhi Scheme Providing Financial Aid]
+Question (max 250 chars): Consider the following statements regarding Direct Benefit Transfer (DBT) mechanisms in India: 1. DBT aims to minimize leakages and intermediary delays in welfare payment distribution. 2. Aadhaar seeding of bank accounts is a mandatory technical
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — FSSAI is a statutory apex food regulator functioning under the aegis of the Ministry of Health and Family Welfare.
+Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because while Aadhaar seeding facilitates smooth routing, alternative identification methods are also recognized under specific welfare delivery rules.
 ------------------------------------------------------------------------
