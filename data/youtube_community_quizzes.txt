@@ -1,112 +1,112 @@
-YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (26-Dec-2026)
+YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (27-Dec-2026)
 Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Centre Proposes Separate Regulatory Framework And Safety Oversight For Bullet Trains]
-Question (max 250 chars): Consider the following statements regarding the newly proposed regulatory framework for bullet trains: 1. It introduces the statutory term 'notified railway' to exempt specific corridors from certain provisions of the Railways Act. 2. It complet
+QUIZ #1 [POLITY — Congress flags Madras High Court judge's remarks on reservation system]
+Question (max 250 chars): Consider the following statements regarding the amendment process of constitutional provisions on reservation in India: 1. Articles 15(4) and 16(4) empowering the State to make special provisions for socially and educationally backward classes w
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 1 is correct because the Bill empowers the government to designate notified railways exempt from specific legacy provisions without repealing the entire Act.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are constitutionally accurate; Articles 15(4) and 16(4) were introduced via the First Constitutional Amendment, and all reservations remain subject to judicial review under the basic structure doctrine.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Nari Shakti Vandan Adhiniyam Will Transform Women’s Political Representation Says Sitharaman]
-Question (max 250 chars): Consider the following statements regarding the Nari Shakti Vandan Adhiniyam: 1. It provides for reservation of one-third of total seats for women in the Lok Sabha and State Legislative Assemblies. 2. It establishes a constitutional ceiling rest
+QUIZ #2 [POLITY — Congress seeks immediate withdrawal of L-G nominated members for Ladakh hill councils]
+Question (max 250 chars): Consider the following statements regarding Autonomous District Councils in India: 1. They find their constitutional basis primarily under the Sixth Schedule of the Constitution. 2. Governors or Administrators are vested with powers regarding th
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 1 is correct as the Act reserves one-third of seats, while statement 2 is incorrect because it is a baseline, not a ceiling.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the constitutional provisions governing autonomous district and regional councils under the Indian administrative framework.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — OMCs Stare At Massive Funding Need In FY27 Due To Volatility And Capex]
-Question (max 250 chars): Consider the following statements regarding Oil Marketing Companies (OMCs) in India: 1. OMCs are entirely insulated from global crude oil price fluctuations through automatic daily tariff adjustments. 2. Under-recoveries on domestic LPG and capi
+QUIZ #3 [ECONOMICS — Telangana reports significant farmer income boost through preferred paddy varieties]
+Question (max 250 chars): Consider the following statements regarding Minimum Support Price (MSP) in India: 1. MSP is recommended by the Commission for Agricultural Costs and Prices (CACP) and approved by the Cabinet Committee on Economic Affairs (CCEA). 2. Statutory bac
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — Statement 1 is incorrect because OMCs experience margin volatility and under-recoveries when retail prices lag international spikes.
+Explanation (shown after voting): Correct: A) 1 only — The CACP recommends MSP which is approved by the CCEA, but MSP does not possess statutory backing for all crops as standard legislative mandate.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — India Celebrates Historic Milestone As Nearly 50 Crore Citizens Escape Poverty]
-Question (max 250 chars): Consider the following statements regarding poverty estimation and welfare in India: 1. Multi-dimensional poverty indices measure deprivations across health, education, and standard of living indicators. 2. Central ministries collaborate with ru
+QUIZ #4 [ECONOMICS — Indian Pharmaceutical Alliance opposes data exclusivity to protect generic drugs]
+Question (max 250 chars): Consider the following statements regarding the TRIPS Agreement and Public Health: 1. The Doha Declaration on the TRIPS Agreement and Public Health affirms that the agreement can and should be interpreted to protect public health and promote acc
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately reflect the multi-dimensional framework of poverty alleviation and institutional coordination in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct reflections of WTO TRIPS flexibilities supporting public health priorities in developing nations.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Gandhinagar Becomes India's First Tehsil With 100 Percent Piped Natural Gas Network]
-Question (max 250 chars): Consider the following statements regarding Piped Natural Gas (PNG) distribution in India: 1. Gandhinagar tehsil in Gujarat has achieved 100 percent village connectivity under the PNG network. 2. PNG primarily consists of compressed methane dist
+QUIZ #5 [GEOGRAPHY — Assam forest cluster demonstrates unique coexistence with endangered hoolock gibbons]
+Question (max 250 chars): Consider the following statements regarding the Hoolock Gibbon: 1. It is the only ape species found native to the Indian subcontinent. 2. Its conservation status according to the IUCN Red List is Critically Endangered across all habitats. Which 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are factually correct regarding the milestone achieved in Gandhinagar and the chemical composition of PNG.
+Explanation (shown after voting): Correct: A) 1 only — Hoolock gibbon is India's only ape, but its IUCN status is categorized primarily as Endangered rather than Critically Endangered.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Coastal Communities Emerge As Dedicated Guardians Of Olive Ridley Nests In Andhra]
-Question (max 250 chars): Consider the following statements regarding Olive Ridley turtles: 1. They are known for synchronized mass nesting events known as arribadas. 2. They are classified as critically endangered under the IUCN Red List. Which of the statements given a
+QUIZ #6 [GEOGRAPHY — Nicobar islanders raise deep concerns over land alienation for port mega-project]
+Question (max 250 chars): Consider the following statements regarding the Andaman and Nicobar Islands: 1. The Ten Degree Channel separates the Andaman Group from the Nicobar Group of islands. 2. Indira Point, India's southernmost point, is located in the Nicobar group. W
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 1 is correct, but statement 2 is incorrect because Olive Ridleys are categorized as 'Vulnerable' by the IUCN, not critically endangered.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are geographically accurate; the Ten Degree Channel divides Andaman and Nicobar, and Indira Point lies in Great Nicobar.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — Nation Observes Veer Bal Divas To Honor The Supreme Sacrifice Of Sahibzadas]
-Question (max 250 chars): Consider the following statements regarding Veer Bal Divas: 1. It is observed annually to commemorate the martyrdom of the sons of Guru Gobind Singh, the tenth Sikh Guru. 2. The day is observed nationwide to honor supreme sacrifice and moral cou
+QUIZ #7 [HISTORY — Examining historical evolution of India's refugee, extradition, and asylum legal frameworks]
+Question (max 250 chars): Consider the following statements regarding the Indian Extradition Act: 1. The Indian Extradition Act currently in force was enacted in the year 1962. 2. Extradition of a fugitive criminal to a foreign state is mandatory even in the absence of a
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the historical background and national significance of Veer Bal Divas.
+Explanation (shown after voting): Correct: A) 1 only — The Extradition Act was enacted in 1962, but extradition generally requires an extradition treaty or arrangement notified by the central government.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Foundation Stone Laid For Restoring Historic Gujarat Arts And Science College Building]
-Question (max 250 chars): Consider the following statements regarding higher education development in British India: 1. The Gujarat Arts and Science College in Ahmedabad is a notable institution representing colonial-era academic infrastructure. 2. Higher educational ins
+QUIZ #8 [HISTORY — Historical preservation of indigenous tribal autonomy and land rights in Northeast India]
+Question (max 250 chars): Consider Capitol provisions regarding the Inner Line Permit (ILP) system in India: 1. The ILP is an official travel document required by Indian citizens to enter a protected state under the Bengal Eastern Frontier Regulation, 1873. 2. Arunachal 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly evaluate the historical importance and nationalist legacy of early Indian higher education institutions.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the historical origin and application of the Inner Line Permit system under Indian administrative law.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — Researchers Unveil AutoDNA Platform For Agentic Artificial Intelligence In Lab Research]
-Question (max 250 chars): Consider the following statements regarding Agentic Artificial Intelligence: 1. Agentic AI refers to systems designed to operate autonomously, execute complex multi-step workflows, and make decisions to achieve specific goals. 2. Unlike conventi
+QUIZ #9 [S&T — Shanghai Jiao Tong University researchers unveil Agentic AI lab platform 'AutoDNA']
+Question (max 250 chars): Consider the following statements regarding Agentic Artificial Intelligence: 1. Agentic AI refers to AI systems designed to plan, execute multi-step workflows, and make autonomous decisions to achieve specific goals. 2. Unlike conventional chatb
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the autonomous workflow and tool-use capabilities characteristic of agentic AI systems.
+Explanation (shown after voting): Correct: A) 1 only — Agentic AI involves autonomous multi-step planning and tool use, making statement 2 incorrect as they heavily rely on API and tool integrations.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — Indian Pharmaceutical Alliance Opposes Data Exclusivity To Protect Generic Medicine Access]
-Question (max 250 chars): Consider the following statements regarding Data Exclusivity in the pharmaceutical sector: 1. Data exclusivity prevents generic drug manufacturers from relying on clinical trial data of innovator companies for regulatory approval for a specific 
+QUIZ #10 [S&T — Cardiologists highlight alarmingly high prevalence of abnormal lipid profiles in Indian adults]
+Question (max 250 chars): Consider the following statements regarding human cholesterol and lipoproteins: 1. Low-Density Lipoprotein (LDL) transports cholesterol from the liver to cells throughout the body, earning it the label of 'bad cholesterol'. 2. High-Density Lipop
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 1 is correct, but statement 2 is incorrect because Indian law does not provide for TRIPS-plus data exclusivity to protect affordable generics.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the physiological functions of LDL and HDL lipoproteins in human metabolism.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — President Confirms Prime Minister National Bravery Awards For Exceptional Children]
-Question (max 250 chars): Consider the following statements regarding the Pradhan Mantri Rashtriya Bal Puraskar: 1. It is conferred by the President of India to recognize exceptional achievements of children in fields such as innovation, bravery, and social service. 2. T
+QUIZ #11 [CURRENT_AFFAIRS — Vice President inaugurates Island Tourism Festival 'Dweepotsav 2026' in Andaman]
+Question (max 250 chars): Consider the following statements regarding the Andaman and Nicobar Islands: 1. Vijayapuram is the renamed official designation for Port Blair, the capital of the Union Territory. 2. The archipelago is home to Barren Island, which is India's onl
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the objective, conferring authority, and administrative ministry behind the national child awards.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct facts concerning the geography and administration of the Andaman and Nicobar Islands.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — Karnataka Drafts Ruthu Taare Policy To Address Midlife Women's Health]
-Question (max 250 chars): Consider the following statements regarding the 'Ruthu Taare' policy drafted by Karnataka: 1. It specifically focuses on improving midlife women's health through annual screenings and specialized clinical care. 2. It includes regulatory guidelin
+QUIZ #12 [CURRENT_AFFAIRS — Telangana annual report records sharp rise in NDPS cases and student drug arrests]
+Question (max 250 chars): Consider the following statements regarding the NDPS Act in India: 1. The Narcotic Drugs and Psychotropic Substances (NDPS) Act was enacted in the year 1985. 2. The Act prohibits the cultivation, production, possession, sale, purchase, and consu
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct as the policy addresses midlife health screenings and regulates avoidable hysterectomies.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately outline the foundational mandate and enactment year of the NDPS Act, 1985.
 ------------------------------------------------------------------------
