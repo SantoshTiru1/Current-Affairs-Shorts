@@ -1,112 +1,112 @@
-YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (27-Dec-2026)
+YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (29-Dec-2026)
 Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Congress objects to Lieutenant Governor's nominated members in Ladakh hill councils]
-Question (max 250 chars): Consider the following statements regarding Union Territory administration in India: 1. Union Territories without legislatures do not have any provision for local autonomous hill councils. 2. The power to administer Union Territories is vested i
+QUIZ #1 [POLITY — Calcutta High Court Directs DIG CID to Probe Encounter]
+Question (max 250 chars): Consider the following statements regarding judicial inquiries into police encounters: 1. The Supreme Court has laid down mandatory guidelines for probing police encounters. 2. Magisterial inquiry is compulsory in all cases of deaths caused by p
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — Under Article 239 of the Constitution, every Union Territory is administered by the President acting through an administrator appointed by him.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately reflect the legal safeguards and Supreme Court mandates governing police encounters and custodial deaths in India.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Karnataka government mandates strict adherence to two stanzas of Vande Mataram]
-Question (max 250 chars): Consider the following statements regarding the national song Vande Mataram: 1. It was originally composed in Sanskrit by Bankim Chandra Chattopadhyay in his novel Anandamath. 2. The first two stanzas were given national song status by a constit
+QUIZ #2 [POLITY — Parliamentary Debate on Tribal Rights Highlights Adivasi Identity]
+Question (max 250 chars): Consider the following statements regarding the Fifth Schedule of the Indian Constitution: 1. It contains provisions regarding the administration and control of Scheduled Areas in any State other than Assam, Meghalaya, Tripura, and Mizoram. 2. T
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Vande Mataram was composed by Bankim Chandra Chattopadhyay, but its status was adopted via a formal Constituent Assembly declaration rather than a constitutional amendment.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the constitutional provisions and reporting requirements under the Fifth Schedule.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — Prime Minister urges States to aggressively leverage recent Free Trade Agreements]
-Question (max 250 chars): Consider the following statements regarding Free Trade Agreements (FTAs): 1. FTAs typically involve reducing or eliminating tariffs and non-tariff barriers between participating nations. 2. India negotiates its bilateral and multilateral trade p
+QUIZ #3 [ECONOMICS — RBI Releases Annual Statistical Tables Relating to Indian Banks]
+Question (max 250 chars): Consider the following statements regarding the Reserve Bank of India publications: 1. 'Statistical Tables Relating to Banks in India' is published annually by the RBI. 2. It provides entity-wise details on assets and liabilities of commercial a
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — FTAs focus on tariff reductions, but trade pact negotiations in India are handled by the Ministry of Commerce and Industry, not the Ministry of Finance.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly describe the scope and publication frequency of the RBI's banking statistics report.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — Indian Pharmaceutical Alliance opposes data exclusivity to protect affordable generics]
-Question (max 250 chars): Consider the following statements regarding data exclusivity in pharmaceuticals: 1. Data exclusivity prevents generic drug regulators from relying on innovator clinical test data for marketing approvals. 2. India explicitly recognizes data exclu
+QUIZ #4 [ECONOMICS — Thermal Power Plant Coal Stocks Rise While Critical Units Decline]
+Question (max 250 chars): Consider the following statements regarding India's thermal power sector: 1. Coal is the primary source of fuel for thermal power generation in India. 2. Plant Load Factor (PLF) measures the capacity utilization of a power plant over a specified
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Data exclusivity restricts regulatory authorities from using trial data of pioneer drugs for generic approvals; India does not currently provide data exclusivity under domestic law.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly define fundamental concepts related to thermal power generation and capacity metrics in India.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Severe 20-year record snowfall disrupts transit and power grids across Kashmir]
-Question (max 250 chars): Consider the following statements regarding Western Disturbances: 1. They are non-monsoonal precipitation patterns driven by the Westerlies originating over the Mediterranean Sea. 2. They are entirely detrimental to Indian agriculture, causing o
+QUIZ #5 [GEOGRAPHY — Kerala Forest Department Steps Up Vigil After Leopard Sighting]
+Question (max 250 chars): Consider the following statements regarding the Western Ghats: 1. It is recognized as one of the global biodiversity hotspots. 2. It traverses through Gujarat, Maharashtra, Goa, Karnataka, Kerala, and Tamil Nadu. Which of the statements given ab
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Western disturbances originate over the Mediterranean and are crucial for Rabi crop cultivation, particularly wheat, in northwest India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the ecological status and geographical spread of the Western Ghats range.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Assam cluster study highlights unique community coexistence with endangered hoolock gibbons]
-Question (max 250 chars): Consider the following statements regarding the Hoolock Gibbon: 1. It is India's only ape species found predominantly in the northeastern region of the country. 2. They are classified as critically endangered under the IUCN Red List across all s
+QUIZ #6 [GEOGRAPHY — Dedicated Land Acquisition Unit Sanctioned for Vizhinjam Port]
+Question (max 250 chars): Consider the following statements regarding the Vizhinjam International Seaport: 1. It is an all-weather deep-water transshipment terminal located in Kerala. 2. It is situated along the crucial international East-West shipping route. Which of th
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Hoolock gibbons are India's only ape species found in the northeast, but their IUCN status varies between Endangered and Vulnerable depending on the specific species.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly highlight the strategic geographical and navigational advantages of the Vizhinjam Port.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — Union Home Minister inaugurates Sindhi Cultural Centre and urban development projects in Ahmedabad]
-Question (max 250 chars): Consider the following statements regarding the Sindhi community in post-independent India: 1. Sindhi was included in the Eighth Schedule of the Indian Constitution by the 21st Constitutional Amendment Act, 1967. 2. The Sindhi language is tradit
+QUIZ #7 [HISTORY — Parliamentary Discourse Revisits Historical Tribal Contributions]
+Question (max 250 chars): Consider the following pairs of tribal uprisings and their leaders during the British era: 1. Munda Ulgulan: Birsa Munda 2. Santhal Rebellion: Sidhu and Kanhu Murmu Which of the pairs given above is/are correctly matched?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Sindhi was the 15th language added to the Eighth Schedule by the 21st Amendment, and it is officially written in both Arabic-Sindhi and Devanagari scripts.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both pairs correctly associate major historical tribal uprisings with their prominent leaders.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Controversy mounts over tribal displacement and heritage rights in Great Nicobar Island project]
-Question (max 250 chars): Consider the following statements regarding the Andaman and Nicobar Islands Protection of Aboriginal Tribes Regulation (ANIPATR): 1. It was enacted in 1956 to protect the traditional rights, culture, and land of vulnerable indigenous tribes in t
+QUIZ #8 [HISTORY — Historical Evolution of Banking Legislation Examined by RBI]
+Question (max 250 chars): Consider the following statements regarding the Banking Regulation Act, 1949: 1. Originally enacted as the Banking Companies Act, 1949, it was later amended. 2. It provides the Reserve Bank of India with regulatory powers over commercial and coo
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — ANIPATR 1956 was enacted to protect indigenous tribal populations and strictly prohibits commercial exploitation or entry into notified tribal reserve areas without permits.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the legislative history and regulatory authority established by the Banking Regulation Act, 1949.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — Shanghai Jiao Tong University researchers unveil autonomous agentic AI lab platform AutoDNA]
-Question (max 250 chars): Consider the following statements regarding Agentic Artificial Intelligence: 1. Unlike traditional generative AI that responds to isolated prompts, agentic AI can execute multi-step workflows and make autonomous decisions to achieve defined goal
+QUIZ #9 [S&T — ISRO Conducts Rigorous Environmental Tests for Gaganyaan Module]
+Question (max 250 chars): Consider the following statements regarding the Gaganyaan Mission: 1. It is India's maiden human spaceflight mission aiming to send astronauts into low Earth orbit. 2. The orbital module will be launched using ISRO's LVM3 heavy-lift rocket. Whic
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Agentic AI can autonomously plan and execute multi-step workflows, and modern platforms actively interface with software and hardware tools for laboratory experiments.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the objective and launch vehicle for ISRO's Gaganyaan human spaceflight mission.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — Scientific studies reveal critical lack of DNA mapping for Indian agricultural earthworms]
-Question (max 250 chars): Consider the following statements regarding DNA Barcoding: 1. It is a taxonomic method that uses a short genetic marker in an organism's DNA to identify species. 2. The mitochondrial gene cytochrome c oxidase subunit 1 (COI) is commonly used as 
+QUIZ #10 [S&T — CERT-In Issues Urgent Security Advisory for Apple Devices]
+Question (max 250 chars): Consider the following statements regarding CERT-In: 1. It is the national nodal agency authorized under the Information Technology Act, 2000 to combat cyber security incidents. 2. It operates under the administrative control of the Ministry of 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — DNA barcoding uses standardized genetic markers like the mitochondrial COI gene to rapidly identify and catalog animal species, including earthworms.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly define the statutory backing and administrative jurisdiction of CERT-In in India.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — Union Ministry issues nationwide warnings against sophisticated digital arrest cyber scams]
-Question (max 250 chars): Consider the following statements regarding the Indian Cyber Crime Coordination Centre (I4C): 1. It is an initiative under the Ministry of Home Affairs designed to provide a framework for law enforcement agencies to deal with cybercrime. 2. The 
+QUIZ #11 [CURRENT_AFFAIRS — PM Modi Urges States to Leverage FTAs at Chief Secretaries Meet]
+Question (max 250 chars): Consider the following statements regarding Free Trade Agreements (FTAs): 1. FTAs are international treaties that reduce or eliminate trade barriers like tariffs between participating nations. 2. In India, foreign trade policy and FTA negotiatio
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — I4C operates under the Ministry of Home Affairs to coordinate cybercrime responses, and the national portal facilitates comprehensive cybercrime reporting.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the definition of FTAs and the nodal ministry handling trade negotiations in India.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — Vice President inaugurates Deepotsav 2026 Island Tourism Festival in Andaman and Nicobar]
-Question (max 250 chars): Consider the following statements regarding the Andaman and Nicobar Islands: 1. The Ten Degree Channel separates the Andaman Group of islands from the Nicobar Group of islands. 2. Saddle Peak is the highest point located in the Great Nicobar isl
+QUIZ #12 [CURRENT_AFFAIRS — Adilabad Fertilizer Sales Drop Highlighted as Replicable Governance Model]
+Question (max 250 chars): Consider the following statements regarding sustainable agriculture practices in India: 1. Excessive use of chemical fertilizers can lead to soil salinity and groundwater contamination. 2. Nutrient Based Subsidy (NBS) regime covers urea to ensur
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The Ten Degree Channel separates the Andaman group from the Nicobar group, but Saddle Peak is located in North Andaman, not Great Nicobar.
+Explanation (shown after voting): Correct: A) 1 only — Urea is kept outside the Nutrient Based Subsidy (NBS) regime and is sold at statutory controlled prices, making statement 2 incorrect.
 ------------------------------------------------------------------------

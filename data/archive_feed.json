@@ -1,5 +1,257 @@
 [
   {
+    "id": "29-dec-2026-94e0b956b0b7",
+    "type": "STATIC",
+    "category": "POLITY",
+    "tag": "Polity • 29-Dec-2026",
+    "date": "29-Dec-2026",
+    "headline": "Calcutta High Court Directs DIG CID to Probe Encounter",
+    "summary": "The Calcutta High Court division bench has directed the DIG of CID to conduct a thorough probe into the controversial encounter killing of Rubel Sheikh. The court highlighted that there is complete absence of official documents on record to substantiate the allegations regarding the manner of his arrest and subsequent death in police firing. Such independent judicial oversight is imperative to uphold constitutional guarantees under Article 21. This ensures accountability against custodial violence and safeguards fundamental human rights.",
+    "word_count": 78,
+    "image_url": "",
+    "source": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-directs-dig-cid-to-probe-into-rubel-sheikhs-encounter/article71865734.ece",
+    "quizQ": "Consider the following statements regarding judicial inquiries into police encounters:\n1. The Supreme Court has laid down mandatory guidelines for probing police encounters.\n2. Magisterial inquiry is compulsory in all cases of deaths caused by police firing.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Both statements accurately reflect the legal safeguards and Supreme Court mandates governing police encounters and custodial deaths in India."
+  },
+  {
+    "id": "29-dec-2026-d25dbb951092",
+    "type": "STATIC",
+    "category": "POLITY",
+    "tag": "Polity • 29-Dec-2026",
+    "date": "29-Dec-2026",
+    "headline": "Parliamentary Debate on Tribal Rights Highlights Adivasi Identity",
+    "summary": "During the ongoing Winter Session of Parliament, a fierce debate erupted in the Lok Sabha concerning tribal land acquisition, displacement, and nomenclature. Parliamentary leaders locked horns over the usage of terms like 'Adivasi' versus 'Vanvasi' for indigenous communities. The Opposition accused the government of undermining constitutional protections guaranteed under the Fifth and Sixth Schedules of the Constitution. Such legislative deliberations underscore the ongoing struggle for the preservation of indigenous land rights and cultural identity across India.",
+    "word_count": 76,
+    "image_url": "",
+    "source": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+    "quizQ": "Consider the following statements regarding the Fifth Schedule of the Indian Constitution:\n1. It contains provisions regarding the administration and control of Scheduled Areas in any State other than Assam, Meghalaya, Tripura, and Mizoram.\n2. The Governor of each State having Scheduled Areas therein shall annual report to the President regarding the administration.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Both statements accurately describe the constitutional provisions and reporting requirements under the Fifth Schedule."
+  },
+  {
+    "id": "29-dec-2026-b1c9ecb03a98",
+    "type": "STATIC",
+    "category": "ECONOMICS",
+    "tag": "Economics • 29-Dec-2026",
+    "date": "29-Dec-2026",
+    "headline": "RBI Releases Annual Statistical Tables Relating to Indian Banks",
+    "summary": "The Reserve Bank of India has released its comprehensive annual web publication entitled 'Statistical Tables Relating to Banks in India: 2025-26' under statutory mandates. The report presents granular entity-wise information on major items of liabilities, assets, maturity profiles, and income expenses across the banking sector. This publication aids financial analysts in evaluating credit growth trends, NPAs, and capital adequacy ratios across commercial and cooperative banks. It serves as an essential empirical baseline for monetary policy formulation.",
+    "word_count": 76,
+    "image_url": "",
+    "source": "RBI Press Releases",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+    "quizQ": "Consider the following statements regarding the Reserve Bank of India publications:\n1. 'Statistical Tables Relating to Banks in India' is published annually by the RBI.\n2. It provides entity-wise details on assets and liabilities of commercial and cooperative banks.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Both statements correctly describe the scope and publication frequency of the RBI's banking statistics report."
+  },
+  {
+    "id": "29-dec-2026-1eb1fd0854fc",
+    "type": "STATIC",
+    "category": "ECONOMICS",
+    "tag": "Economics • 29-Dec-2026",
+    "date": "29-Dec-2026",
+    "headline": "Thermal Power Plant Coal Stocks Rise While Critical Units Decline",
+    "summary": "Aggregate coal stocks at domestic thermal power plants have risen to 27.2 million tonnes, easing immediate supply bottlenecks. However, the Ministry of Power noted that 55 critical units still face depleted reserves, with average inventories lasting less than four days based on 85% Plant Load Factor. This persistent vulnerability underscores the logistical challenges faced by Coal India Limited in managing rake allocations during peak winter demand. Reliable fuel supply remains vital for grid stability and industrial output.",
+    "word_count": 77,
+    "image_url": "",
+    "source": "The Hindu",
+    "url": "https://www.thehindu.com/business/Economy/thermal-power-plants-coal-stocks-rise-to-272-mt-critical-units-decline-to-55/article71865661.ece",
+    "quizQ": "Consider the following statements regarding India's thermal power sector:\n1. Coal is the primary source of fuel for thermal power generation in India.\n2. Plant Load Factor (PLF) measures the capacity utilization of a power plant over a specified period.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Both statements correctly define fundamental concepts related to thermal power generation and capacity metrics in India."
+  },
+  {
+    "id": "29-dec-2026-2fc4f1648932",
+    "type": "STATIC",
+    "category": "GEOGRAPHY",
+    "tag": "Geography • 29-Dec-2026",
+    "date": "29-Dec-2026",
+    "headline": "Kerala Forest Department Steps Up Vigil After Leopard Sighting",
+    "summary": "The Kerala Forest Department has stepped up intensive vigil and deployed camera traps following verified leopard sighting reports in Panunda, Kannur. Rapid response teams are monitoring wildlife corridors as human-wildlife conflicts escalate near fringe forest settlements. Habitat fragmentation and shrinking prey bases often drive apex predators closer to agrarian human habitations during late evening hours. Such localized mitigation measures are critical for ensuring community safety and wildlife conservation in Western Ghats zones.",
+    "word_count": 72,
+    "image_url": "",
+    "source": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/kerala/forest-dept-steps-up-vigil-after-leopard-sighting-report-at-panunda-in-kannur/article71865920.ece",
+    "quizQ": "Consider the following statements regarding the Western Ghats:\n1. It is recognized as one of the global biodiversity hotspots.\n2. It traverses through Gujarat, Maharashtra, Goa, Karnataka, Kerala, and Tamil Nadu.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Both statements accurately describe the ecological status and geographical spread of the Western Ghats range."
+  },
+  {
+    "id": "29-dec-2026-5703099488a3",
+    "type": "STATIC",
+    "category": "GEOGRAPHY",
+    "tag": "Geography • 29-Dec-2026",
+    "date": "29-Dec-2026",
+    "headline": "Dedicated Land Acquisition Unit Sanctioned for Vizhinjam Port",
+    "summary": "The Kerala government has sanctioned a dedicated land acquisition unit specifically tailored to expedite infrastructural expansion at the Vizhinjam International Seaport. Previously, land clearances were delayed due to administrative overlap within multi-project bureaus. This strategic coastal hub possesses deep-draft capabilities essential for capturing transshipment cargo traffic along the international maritime route. Accelerating hinterland connectivity will firmly cement India’s maritime logistics footprint in the Arabian Sea.",
+    "word_count": 65,
+    "image_url": "",
+    "source": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/kerala/dedicated-land-acquisition-unit-sanctioned-for-vizhinjam-port/article71865159.ece",
+    "quizQ": "Consider the following statements regarding the Vizhinjam International Seaport:\n1. It is an all-weather deep-water transshipment terminal located in Kerala.\n2. It is situated along the crucial international East-West shipping route.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Both statements correctly highlight the strategic geographical and navigational advantages of the Vizhinjam Port."
+  },
+  {
+    "id": "29-dec-2026-f0a5f050b689",
+    "type": "STATIC",
+    "category": "HISTORY",
+    "tag": "History • 29-Dec-2026",
+    "date": "29-Dec-2026",
+    "headline": "Parliamentary Discourse Revisits Historical Tribal Contributions",
+    "summary": "Intense parliamentary debates in the Lok Sabha invoked historical narratives regarding tribal resistance against colonial exploitation and land displacement. Lawmakers highlighted the immense sacrifices made by indigenous freedom fighters during British rule who defended their ancestral jal, jangal, and zameen. Historians note that tribal uprisings like the Santhal Hul and Munda Ulgulan laid the bedrock for modern agrarian rights. Preserving this historical legacy remains integral to understanding India's freedom struggle.",
+    "word_count": 70,
+    "image_url": "",
+    "source": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+    "quizQ": "Consider the following pairs of tribal uprisings and their leaders during the British era:\n1. Munda Ulgulan: Birsa Munda\n2. Santhal Rebellion: Sidhu and Kanhu Murmu\nWhich of the pairs given above is/are correctly matched?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Both pairs correctly associate major historical tribal uprisings with their prominent leaders."
+  },
+  {
+    "id": "29-dec-2026-a985d8cfba97",
+    "type": "STATIC",
+    "category": "HISTORY",
+    "tag": "History • 29-Dec-2026",
+    "date": "29-Dec-2026",
+    "headline": "Historical Evolution of Banking Legislation Examined by RBI",
+    "summary": "Marking the release of its annual banking report, financial historians have revisited the enactment of the Banking Regulation Act of 1949 and the RBI Act of 1934. These foundational legislations transformed colonial-era financial institutions into a robust developmental banking apparatus suited for a sovereign republic. Section 36(2) of the BR Act specifically empowered the central bank to monitor financial stability and structural trends. This regulatory evolution safeguarded India from global financial shocks over decades.",
+    "word_count": 74,
+    "image_url": "",
+    "source": "RBI Press Releases",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+    "quizQ": "Consider the following statements regarding the Banking Regulation Act, 1949:\n1. Originally enacted as the Banking Companies Act, 1949, it was later amended.\n2. It provides the Reserve Bank of India with regulatory powers over commercial and cooperative banks.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Both statements accurately describe the legislative history and regulatory authority established by the Banking Regulation Act, 1949."
+  },
+  {
+    "id": "29-dec-2026-29e35f354f97",
+    "type": "STATIC",
+    "category": "S&T",
+    "tag": "S&T • 29-Dec-2026",
+    "date": "29-Dec-2026",
+    "headline": "ISRO Conducts Rigorous Environmental Tests for Gaganyaan Module",
+    "summary": "The Indian Space Research Organisation has successfully completed crucial environmental test phases for the Gaganyaan Orbital Module. These rigorous evaluations confirm the integrated mechanical and thermal functioning of all life-support systems under simulated launch and on-orbit conditions. Simulating extreme acoustic, vibration, and thermal fluctuations ensures maximum safety for human spaceflight crew members. This milestone underscores India's steady progress toward achieving indigenous crewed orbital space capability.",
+    "word_count": 65,
+    "image_url": "",
+    "source": "The Hindu",
+    "url": "https://www.thehindu.com/sci-tech/science/gaganyaan-mission-isro-conducts-environ-tests-for-orbital-module/article71865354.ece",
+    "quizQ": "Consider the following statements regarding the Gaganyaan Mission:\n1. It is India's maiden human spaceflight mission aiming to send astronauts into low Earth orbit.\n2. The orbital module will be launched using ISRO's LVM3 heavy-lift rocket.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Both statements accurately describe the objective and launch vehicle for ISRO's Gaganyaan human spaceflight mission."
+  },
+  {
+    "id": "29-dec-2026-63f564c2251c",
+    "type": "STATIC",
+    "category": "S&T",
+    "tag": "S&T • 29-Dec-2026",
+    "date": "29-Dec-2026",
+    "headline": "CERT-In Issues Urgent Security Advisory for Apple Devices",
+    "summary": "The Indian Computer Emergency Response Team has issued a high-severity cyber security advisory warning users of critical vulnerabilities in Apple iPhones and iPads. The flaw affects software versions older than iOS and iPadOS 27.3.1, potentially allowing remote attackers to execute arbitrary code. CERT-In mandates immediate patch updates to secure enterprise and personal data against advanced persistent threats. Prompt vulnerability management remains critical for strengthening India's national cybersecurity architecture.",
+    "word_count": 68,
+    "image_url": "",
+    "source": "The Hindu",
+    "url": "https://www.thehindu.com/sci-tech/technology/cert-in-warns-of-apple-vulnerability-for-second-time-in-a-week/article71865753.ece",
+    "quizQ": "Consider the following statements regarding CERT-In:\n1. It is the national nodal agency authorized under the Information Technology Act, 2000 to combat cyber security incidents.\n2. It operates under the administrative control of the Ministry of Electronics and Information Technology.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Both statements correctly define the statutory backing and administrative jurisdiction of CERT-In in India."
+  },
+  {
+    "id": "29-dec-2026-a636055eef0e",
+    "type": "CA",
+    "category": "CURRENT_AFFAIRS",
+    "tag": "Current Affairs • 29-Dec-2026",
+    "date": "29-Dec-2026",
+    "headline": "PM Modi Urges States to Leverage FTAs at Chief Secretaries Meet",
+    "summary": "Prime Minister Narendra Modi urged State Chief Secretaries to aggressively tap into economic opportunities unlocked by recent Free Trade Agreements. Chairing a high-level administrative review, he emphasized adopting a 'whole-of-government' approach to amplify export competitiveness and attract foreign direct investment. Discussions also focused on coordinated policy interventions to combat drug abuse through grassroots societal participation. Strategic Centre-State synergy is vital to meeting India's long-term economic growth targets.",
+    "word_count": 67,
+    "image_url": "",
+    "source": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece",
+    "quizQ": "Consider the following statements regarding Free Trade Agreements (FTAs):\n1. FTAs are international treaties that reduce or eliminate trade barriers like tariffs between participating nations.\n2. In India, foreign trade policy and FTA negotiations are primarily spearheaded by the Ministry of Commerce and Industry.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: C) Both 1 and 2 — Both statements accurately describe the definition of FTAs and the nodal ministry handling trade negotiations in India."
+  },
+  {
+    "id": "29-dec-2026-09f43c65d01d",
+    "type": "CA",
+    "category": "CURRENT_AFFAIRS",
+    "tag": "Current Affairs • 29-Dec-2026",
+    "date": "29-Dec-2026",
+    "headline": "Adilabad Fertilizer Sales Drop Highlighted as Replicable Governance Model",
+    "summary": "The Jal Shakti Ministry has identified Telangana's Adilabad district as a benchmark model following a remarkable 26.4% fall in chemical fertilizer sales. District administrators achieved this reduction by implementing a rigorous three-pronged 'sell right, apply right, grow right' administrative approach. Better monitoring effectively prevented fertilizer diversion to non-agricultural uses while encouraging judicious nutrient management among farmers. This sustainable agricultural model successfully prevents soil degradation and protects groundwater tables.",
+    "word_count": 68,
+    "image_url": "",
+    "source": "The Hindu",
+    "url": "https://www.thehindu.com/news/national/telangana/jal-shakti-ministry-identifies-adilabads-264-fall-in-fertilizer-sales-as-a-replicable-model/article71864508.ece",
+    "quizQ": "Consider the following statements regarding sustainable agriculture practices in India:\n1. Excessive use of chemical fertilizers can lead to soil salinity and groundwater contamination.\n2. Nutrient Based Subsidy (NBS) regime covers urea to ensure balanced fertilization across farms.\nWhich of the statements given above is/are correct?",
+    "quizOptions": [
+      "A) 1 only",
+      "B) 2 only",
+      "C) Both 1 and 2",
+      "D) Neither 1 nor 2"
+    ],
+    "quizA": "Correct: A) 1 only — Urea is kept outside the Nutrient Based Subsidy (NBS) regime and is sold at statutory controlled prices, making statement 2 incorrect."
+  },
+  {
     "id": "27-dec-2026-c00256b0f9e4",
     "type": "STATIC",
     "category": "POLITY",
