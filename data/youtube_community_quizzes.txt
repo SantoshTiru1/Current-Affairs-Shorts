@@ -3,110 +3,110 @@ Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Calcutta High Court Directs DIG CID to Probe Encounter]
-Question (max 250 chars): Consider the following statements regarding judicial inquiries into police encounters: 1. The Supreme Court has laid down mandatory guidelines for probing police encounters. 2. Magisterial inquiry is compulsory in all cases of deaths caused by p
+QUIZ #1 [POLITY — Home Minister Chairs Mahanadi Water Sharing Talks Between Odisha And Chhattisgarh]
+Question (max 250 chars): Consider the following statements regarding inter-state water dispute resolution in India: 1. The Inter-State River Water Disputes Act empowers the Central Government to set up tribunals for adjudication. 2. Article 262 of the Constitution of In
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately reflect the legal safeguards and Supreme Court mandates governing police encounters and custodial deaths in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Article 262 excludes Supreme Court jurisdiction over inter-state water disputes, and Parliament enacted the ISRWD Act to establish adjudication tribunals.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Parliamentary Debate on Tribal Rights Highlights Adivasi Identity]
-Question (max 250 chars): Consider the following statements regarding the Fifth Schedule of the Indian Constitution: 1. It contains provisions regarding the administration and control of Scheduled Areas in any State other than Assam, Meghalaya, Tripura, and Mizoram. 2. T
+QUIZ #2 [POLITY — Lok Sabha Debates Tribal Rights, Land Acquisition, And Reservation Policies]
+Question (max 250 chars): Consider the following statements regarding the Fifth Schedule of the Indian Constitution: 1. It contains provisions for the administration and control of Scheduled Areas in any State other than Assam, Meghalaya, Tripura, and Mizoram. 2. The Gov
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the constitutional provisions and reporting requirements under the Fifth Schedule.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately outline the constitutional mandate of the Fifth Schedule and gubernatorial reporting requirements.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — RBI Releases Annual Statistical Tables Relating to Indian Banks]
-Question (max 250 chars): Consider the following statements regarding the Reserve Bank of India publications: 1. 'Statistical Tables Relating to Banks in India' is published annually by the RBI. 2. It provides entity-wise details on assets and liabilities of commercial a
+QUIZ #3 [ECONOMICS — Thermal Power Plants Report Coal Stocks Rising To 27.2 Million Tonnes]
+Question (max 250 chars): Consider the following statements regarding India's thermal coal sector: 1. Thermal power plants account for the largest share of domestic coal consumption in India. 2. Central Electricity Authority guidelines mandate specific minimum stock norm
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly describe the scope and publication frequency of the RBI's banking statistics report.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Thermal power is the primary consumer of domestic coal, and CEA establishes strict inventory guidelines to prevent shortages.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — Thermal Power Plant Coal Stocks Rise While Critical Units Decline]
-Question (max 250 chars): Consider the following statements regarding India's thermal power sector: 1. Coal is the primary source of fuel for thermal power generation in India. 2. Plant Load Factor (PLF) measures the capacity utilization of a power plant over a specified
+QUIZ #4 [ECONOMICS — RBI Releases Statistical Tables Relating To Banks In India For 2025-26]
+Question (max 250 chars): Consider the following statements regarding RBI statutory publications: 1. The Report on Trend and Progress of Banking in India is published in statutory compliance with the Banking Regulation Act, 1949. 2. Scheduled commercial banks are statuto
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly define fundamental concepts related to thermal power generation and capacity metrics in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe statutory requirements governing banking regulation and monetary management in India.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Kerala Forest Department Steps Up Vigil After Leopard Sighting]
-Question (max 250 chars): Consider the following statements regarding the Western Ghats: 1. It is recognized as one of the global biodiversity hotspots. 2. It traverses through Gujarat, Maharashtra, Goa, Karnataka, Kerala, and Tamil Nadu. Which of the statements given ab
+QUIZ #5 [GEOGRAPHY — High Court Panel Flags Persistence Of Illegal Coal Mining In Meghalaya]
+Question (max 250 chars): Consider the following statements regarding Meghalaya's geography and mining: 1. Rat-hole mining involves excavating very small narrow tunnels to extract coal deposits common in tertiary coalfields. 2. The National Green Tribunal banned rat-hole
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the ecological status and geographical spread of the Western Ghats range.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly explain the nature of rat-hole mining and the environmental rationale behind its judicial prohibition.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Dedicated Land Acquisition Unit Sanctioned for Vizhinjam Port]
-Question (max 250 chars): Consider the following statements regarding the Vizhinjam International Seaport: 1. It is an all-weather deep-water transshipment terminal located in Kerala. 2. It is situated along the crucial international East-West shipping route. Which of th
+QUIZ #6 [GEOGRAPHY — Kashmir Valanches Threaten Lives As Authorities Step Up Rescue Operations]
+Question (max 250 chars): Consider the following statements regarding avalanche formation in the Himalayas: 1. Rapid accumulation of fresh snow combined with strong winds significantly increases slab avalanche risks. 2. The Snow and Avalanche Study Establishment (SASE) f
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly highlight the strategic geographical and navigational advantages of the Vizhinjam Port.
+Explanation (shown after voting): Correct: A) 1 only — SASE is a premier laboratory under the Defence Research and Development Organisation (DRDO), not ISRO.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — Parliamentary Discourse Revisits Historical Tribal Contributions]
-Question (max 250 chars): Consider the following pairs of tribal uprisings and their leaders during the British era: 1. Munda Ulgulan: Birsa Munda 2. Santhal Rebellion: Sidhu and Kanhu Murmu Which of the pairs given above is/are correctly matched?
+QUIZ #7 [HISTORY — Bihar Chief Minister To Hold Historic Cabinet Meeting Outside Patna In Vaishali]
+Question (max 250 chars): Consider the following statements regarding ancient Vaishali: 1. It was the capital of the Licchavi clan and is recognized as one of the earliest examples of a republican form of government. 2. Lord Mahavira was born in Kundalagrama near Vaishal
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both pairs correctly associate major historical tribal uprisings with their prominent leaders.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Vaishali was the center of the Vajjika League governed by the Licchavis, and Mahavira's birthplace is traditionally placed near Vaishali.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Historical Evolution of Banking Legislation Examined by RBI]
-Question (max 250 chars): Consider the following statements regarding the Banking Regulation Act, 1949: 1. Originally enacted as the Banking Companies Act, 1949, it was later amended. 2. It provides the Reserve Bank of India with regulatory powers over commercial and coo
+QUIZ #8 [HISTORY — Parliamentary Debate Recalls Historical Tribal Contributions And Social Reforms]
+Question (max 250 chars): Consider the following historical tribal uprisings in British India: 1. The Santhal Hul (1855-56) was led by figures like Sidhu and Kanhu Murmu against oppressive zamindars and moneylenders. 2. The Munda Ulgulan was led by Birsa Munda in the Cho
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the legislative history and regulatory authority established by the Banking Regulation Act, 1949.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both the Santhal rebellion and Birsa Munda's Ulgulan are landmark historical resistance movements against colonial and feudal exploitation.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — ISRO Conducts Rigorous Environmental Tests for Gaganyaan Module]
-Question (max 250 chars): Consider the following statements regarding the Gaganyaan Mission: 1. It is India's maiden human spaceflight mission aiming to send astronauts into low Earth orbit. 2. The orbital module will be launched using ISRO's LVM3 heavy-lift rocket. Whic
+QUIZ #9 [S&T — Government Introduces Design Amendment Bill To Strengthen Intellectual Property]
+Question (max 250 chars): Consider the following statements regarding the intellectual property regime in India: 1. Industrial designs in India are legally protected under the Designs Act, 2000. 2. The Controller General of Patents, Designs and Trade Marks administers th
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the objective and launch vehicle for ISRO's Gaganyaan human spaceflight mission.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Industrial designs are governed by the Designs Act, 2000, and administered by the CGPDTM under the DPIIT, Ministry of Commerce and Industry.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — CERT-In Issues Urgent Security Advisory for Apple Devices]
-Question (max 250 chars): Consider the following statements regarding CERT-In: 1. It is the national nodal agency authorized under the Information Technology Act, 2000 to combat cyber security incidents. 2. It operates under the administrative control of the Ministry of 
+QUIZ #10 [S&T — Aadhaar Mobile Application Crosses Ten Crore Downloads Milestone]
+Question (max 250 chars): Consider the following statements regarding the Unique Identification Authority of India (UIDAI): 1. UIDAI is a statutory authority established under the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 20
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly define the statutory backing and administrative jurisdiction of CERT-In in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — UIDAI was established as a statutory body under the 2016 Aadhaar Act and operates under MeitY.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — PM Modi Urges States to Leverage FTAs at Chief Secretaries Meet]
-Question (max 250 chars): Consider the following statements regarding Free Trade Agreements (FTAs): 1. FTAs are international treaties that reduce or eliminate trade barriers like tariffs between participating nations. 2. In India, foreign trade policy and FTA negotiatio
+QUIZ #11 [CURRENT_AFFAIRS — Nasha Mukt Bharat Abhiyaan Reaches Over 36 Crore Citizens Nationwide]
+Question (max 250 chars): Consider the following statements regarding the Nasha Mukt Bharat Abhiyaan (NMBA): 1. It is implemented by the Ministry of Social Justice and Empowerment in select vulnerable districts across India. 2. The campaign relies entirely on law enforce
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the definition of FTAs and the nodal ministry handling trade negotiations in India.
+Explanation (shown after voting): Correct: A) 1 only — NMBA focuses primarily on mass awareness, higher education institutional outreach, and counseling rather than solely relying on police enforcement.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — Adilabad Fertilizer Sales Drop Highlighted as Replicable Governance Model]
-Question (max 250 chars): Consider the following statements regarding sustainable agriculture practices in India: 1. Excessive use of chemical fertilizers can lead to soil salinity and groundwater contamination. 2. Nutrient Based Subsidy (NBS) regime covers urea to ensur
+QUIZ #12 [CURRENT_AFFAIRS — Tobacco Board Amendment Bill Proposes Enhanced Farmer Representation In Parliament]
+Question (max 250 chars): Consider the following statements regarding the Tobacco Board of India: 1. It is a statutory body established under the Tobacco Board Act, 1975. 2. The Board functions under the administrative control of the Ministry of Agriculture and Farmers W
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Urea is kept outside the Nutrient Based Subsidy (NBS) regime and is sold at statutory controlled prices, making statement 2 incorrect.
+Explanation (shown after voting): Correct: A) 1 only — The Tobacco Board functions under the Ministry of Commerce and Industry, not the Ministry of Agriculture.
 ------------------------------------------------------------------------
