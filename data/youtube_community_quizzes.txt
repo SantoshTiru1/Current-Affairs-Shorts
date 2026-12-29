@@ -1,112 +1,112 @@
-YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (29-Dec-2026)
+YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (30-Dec-2026)
 Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Home Minister Chairs Mahanadi Water Sharing Talks Between Odisha And Chhattisgarh]
-Question (max 250 chars): Consider the following statements regarding inter-state water dispute resolution in India: 1. The Inter-State River Water Disputes Act empowers the Central Government to set up tribunals for adjudication. 2. Article 262 of the Constitution of In
+QUIZ #1 [POLITY — NHRC Takes Suo Motu Cognizance of Kamjong Militant Attack]
+Question (max 250 chars): Consider the following statements regarding the National Human Rights Commission (NHRC): 1. It is a constitutional body established under Article 356 of the Constitution. 2. Its chairperson must be a former Chief Justice of India or a Supreme Co
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Article 262 excludes Supreme Court jurisdiction over inter-state water disputes, and Parliament enacted the ISRWD Act to establish adjudication tribunals.
+Explanation (shown after voting): Correct: B) 2 only — NHRC is a statutory body established under the Protection of Human Rights Act, 1993, not a constitutional body.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Lok Sabha Debates Tribal Rights, Land Acquisition, And Reservation Policies]
-Question (max 250 chars): Consider the following statements regarding the Fifth Schedule of the Indian Constitution: 1. It contains provisions for the administration and control of Scheduled Areas in any State other than Assam, Meghalaya, Tripura, and Mizoram. 2. The Gov
+QUIZ #2 [POLITY — Parliament Passes National Anti-Doping Amendment Bill 2026]
+Question (max 250 chars): Consider the following statements: 1. The National Anti-Doping Agency (NADA) in India functions under the Ministry of Youth Affairs and Sports. 2. NADA was established as a statutory body under the National Anti-Doping Act. Which of the statemen
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately outline the constitutional mandate of the Fifth Schedule and gubernatorial reporting requirements.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements regarding NADA's administrative ministry and statutory backing are correct.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — Thermal Power Plants Report Coal Stocks Rising To 27.2 Million Tonnes]
-Question (max 250 chars): Consider the following statements regarding India's thermal coal sector: 1. Thermal power plants account for the largest share of domestic coal consumption in India. 2. Central Electricity Authority guidelines mandate specific minimum stock norm
+QUIZ #3 [ECONOMICS — RBI to Conduct 14-Day Variable Rate Repo Auction]
+Question (max 250 chars): Consider the following statements regarding Variable Rate Repo (VRR) auctions: 1. VRR auctions are conducted by RBI to absorb excess liquidity from the banking system. 2. The interest rate in a VRR auction is determined through market bidding. W
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Thermal power is the primary consumer of domestic coal, and CEA establishes strict inventory guidelines to prevent shortages.
+Explanation (shown after voting): Correct: B) 2 only — VRR injects liquidity while Variable Rate Reverse Repo absorbs it; repo rates are determined via competitive bidding.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — RBI Releases Statistical Tables Relating To Banks In India For 2025-26]
-Question (max 250 chars): Consider the following statements regarding RBI statutory publications: 1. The Report on Trend and Progress of Banking in India is published in statutory compliance with the Banking Regulation Act, 1949. 2. Scheduled commercial banks are statuto
+QUIZ #4 [ECONOMICS — Atal Pension Yojana Crosses Ten Crore Total Enrollments]
+Question (max 250 chars): Consider the following statements regarding Atal Pension Yojana (APY): 1. It is open to all Indian citizens aged between 18 and 40 years having a bank account. 2. The Central Government co-contributes 50% of the total contribution for eligible s
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe statutory requirements governing banking regulation and monetary management in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the eligibility criteria and government co-contribution provisions of APY.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — High Court Panel Flags Persistence Of Illegal Coal Mining In Meghalaya]
-Question (max 250 chars): Consider the following statements regarding Meghalaya's geography and mining: 1. Rat-hole mining involves excavating very small narrow tunnels to extract coal deposits common in tertiary coalfields. 2. The National Green Tribunal banned rat-hole
+QUIZ #5 [GEOGRAPHY — Mines Ministry Launches Third Phase of Limestone Block Auctions]
+Question (max 250 chars): Consider the following statements regarding Limestone in India: 1. Limestone is a sedimentary rock primarily composed of calcium carbonate. 2. Rajasthan and Madhya Pradesh are among the leading producers of limestone in India. Which of the state
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly explain the nature of rat-hole mining and the environmental rationale behind its judicial prohibition.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly identify the chemical composition and major producing states of limestone in India.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Kashmir Valanches Threaten Lives As Authorities Step Up Rescue Operations]
-Question (max 250 chars): Consider the following statements regarding avalanche formation in the Himalayas: 1. Rapid accumulation of fresh snow combined with strong winds significantly increases slab avalanche risks. 2. The Snow and Avalanche Study Establishment (SASE) f
+QUIZ #6 [GEOGRAPHY — Construction of Bitumen Road Atop Alleri Hillock Begins]
+Question (max 250 chars): Consider the following statements regarding hill roads and terrain engineering in India: 1. Bitumen is a petroleum byproduct widely used as a binder in flexible road pavements. 2. PMGSY focuses exclusively on urban arterial corridors rather than
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — SASE is a premier laboratory under the Defence Research and Development Organisation (DRDO), not ISRO.
+Explanation (shown after voting): Correct: A) 1 only — PMGSY specifically focuses on connecting unconnected rural and habitated habitations, making statement 2 incorrect.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — Bihar Chief Minister To Hold Historic Cabinet Meeting Outside Patna In Vaishali]
-Question (max 250 chars): Consider the following statements regarding ancient Vaishali: 1. It was the capital of the Licchavi clan and is recognized as one of the earliest examples of a republican form of government. 2. Lord Mahavira was born in Kundalagrama near Vaishal
+QUIZ #7 [HISTORY — Lok Sabha Speaker Releases Commemorative Postage Stamp on K. R. Malkani]
+Question (max 250 chars): Consider the following statements regarding the history of postal stamps in Independent India: 1. The first commemorative postage stamp of independent India was issued in November 1947 depicting the Tricolour. 2. The Department of Posts function
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Vaishali was the center of the Vajjika League governed by the Licchavis, and Mahavira's birthplace is traditionally placed near Vaishali.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements regarding the historical issuance of India's first stamp and administrative ministry are correct.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Parliamentary Debate Recalls Historical Tribal Contributions And Social Reforms]
-Question (max 250 chars): Consider the following historical tribal uprisings in British India: 1. The Santhal Hul (1855-56) was led by figures like Sidhu and Kanhu Murmu against oppressive zamindars and moneylenders. 2. The Munda Ulgulan was led by Birsa Munda in the Cho
+QUIZ #8 [HISTORY — President Graces Biju Patnaik University Convocation Ceremony]
+Question (max 250 chars): Consider the following statements regarding Biju Patnaik: 1. He was a legendary freedom fighter who participated in the Quit India Movement and flew Indonesian leaders to safety. 2. He served as the Chief Minister of Odisha.  Which of the statem
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both the Santhal rebellion and Birsa Munda's Ulgulan are landmark historical resistance movements against colonial and feudal exploitation.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately highlight Biju Patnaik's heroic aviation role during freedom struggle and his tenure as Odisha CM.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — Government Introduces Design Amendment Bill To Strengthen Intellectual Property]
-Question (max 250 chars): Consider the following statements regarding the intellectual property regime in India: 1. Industrial designs in India are legally protected under the Designs Act, 2000. 2. The Controller General of Patents, Designs and Trade Marks administers th
+QUIZ #9 [S&T — Atal Innovation Mission Transforms School Education Systems]
+Question (max 250 chars): Consider the following statements regarding Atal Innovation Mission (AIM): 1. AIM is a flagship initiative set up by the NITI Aayog to promote a culture of innovation and entrepreneurship. 2. Atal Tinkering Labs are established primarily to impa
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Industrial designs are governed by the Designs Act, 2000, and administered by the CGPDTM under the DPIIT, Ministry of Commerce and Industry.
+Explanation (shown after voting): Correct: A) 1 only — Atal Tinkering Labs target school students to foster innovation, not undergraduate medical research.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — Aadhaar Mobile Application Crosses Ten Crore Downloads Milestone]
-Question (max 250 chars): Consider the following statements regarding the Unique Identification Authority of India (UIDAI): 1. UIDAI is a statutory authority established under the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 20
+QUIZ #10 [S&T — RBI Issues Updated Digital Banking Channels Authorisation Directions]
+Question (max 250 chars): Consider the following statements regarding the Reserve Bank of India's regulatory powers over digital banking: 1. RBI issues master directions on digital banking channels under the Banking Regulation Act, 1949 and RBI Act, 1934. 2. Regional Rur
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — UIDAI was established as a statutory body under the 2016 Aadhaar Act and operates under MeitY.
+Explanation (shown after voting): Correct: A) 1 only — RBI regulates digital banking across commercial, cooperative, and regional rural banks alike, making statement 2 incorrect.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — Nasha Mukt Bharat Abhiyaan Reaches Over 36 Crore Citizens Nationwide]
-Question (max 250 chars): Consider the following statements regarding the Nasha Mukt Bharat Abhiyaan (NMBA): 1. It is implemented by the Ministry of Social Justice and Empowerment in select vulnerable districts across India. 2. The campaign relies entirely on law enforce
+QUIZ #11 [CURRENT_AFFAIRS — CAQM Chair Reviews Air Quality Action Plans for Delhi-NCR]
+Question (max 250 chars): Consider the following statements regarding the Commission for Air Quality Management (CAQM): 1. CAQM is a statutory body established for airshed management in Delhi-National Capital Region and adjoining areas. 2. It supersedes state pollution c
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — NMBA focuses primarily on mass awareness, higher education institutional outreach, and counseling rather than solely relying on police enforcement.
+Explanation (shown after voting): Correct: A) 1 only — CAQM has jurisdiction focused on NCR and adjoining areas, and does not supersede state boards nationwide.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — Tobacco Board Amendment Bill Proposes Enhanced Farmer Representation In Parliament]
-Question (max 250 chars): Consider the following statements regarding the Tobacco Board of India: 1. It is a statutory body established under the Tobacco Board Act, 1975. 2. The Board functions under the administrative control of the Ministry of Agriculture and Farmers W
+QUIZ #12 [CURRENT_AFFAIRS — Union Minister Reviews Pradhan Mantri Awas Yojana Urban Progress]
+Question (max 250 chars): Consider the following statements regarding Pradhan Mantri Awas Yojana-Urban (PMAY-U): 1. It is implemented by the Ministry of Housing and Urban Affairs. 2. The scheme provides central assistance to beneficiaries under verticals including Credit
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The Tobacco Board functions under the Ministry of Commerce and Industry, not the Ministry of Agriculture.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately detail the implementing ministry and operational verticals of the PMAY-Urban scheme.
 ------------------------------------------------------------------------
