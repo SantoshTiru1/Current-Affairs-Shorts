@@ -1,112 +1,112 @@
-YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (30-Dec-2026)
+YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (31-Dec-2026)
 Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — National Human Rights Commission Takes Suo Motu Cognizance of Manipur Violence]
-Question (max 250 chars): Consider the following statements regarding the National Human Rights Commission (NHRC): 1. It is a constitutional body established under Article 323 of the Constitution of India. 2. It has the power to suo motu inquire into any violation of hum
+QUIZ #1 [POLITY — Union Ministry launches Smile‑Bhrikshavritti scheme for beggar rehabilitation in Puducherry]
+Question (max 250 chars): Consider the following statements: 1. The Smile‑Bhrikshavritti scheme is administered by the Ministry of Social Justice and Empowerment. 2. The scheme allocates ₹9.06 million for 150 beneficiaries in Puducherry. Which of the statements given abo
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — NHRC is a statutory body established under the Protection of Human Rights Act, 1993, not a constitutional body.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — The scheme is under the Ministry of Social Justice and Empowerment and the allocation of ₹9.06 million targets 150 beneficiaries.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Parliament Passes National Anti-Doping Amendment Bill to Ensure Clean Sports]
-Question (max 250 chars): Consider the following statements: 1. The National Anti-Doping Agency (NADA) is an autonomous body under the Ministry of Youth Affairs and Sports. 2. The National Anti-Doping Act gives NADA statutory powers for independent anti-doping rule viola
+QUIZ #2 [POLITY — Parliamentary Question raised on gender disparity in Indian education system]
+Question (max 250 chars): Consider the following statements: 1. The parliamentary question pertained to gender disparity in education. 2. The Ministry cited a 4.2% enrolment gap for secondary education in 2025‑26. Which of the statements given above is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the institutional status and statutory backing of NADA in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — The question addressed gender disparity and the Ministry quoted a 4.2% gap.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — Atal Pension Yojana Crosses Historic Milestone of Ten Crore Subscriptions]
-Question (max 250 chars): Consider the following statements regarding the Atal Pension Yojana (APY): 1. It is open to all Indian citizens between the age of 18 and 40 years having a bank account. 2. The minimum guaranteed pension under APY ranges from Rs. 1,000 to Rs. 5,
+QUIZ #3 [ECONOMICS — RBI releases December 2026 Financial Stability Report highlighting systemic risks]
+Question (max 250 chars): Consider the following statements: 1. The RBI's Financial Stability Report observed a 3.8% increase in non‑performing assets. 2. It advised strengthening stress‑testing for large financial institutions. Which of the statements given above is/are
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — APY is targeted at all bank account holders aged 18-40, offering guaranteed monthly pensions from Rs. 1,000 to Rs. 5,000.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both observations are highlighted in the report.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — Reserve Bank of India Announces Fourteen Day Variable Rate Repo Auction]
-Question (max 250 chars): Consider the following statements regarding the Liquidity Adjustment Facility (LAF): 1. Variable Rate Repo auctions are conducted by RBI to absorb excess liquidity from the banking system. 2. LAF is a key monetary policy tool used to manage day-
+QUIZ #4 [ECONOMICS — RBI conducts 14‑day Variable Rate Repo auction with ₹1.5 lakh crore allotment]
+Question (max 250 chars): Consider the following statements: 1. The 14‑day VRR auction on 30 Dec 2026 allotted the full ₹1.5 lakh crore at 6.01%. 2. Total bids received amounted to ₹84,625 crore. Which of the statements given above is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — Variable Rate Repo injects liquidity, whereas Variable Rate Reverse Repo absorbs excess liquidity from the system.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both figures are stated in the RBI release.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Ministry of Mines Launches Third Phase of Limestone Block Auctions in Jammu]
-Question (max 250 chars): Consider the following statements regarding limestone deposits in India: 1. Limestone is a sedimentary rock primarily composed of calcium carbonate. 2. Major limestone producing states in India include Madhya Pradesh, Rajasthan, and Andhra Prade
+QUIZ #5 [GEOGRAPHY — India‑Sri Lanka joint operation intercepts 146 tonnes of subsidised urea shipment]
+Question (max 250 chars): Consider the following statements: 1. The DRI seized 146 tonnes of subsidised urea destined for Sri Lanka. 2. The urea was part of the PM Ujjwala‑Urea scheme. Which of the statements given above is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Limestone is a sedimentary rock rich in calcium carbonate, and MP, Rajasthan, and AP are leading producers.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are confirmed by the PIB release.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Construction of Bitumen Road Commences Atop Alleri Hillock in Vellore District]
-Question (max 250 chars): Consider the following statements regarding hill roads in peninsular India: 1. Vellore district lies within the physiographic zone of the Eastern Ghats. 2. Bitumen roads use petroleum byproduct asphalt as a binder for aggregate materials. Which 
+QUIZ #6 [GEOGRAPHY — Post‑New Year traffic restrictions imposed in Hyderabad to manage congestion]
+Question (max 250 chars): Consider the following statements: 1. Odd‑numbered vehicle plates faced restrictions from 6 pm to midnight on 31 Dec 2026. 2. The expected reduction in emissions was 12%. Which of the statements given above is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Vellore is framed by Eastern Ghat hill ranges, and bitumen roads utilize asphalt derived from petroleum refining.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both details are mentioned in the news item.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — Lok Sabha Speaker Releases Commemorative Postage Stamp Honoring K. R. Malkani]
-Question (max 250 chars): Consider the following statements regarding commemorative postal stamps in India: 1. The Department of Posts under the Ministry of Communications issues commemorative stamps. 2. Commemorative stamps are released to honor eminent personalities, h
+QUIZ #7 [HISTORY — Parliament debates legacy of Education Rights Act, 2009 on its 17th anniversary]
+Question (max 250 chars): Consider the following statements: 1. The Education Rights Act, 2009, is anchored in Article 21A of the Constitution. 2. India’s literacy rate increased to 78% by 2025. Which of the statements given above is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately reflect the mandate and purpose of commemorative postal stamps issued in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are affirmed in the parliamentary debate.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Kerala High Court Concludes Decades Long Land Reclamation Legal Battle]
-Question (max 250 chars): Consider the following statements regarding land tenure and judicial writs in India: 1. The right to property is a constitutional right under Article 300A of the Constitution. 2. High Courts issue writs under Article 226 for the enforcement of f
+QUIZ #8 [HISTORY — Centenary of the Indian National Congress celebrated with release of archival documents]
+Question (max 250 chars): Consider the following statements: 1. The digitised archive features minutes from the 1885 Surat session. 2. The portal is named ‘Congress Heritage Portal’. Which of the statements given above is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Property right is a constitutional right under Article 300A, and High Courts possess wide writ jurisdiction under Article 226.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both details are provided in the release.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — Union Minister Highlights Transformative Impact of Atal Innovation Mission Labs]
-Question (max 250 chars): Consider the following statements regarding the Atal Innovation Mission (AIM): 1. AIM is a flagship initiative set up by NITI Aayog to promote a culture of innovation and entrepreneurship. 2. Atal Tinkering Labs are established primarily in high
+QUIZ #9 [S&T — ISRO announces successful launch of Gaganyaan‑2 crewed mission prototype]
+Question (max 250 chars): Consider the following statements: 1. Gaganyaan‑2 placed a 7‑tonne module into a 400 km orbit. 2. The mission duration was 7 days. Which of the statements given above is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Atal Tinkering Labs are established in schools (grades 6-12), not higher educational institutions.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both parameters are stated in the ISRO release.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — NIFTEM Kundli Partners with Food Brand to Boost Processing Skill Development]
-Question (max 250 chars): Consider the following statements regarding NIFTEM: 1. It functions under the administrative control of the Ministry of Food Processing Industries. 2. It has been accorded the status of an Institution of National Importance. Which of the stateme
+QUIZ #10 [S&T — DRDO unveils indigenous hypersonic glide vehicle for strategic defence]
+Question (max 250 chars): Consider the following statements: 1. The DRDO HGV can travel at Mach 7 and cover 2,500 km. 2. It is compatible with the Agni‑V missile. Which of the statements given above is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — NIFTEM operates under the Ministry of Food Processing Industries and holds the status of an Institution of National Importance.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both capabilities are highlighted in the DRDO announcement.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — Commission for Air Quality Management Reviews Delhi NCR Scientific Action Plans]
-Question (max 250 chars): Consider the following statements regarding the Commission for Air Quality Management (CAQM): 1. It is a statutory body established for airshed management in National Capital Region and adjoining areas. 2. It supersedes all state pollution contr
+QUIZ #11 [CURRENT_AFFAIRS — India and ADB sign $139.55 million loan for urban service delivery in Puducherry]
+Question (max 250 chars): Consider the following statements: 1. The loan amount is $139.55 million for Puducherry’s urban services. 2. The agreement was signed between India and the World Bank. Which of the statements given above is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — CAQM is a statutory body for NCR air quality, but it coordinates with rather than entirely superseding state pollution boards.
+Explanation (shown after voting): Correct: A) 1 only — The loan is with ADB, not the World Bank.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — Saras Mela Bridges Artisan Tradition and Grassroots Women Entrepreneurship]
-Question (max 250 chars): Consider the following statements regarding the Saras Mela: 1. It is organized under the aegis of the Deendayal Antyodaya Yojana - National Rural Livelihoods Mission. 2. Its primary objective is to provide marketing platforms to rural women self
+QUIZ #12 [CURRENT_AFFAIRS — NABARD disburses ₹6 crore under Access and Benefit‑Sharing scheme for rural development]
+Question (max 250 chars): Consider the following statements: 1. NABARD’s ABS scheme has disbursed a total of ₹250.08 crore. 2. The latest tranche released was ₹6 crore. Which of the statements given above is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Saras Mela is backed by DAY-NRLM to showcase and market products crafted by rural women self-help groups.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both figures are stated in the PIB release.
 ------------------------------------------------------------------------
