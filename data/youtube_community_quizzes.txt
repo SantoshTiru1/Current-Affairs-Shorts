@@ -3,110 +3,110 @@ Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Union Ministry launches Smile‑Bhrikshavritti scheme for beggar rehabilitation in Puducherry]
-Question (max 250 chars): Consider the following statements: 1. The Smile‑Bhrikshavritti scheme is administered by the Ministry of Social Justice and Empowerment. 2. The scheme allocates ₹9.06 million for 150 beneficiaries in Puducherry. Which of the statements given abo
+QUIZ #1 [POLITY — Centre Forms Delimitation Commission Under Justice Satish Chandra Sharma]
+Question (max 250 chars): Consider the following statements regarding the Delimitation Commission: 1. Its orders can be challenged in any court of law. 2. The Chief Election Commissioner serves as an ex-officio member of the Commission. Which of the statements given abov
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — The scheme is under the Ministry of Social Justice and Empowerment and the allocation of ₹9.06 million targets 150 beneficiaries.
+Explanation (shown after voting): Correct: B) 2 only — Under the Delimitation Commission Act, orders issued by the Commission have the force of law and cannot be questioned in any court.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Parliamentary Question raised on gender disparity in Indian education system]
-Question (max 250 chars): Consider the following statements: 1. The parliamentary question pertained to gender disparity in education. 2. The Ministry cited a 4.2% enrolment gap for secondary education in 2025‑26. Which of the statements given above is/are correct?
+QUIZ #2 [POLITY — PIB Reviews Parliamentary Questions on Right to Education Implementation]
+Question (max 250 chars): Consider the following statements: 1. The Right to Education (RTE) Act guarantees free education up to secondary school level. 2. The 86th Constitutional Amendment Act inserted Article 21A into the Constitution. Which of the statements given abo
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — The question addressed gender disparity and the Ministry quoted a 4.2% gap.
+Explanation (shown after voting): Correct: B) 2 only — The RTE Act covers elementary education (ages 6-14), not secondary schooling.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — RBI releases December 2026 Financial Stability Report highlighting systemic risks]
-Question (max 250 chars): Consider the following statements: 1. The RBI's Financial Stability Report observed a 3.8% increase in non‑performing assets. 2. It advised strengthening stress‑testing for large financial institutions. Which of the statements given above is/are
+QUIZ #3 [ECONOMICS — RBI Releases December 2026 Financial Stability Report on System Resilience]
+Question (max 250 chars): Consider the following statements regarding the Financial Stability Report (FSR): 1. It is published biannually by the Reserve Bank of India. 2. It reflects the collective assessment of the Financial Stability and Development Council sub-committ
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both observations are highlighted in the report.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — The FSR is a biannual RBI publication capturing the FSDC sub-committee's systemic risk evaluations.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — RBI conducts 14‑day Variable Rate Repo auction with ₹1.5 lakh crore allotment]
-Question (max 250 chars): Consider the following statements: 1. The 14‑day VRR auction on 30 Dec 2026 allotted the full ₹1.5 lakh crore at 6.01%. 2. Total bids received amounted to ₹84,625 crore. Which of the statements given above is/are correct?
+QUIZ #4 [ECONOMICS — RBI Conducts 14-Day Variable Rate Repo Auction Infusing Liquidity]
+Question (max 250 chars): Consider the following statements regarding Variable Rate Repo (VRR) auctions: 1. They are conducted by RBI to inject liquidity into the banking system. 2. The interest rate is fixed beforehand by the Central Government. Which of the statements 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both figures are stated in the RBI release.
+Explanation (shown after voting): Correct: A) 1 only — VRR rates are discovered through market bidding auctions, not fixed by the government.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — India‑Sri Lanka joint operation intercepts 146 tonnes of subsidised urea shipment]
-Question (max 250 chars): Consider the following statements: 1. The DRI seized 146 tonnes of subsidised urea destined for Sri Lanka. 2. The urea was part of the PM Ujjwala‑Urea scheme. Which of the statements given above is/are correct?
-  Option 1: 1 only
-  Option 2: 2 only
-  Option 3: Both 1 and 2
-  Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are confirmed by the PIB release.
+QUIZ #5 [GEOGRAPHY — Karnataka Evaluates Harohalli as Fourth Site for Bengaluru Second Airport]
+Question (max 250 chars): Harohalli, recently discussed as a potential site for an aviation infrastructure project, is located in which Indian state?
+  Option 1: Tamil Nadu
+  Option 2: Kerala
+  Option 3: Karnataka
+  Option 4: Andhra Pradesh
+Explanation (shown after voting): Correct: C) Karnataka — Harohalli is being evaluated as a site near Bengaluru in Karnataka.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Post‑New Year traffic restrictions imposed in Hyderabad to manage congestion]
-Question (max 250 chars): Consider the following statements: 1. Odd‑numbered vehicle plates faced restrictions from 6 pm to midnight on 31 Dec 2026. 2. The expected reduction in emissions was 12%. Which of the statements given above is/are correct?
-  Option 1: 1 only
-  Option 2: 2 only
-  Option 3: Both 1 and 2
-  Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both details are mentioned in the news item.
+QUIZ #6 [GEOGRAPHY — ADB and India Sign $139.55 Million Loan for Puducherry Urban Services]
+Question (max 250 chars): Puducherry shares its territorial boundaries with which of the following states?
+  Option 1: Tamil Nadu, Kerala, and Andhra Pradesh
+  Option 2: Tamil Nadu, Karnataka, and Kerala
+  Option 3: Andhra Pradesh and Tamil Nadu only
+  Option 4: Tamil Nadu, Kerala, and Karnataka
+Explanation (shown after voting): Correct: A) Tamil Nadu, Kerala, and Andhra Pradesh — Puducherry's districts span across Tamil Nadu (Puducherry, Karaikal), Andhra Pradesh (Yanam), and Kerala (Mahé).
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — Parliament debates legacy of Education Rights Act, 2009 on its 17th anniversary]
-Question (max 250 chars): Consider the following statements: 1. The Education Rights Act, 2009, is anchored in Article 21A of the Constitution. 2. India’s literacy rate increased to 78% by 2025. Which of the statements given above is/are correct?
+QUIZ #7 [HISTORY — Postal Department Year-End Review Highlights Rich Philatelic Heritage Legacy]
+Question (max 250 chars): Consider the following statements regarding the history of postal services in modern India: 1. The first postage stamp in Asia was issued in Scinde (Sindh) in 1852. 2. The Indian Post Office Act was first enacted during Lord Dalhousie's tenure i
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are affirmed in the parliamentary debate.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are historically accurate milestones in the evolution of Indian postal administration.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Centenary of the Indian National Congress celebrated with release of archival documents]
-Question (max 250 chars): Consider the following statements: 1. The digitised archive features minutes from the 1885 Surat session. 2. The portal is named ‘Congress Heritage Portal’. Which of the statements given above is/are correct?
-  Option 1: 1 only
-  Option 2: 2 only
-  Option 3: Both 1 and 2
-  Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both details are provided in the release.
+QUIZ #8 [HISTORY — Cooperative Banking Regulations Rooted in Historical Banking Evolution]
+Question (max 250 chars): The Cooperative Credit Societies Act, which laid the foundation for the cooperative movement in British India, was enacted in which year?
+  Option 1: 1882
+  Option 2: 1904
+  Option 3: 1919
+  Option 4: 1935
+Explanation (shown after voting): Correct: B) 1904 — The first Cooperative Credit Societies Act was passed in 1904 during Lord Curzon's viceroyalty.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — ISRO announces successful launch of Gaganyaan‑2 crewed mission prototype]
-Question (max 250 chars): Consider the following statements: 1. Gaganyaan‑2 placed a 7‑tonne module into a 400 km orbit. 2. The mission duration was 7 days. Which of the statements given above is/are correct?
+QUIZ #9 [S&T — Kozhikode Health Department Issues High Alert Following Avian Influenza Outbreak]
+Question (max 250 chars): Consider the following statements regarding Avian Influenza (Bird Flu): 1. It is caused by an influenza type A virus. 2. Human infection occurs exclusively through mosquito bites. Which of the statements given above is/are correct?
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both parameters are stated in the ISRO release.
+Explanation (shown after voting): Correct: A) 1 only — Bird flu is caused by Influenza A viruses, spread via direct contact with infected birds, not mosquitoes.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — DRDO unveils indigenous hypersonic glide vehicle for strategic defence]
-Question (max 250 chars): Consider the following statements: 1. The DRDO HGV can travel at Mach 7 and cover 2,500 km. 2. It is compatible with the Agni‑V missile. Which of the statements given above is/are correct?
+QUIZ #10 [S&T — National Biodiversity Authority Distributes Rs 6 Crore Under Benefit-Sharing]
+Question (max 250 chars): Consider the following statements regarding the National Biodiversity Authority (NBA): 1. It is a statutory body established under the Biological Diversity Act, 2002. 2. It is headquartered in New Delhi. Which of the statements given above is/ar
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both capabilities are highlighted in the DRDO announcement.
+Explanation (shown after voting): Correct: A) 1 only — The NBA is a statutory body under the 2002 Act, but its headquarters is located in Chennai, Tamil Nadu.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — India and ADB sign $139.55 million loan for urban service delivery in Puducherry]
-Question (max 250 chars): Consider the following statements: 1. The loan amount is $139.55 million for Puducherry’s urban services. 2. The agreement was signed between India and the World Bank. Which of the statements given above is/are correct?
-  Option 1: 1 only
-  Option 2: 2 only
-  Option 3: Both 1 and 2
-  Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The loan is with ADB, not the World Bank.
+QUIZ #11 [CURRENT_AFFAIRS — DRI Intercepts 146,000 Kg of Subsidized Urea Being Smuggled to Sri Lanka]
+Question (max 250 chars): The Directorate of Revenue Intelligence (DRI) operates under which Union Ministry?
+  Option 1: Ministry of Home Affairs
+  Option 2: Ministry of Finance
+  Option 3: Ministry of Commerce and Industry
+  Option 4: Ministry of Agriculture and Farmers Welfare
+Explanation (shown after voting): Correct: B) Ministry of Finance — DRI is the apex intelligence organization of India for anti-smuggling, functioning under the Central Board of Indirect Taxes and Customs in the Ministry of Finance.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — NABARD disburses ₹6 crore under Access and Benefit‑Sharing scheme for rural development]
-Question (max 250 chars): Consider the following statements: 1. NABARD’s ABS scheme has disbursed a total of ₹250.08 crore. 2. The latest tranche released was ₹6 crore. Which of the statements given above is/are correct?
+QUIZ #12 [CURRENT_AFFAIRS — Puducherry Receives Funds Under SMILE Sub-Scheme for Beggary Rehabilitation]
+Question (max 250 chars): Consider the following statements regarding the SMILE scheme: 1. It is implemented by the Ministry of Social Justice and Empowerment. 2. It focuses exclusively on transgender welfare without addressing beggary. Which of the statements given abov
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both figures are stated in the PIB release.
+Explanation (shown after voting): Correct: A) 1 only — The SMILE scheme covers both transgender welfare and comprehensive rehabilitation for persons engaged in beggary.
 ------------------------------------------------------------------------
