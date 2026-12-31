@@ -3,110 +3,110 @@ Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Andhra Pradesh SHRC serves notice over child rights violations at Vijayawada observation home]
-Question (max 250 chars): Consider the following statements regarding the State Human Rights Commission (SHRC) under the Protection of Human Rights Act, 1993: 1. The SHRC can suo motu inquire into violation of human rights in respect of matters specified in List II and L
+QUIZ #1 [POLITY — P.C. Mody Relinquishes Charge as Rajya Sabha Secretary-General After Tenure]
+Question (max 250 chars): Consider the following statements regarding the Secretary-General of the Rajya Sabha: 1. The office is created under Article 98 of the Constitution of India. 2. The Secretary-General is appointed by the President of India on the advice of the Pr
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The Chairperson of a State Human Rights Commission must be a retired Chief Justice or a retired judge of a High Court, not a serving judge.
+Explanation (shown after voting): Correct: A) 1 only — The Secretary-General of the Rajya Sabha is appointed by the Chairman of the Rajya Sabha, not the President.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Ministry of Information and Broadcasting revokes broadcasting licence of Malayalam channel Reporter TV]
-Question (max 250 chars): Consider the following statements regarding the regulation of broadcasting in India: 1. The Cable Television Networks (Regulation) Act provides the statutory framework for operating television channels in India. 2. Satellite broadcasting license
+QUIZ #2 [POLITY — Andhra Pradesh SHRC Directs Police Inquiry Over Child Rights Violations]
+Question (max 250 chars): Consider the following statements about State Human Rights Commissions (SHRC): 1. SHRC is a statutory body constituted under the Protection of Human Rights Act, 1993. 2. The Chairperson and members of SHRC are appointed by the Governor. Which of
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Satellite broadcasting licenses are issued and regulated by the Ministry of Information and Broadcasting, not MeitY.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements regarding the statutory basis and appointment authority of SHRC are correct.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — RBI announces final redemption price and schedule for Sovereign Gold Bond 2018-19 Series-IV]
-Question (max 250 chars): Consider the following statements regarding Sovereign Gold Bonds (SGBs): 1. SGBs are issued by the Reserve Bank of India on behalf of the Government of India. 2. The bonds are eligible to be used as collateral for loans from banks and financial 
+QUIZ #3 [ECONOMICS — Reserve Bank of India Announces Final Redemption Price for Sovereign Gold Bonds]
+Question (max 250 chars): Consider the following statements regarding Sovereign Gold Bonds (SGBs): 1. SGBs are issued by the Reserve Bank of India on behalf of the Government of India. 2. The tenure of SGBs is fixed at eight years with an exit option from the fifth year.
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — SGBs are issued by RBI on behalf of the Centre and can be utilized as collateral for securing bank loans.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the issuance authority and tenure structure of Sovereign Gold Bonds.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — RBI establishes centralized digital repository for legacy FC-GPR filings on FIRMS portal]
-Question (max 250 chars): Consider the following statements regarding the Foreign Investment Reporting and Management System (FIRMS) portal: 1. It is a unified online platform designed to integrate reporting of foreign investments into India. 2. The portal is jointly man
+QUIZ #4 [ECONOMICS — RBI Imposes Monetary Penalty on Beed District Central Co-operative Bank]
+Question (max 250 chars): Consider the following statements regarding the Banking Regulation Act, 1949: 1. The provisions of the Act were made applicable to cooperative banks through an amendment in 1965. 2. The Reserve Bank of India lacks regulatory powers over state co
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The FIRMS portal is a centralized platform administered by the Reserve Bank of India, not SEBI or the Ministry of Finance.
+Explanation (shown after voting): Correct: A) 1 only — RBI exercises comprehensive regulatory and supervisory powers over cooperative banks under the BR Act, 1949.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Massive avalanche in J&K's Gurez sector triggers multi-agency rescue operations and high alert]
-Question (max 250 chars): Consider the following statements regarding avalanches in the Himalayas: 1. Avalanches are most commonly triggered by rapid accumulation of snow combined with structural weaknesses in the snowpack layers. 2. The Gurez valley is situated along th
+QUIZ #5 [GEOGRAPHY — Tragic Avalanche Strikes Gurez Sector in Jammu and Kashmir]
+Question (max 250 chars): Consider the following statements regarding the geography of Jammu and Kashmir: 1. The Gurez Valley is drained by the Kishanganga river. 2. The Burzil Pass connects the Gurez valley with Gilgit-Baltistan. Which of the statements given above is/a
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Gurez valley is located in the greater Himalayas along the Kishanganga river basin, north of the main Pir Panjal range.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the hydrography and strategic mountain passes of the Gurez region.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Delhi registers lowest average AQI since 2018 as CAQM reviews NCR anti-pollution measures]
-Question (max 250 chars): Consider the following statements regarding the Commission for Air Quality Management (CAQM): 1. CAQM is a statutory body established under an Act of Parliament for air quality management in NCR and adjoining areas. 2. Its jurisdiction is exclus
+QUIZ #6 [GEOGRAPHY — Delhi Records Lowest Average Air Quality Index Since 2018]
+Question (max 250 chars): Consider the following statements regarding the National Air Quality Index (AQI) in India: 1. AQI classifies air quality across eight distinct pollutant categories. 2. The index is monitored and published by the Central Pollution Control Board. 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — CAQM's jurisdiction extends to NCR and adjoining areas in Haryana, Punjab, Rajasthan, and Uttar Pradesh, not just NCT Delhi.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly explain the pollutant parameters and institutional framework governing the national AQI.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — New back-series economic data highlights historical GDP growth trajectories across political regimes]
-Question (max 250 chars): Consider the following statements regarding National Accounts Statistics in India: 1. The compilation and release of national GDP data is managed by the National Statistical Office under MOSPI. 2. Base year revisions for national accounts are pe
+QUIZ #7 [HISTORY — New Back-Series Economic Data Reveals Long-Term Growth Trends Since 1999]
+Question (max 250 chars): Consider the following statements regarding the calculation of National Income in India: 1. The Central Statistics Office operates under the Ministry of Statistics and Programme Implementation. 2. Base year revisions for GDP calculations are per
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the institutional responsibility and methodological practice of national income accounting in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are accurate regarding the institutional responsibility and methodology of national income accounting.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Historical significance of Lord Venkateswara temple underscored amidst contemporary cultural debates]
-Question (max 250 chars): Consider the following statements regarding the architecture and history of South Indian temples: 1. The Vijayanagara rulers made significant architectural contributions, including expansive temple courtyards and ornate pillared halls known as M
+QUIZ #8 [HISTORY — Cochin Carnival Welcomes 2027 with Traditional Cultural Pageantry]
+Question (max 250 chars): Consider the following historical facts regarding the Portuguese presence in Kochi: 1. The Portuguese constructed Fort Emmanuel in Kochi in the early sixteenth century. 2. Vasco da Gama spent his final years and died in Kochi before his remains 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly highlight key architectural features of Vijayanagara temples and the historical utility of epigraphical records.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both historical statements regarding Portuguese colonial architecture and Vasco da Gama's association with Kochi are correct.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — UIDAI extends deadline for free mobile application-based email updates for Aadhaar holders]
-Question (max 250 chars): Consider the following statements regarding the Unique Identification Authority of India (UIDAI): 1. UIDAI is a statutory authority established under the provisions of the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and
+QUIZ #9 [S&T — UIDAI Extends Free Online Aadhaar Email Update Deadline to December 2027]
+Question (max 250 chars): Consider the following statements regarding the Unique Identification Authority of India (UIDAI): 1. UIDAI was established as a statutory authority under the Aadhaar Act, 2016. 2. It functions under the administrative control of the Ministry of 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — UIDAI was established as a statutory body under the Aadhaar Act, 2016, operating under MeitY.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the statutory foundation and administrative ministry of UIDAI.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — TRAI assesses mobile network quality and telecommunication service delivery in rural Haryana]
-Question (max 250 chars): Consider the following statements regarding the Telecom Regulatory Authority of India (TRAI): 1. TRAI was established through an executive resolution of the Union Cabinet in 1997. 2. Appeals against the orders of TRAI lie before the Telecom Disp
+QUIZ #10 [S&T — TRAI Assesses Mobile Network Quality in Haryana Under Regional LSA Framework]
+Question (max 250 chars): Consider the following statements regarding the Telecom Regulatory Authority of India (TRAI): 1. TRAI was established through an Act of Parliament in 1997. 2. Appeals against the orders of TRAI lie directly with the Supreme Court of India. Which
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — TRAI is a statutory body established by an Act of Parliament, not by an executive resolution.
+Explanation (shown after voting): Correct: A) 1 only — Appeals against TRAI orders lie with the Telecom Disputes Settlement and Appellate Tribunal (TDSAT), not the Supreme Court.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — Union Health Ministry reviews progress under National Drug Dependence Treatment Centre vision paper]
-Question (max 250 chars): Consider the following statements regarding the National Drug Dependence Treatment Centre (NDDTC): 1. NDDTC is a premier national facility operating under the administrative umbrella of AIIMS, New Delhi. 2. It focuses exclusively on academic res
+QUIZ #11 [CURRENT_AFFAIRS — Union Health Minister Reviews National Drug Control Vision Paper at AIIMS]
+Question (max 250 chars): Consider the following statements regarding the National Drug Dependence Treatment Centre (NDDTC): 1. NDDTC is established as a premier national facility under AIIMS, New Delhi. 2. It operates under the legislative mandate of the Narcotic Drugs 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — NDDTC provides comprehensive clinical patient care, treatment, and rehabilitation services alongside academic research.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the institutional affiliation and statutory framework governing NDDTC.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — President Droupadi Murmu inaugurates 25th National Tribal Sports Competition in Bhubaneswar]
-Question (max 250 chars): Consider the following constitutional provisions relating to Scheduled Tribes in India: 1. Article 335 of the Constitution mandates that the claims of the members of the Scheduled Castes and the Scheduled Tribes shall be taken into consideration
+QUIZ #12 [CURRENT_AFFAIRS — President Inaugurates 25th National Tribal Sports Festival in Bhubaneswar]
+Question (max 250 chars): Consider the following statements regarding constitutional provisions for tribal development in India: 1. Article 275(1) of the Constitution provides for grants-in-aid from the Consolidated Fund of India for promoting the welfare of Scheduled Tr
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both Article 335 and Article 338A are authentic constitutional provisions governing tribal rights and administrative safeguards in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly cite the constitutional articles governing financial grants and institutional safeguards for Scheduled Tribes.
 ------------------------------------------------------------------------
