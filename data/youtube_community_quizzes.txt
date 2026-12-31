@@ -1,112 +1,112 @@
-YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (31-Dec-2026)
+YOUTUBE COMMUNITY TAB QUIZZES — @CurrentAffairsDailyPSC (01-Jan-2027)
 Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Centre Forms Delimitation Commission Under Justice Satish Chandra Sharma]
-Question (max 250 chars): Consider the following statements regarding the Delimitation Commission: 1. Its orders can be challenged in any court of law. 2. The Chief Election Commissioner serves as an ex-officio member of the Commission. Which of the statements given abov
+QUIZ #1 [POLITY — Andhra Pradesh SHRC serves notice over child rights violations at Vijayawada observation home]
+Question (max 250 chars): Consider the following statements regarding the State Human Rights Commission (SHRC) under the Protection of Human Rights Act, 1993: 1. The SHRC can suo motu inquire into violation of human rights in respect of matters specified in List II and L
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — Under the Delimitation Commission Act, orders issued by the Commission have the force of law and cannot be questioned in any court.
+Explanation (shown after voting): Correct: A) 1 only — The Chairperson of a State Human Rights Commission must be a retired Chief Justice or a retired judge of a High Court, not a serving judge.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — PIB Reviews Parliamentary Questions on Right to Education Implementation]
-Question (max 250 chars): Consider the following statements: 1. The Right to Education (RTE) Act guarantees free education up to secondary school level. 2. The 86th Constitutional Amendment Act inserted Article 21A into the Constitution. Which of the statements given abo
+QUIZ #2 [POLITY — Ministry of Information and Broadcasting revokes broadcasting licence of Malayalam channel Reporter TV]
+Question (max 250 chars): Consider the following statements regarding the regulation of broadcasting in India: 1. The Cable Television Networks (Regulation) Act provides the statutory framework for operating television channels in India. 2. Satellite broadcasting license
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — The RTE Act covers elementary education (ages 6-14), not secondary schooling.
+Explanation (shown after voting): Correct: A) 1 only — Satellite broadcasting licenses are issued and regulated by the Ministry of Information and Broadcasting, not MeitY.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — RBI Releases December 2026 Financial Stability Report on System Resilience]
-Question (max 250 chars): Consider the following statements regarding the Financial Stability Report (FSR): 1. It is published biannually by the Reserve Bank of India. 2. It reflects the collective assessment of the Financial Stability and Development Council sub-committ
+QUIZ #3 [ECONOMICS — RBI announces final redemption price and schedule for Sovereign Gold Bond 2018-19 Series-IV]
+Question (max 250 chars): Consider the following statements regarding Sovereign Gold Bonds (SGBs): 1. SGBs are issued by the Reserve Bank of India on behalf of the Government of India. 2. The bonds are eligible to be used as collateral for loans from banks and financial 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — The FSR is a biannual RBI publication capturing the FSDC sub-committee's systemic risk evaluations.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — SGBs are issued by RBI on behalf of the Centre and can be utilized as collateral for securing bank loans.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — RBI Conducts 14-Day Variable Rate Repo Auction Infusing Liquidity]
-Question (max 250 chars): Consider the following statements regarding Variable Rate Repo (VRR) auctions: 1. They are conducted by RBI to inject liquidity into the banking system. 2. The interest rate is fixed beforehand by the Central Government. Which of the statements 
+QUIZ #4 [ECONOMICS — RBI establishes centralized digital repository for legacy FC-GPR filings on FIRMS portal]
+Question (max 250 chars): Consider the following statements regarding the Foreign Investment Reporting and Management System (FIRMS) portal: 1. It is a unified online platform designed to integrate reporting of foreign investments into India. 2. The portal is jointly man
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — VRR rates are discovered through market bidding auctions, not fixed by the government.
+Explanation (shown after voting): Correct: A) 1 only — The FIRMS portal is a centralized platform administered by the Reserve Bank of India, not SEBI or the Ministry of Finance.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Karnataka Evaluates Harohalli as Fourth Site for Bengaluru Second Airport]
-Question (max 250 chars): Harohalli, recently discussed as a potential site for an aviation infrastructure project, is located in which Indian state?
-  Option 1: Tamil Nadu
-  Option 2: Kerala
-  Option 3: Karnataka
-  Option 4: Andhra Pradesh
-Explanation (shown after voting): Correct: C) Karnataka — Harohalli is being evaluated as a site near Bengaluru in Karnataka.
-------------------------------------------------------------------------
-
-QUIZ #6 [GEOGRAPHY — ADB and India Sign $139.55 Million Loan for Puducherry Urban Services]
-Question (max 250 chars): Puducherry shares its territorial boundaries with which of the following states?
-  Option 1: Tamil Nadu, Kerala, and Andhra Pradesh
-  Option 2: Tamil Nadu, Karnataka, and Kerala
-  Option 3: Andhra Pradesh and Tamil Nadu only
-  Option 4: Tamil Nadu, Kerala, and Karnataka
-Explanation (shown after voting): Correct: A) Tamil Nadu, Kerala, and Andhra Pradesh — Puducherry's districts span across Tamil Nadu (Puducherry, Karaikal), Andhra Pradesh (Yanam), and Kerala (Mahé).
-------------------------------------------------------------------------
-
-QUIZ #7 [HISTORY — Postal Department Year-End Review Highlights Rich Philatelic Heritage Legacy]
-Question (max 250 chars): Consider the following statements regarding the history of postal services in modern India: 1. The first postage stamp in Asia was issued in Scinde (Sindh) in 1852. 2. The Indian Post Office Act was first enacted during Lord Dalhousie's tenure i
+QUIZ #5 [GEOGRAPHY — Massive avalanche in J&K's Gurez sector triggers multi-agency rescue operations and high alert]
+Question (max 250 chars): Consider the following statements regarding avalanches in the Himalayas: 1. Avalanches are most commonly triggered by rapid accumulation of snow combined with structural weaknesses in the snowpack layers. 2. The Gurez valley is situated along th
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are historically accurate milestones in the evolution of Indian postal administration.
+Explanation (shown after voting): Correct: A) 1 only — Gurez valley is located in the greater Himalayas along the Kishanganga river basin, north of the main Pir Panjal range.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Cooperative Banking Regulations Rooted in Historical Banking Evolution]
-Question (max 250 chars): The Cooperative Credit Societies Act, which laid the foundation for the cooperative movement in British India, was enacted in which year?
-  Option 1: 1882
-  Option 2: 1904
-  Option 3: 1919
-  Option 4: 1935
-Explanation (shown after voting): Correct: B) 1904 — The first Cooperative Credit Societies Act was passed in 1904 during Lord Curzon's viceroyalty.
-------------------------------------------------------------------------
-
-QUIZ #9 [S&T — Kozhikode Health Department Issues High Alert Following Avian Influenza Outbreak]
-Question (max 250 chars): Consider the following statements regarding Avian Influenza (Bird Flu): 1. It is caused by an influenza type A virus. 2. Human infection occurs exclusively through mosquito bites. Which of the statements given above is/are correct?
+QUIZ #6 [GEOGRAPHY — Delhi registers lowest average AQI since 2018 as CAQM reviews NCR anti-pollution measures]
+Question (max 250 chars): Consider the following statements regarding the Commission for Air Quality Management (CAQM): 1. CAQM is a statutory body established under an Act of Parliament for air quality management in NCR and adjoining areas. 2. Its jurisdiction is exclus
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Bird flu is caused by Influenza A viruses, spread via direct contact with infected birds, not mosquitoes.
+Explanation (shown after voting): Correct: A) 1 only — CAQM's jurisdiction extends to NCR and adjoining areas in Haryana, Punjab, Rajasthan, and Uttar Pradesh, not just NCT Delhi.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — National Biodiversity Authority Distributes Rs 6 Crore Under Benefit-Sharing]
-Question (max 250 chars): Consider the following statements regarding the National Biodiversity Authority (NBA): 1. It is a statutory body established under the Biological Diversity Act, 2002. 2. It is headquartered in New Delhi. Which of the statements given above is/ar
+QUIZ #7 [HISTORY — New back-series economic data highlights historical GDP growth trajectories across political regimes]
+Question (max 250 chars): Consider the following statements regarding National Accounts Statistics in India: 1. The compilation and release of national GDP data is managed by the National Statistical Office under MOSPI. 2. Base year revisions for national accounts are pe
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The NBA is a statutory body under the 2002 Act, but its headquarters is located in Chennai, Tamil Nadu.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the institutional responsibility and methodological practice of national income accounting in India.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — DRI Intercepts 146,000 Kg of Subsidized Urea Being Smuggled to Sri Lanka]
-Question (max 250 chars): The Directorate of Revenue Intelligence (DRI) operates under which Union Ministry?
-  Option 1: Ministry of Home Affairs
-  Option 2: Ministry of Finance
-  Option 3: Ministry of Commerce and Industry
-  Option 4: Ministry of Agriculture and Farmers Welfare
-Explanation (shown after voting): Correct: B) Ministry of Finance — DRI is the apex intelligence organization of India for anti-smuggling, functioning under the Central Board of Indirect Taxes and Customs in the Ministry of Finance.
-------------------------------------------------------------------------
-
-QUIZ #12 [CURRENT_AFFAIRS — Puducherry Receives Funds Under SMILE Sub-Scheme for Beggary Rehabilitation]
-Question (max 250 chars): Consider the following statements regarding the SMILE scheme: 1. It is implemented by the Ministry of Social Justice and Empowerment. 2. It focuses exclusively on transgender welfare without addressing beggary. Which of the statements given abov
+QUIZ #8 [HISTORY — Historical significance of Lord Venkateswara temple underscored amidst contemporary cultural debates]
+Question (max 250 chars): Consider the following statements regarding the architecture and history of South Indian temples: 1. The Vijayanagara rulers made significant architectural contributions, including expansive temple courtyards and ornate pillared halls known as M
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The SMILE scheme covers both transgender welfare and comprehensive rehabilitation for persons engaged in beggary.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly highlight key architectural features of Vijayanagara temples and the historical utility of epigraphical records.
+------------------------------------------------------------------------
+
+QUIZ #9 [S&T — UIDAI extends deadline for free mobile application-based email updates for Aadhaar holders]
+Question (max 250 chars): Consider the following statements regarding the Unique Identification Authority of India (UIDAI): 1. UIDAI is a statutory authority established under the provisions of the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and
+  Option 1: 1 only
+  Option 2: 2 only
+  Option 3: Both 1 and 2
+  Option 4: Neither 1 nor 2
+Explanation (shown after voting): Correct: C) Both 1 and 2 — UIDAI was established as a statutory body under the Aadhaar Act, 2016, operating under MeitY.
+------------------------------------------------------------------------
+
+QUIZ #10 [S&T — TRAI assesses mobile network quality and telecommunication service delivery in rural Haryana]
+Question (max 250 chars): Consider the following statements regarding the Telecom Regulatory Authority of India (TRAI): 1. TRAI was established through an executive resolution of the Union Cabinet in 1997. 2. Appeals against the orders of TRAI lie before the Telecom Disp
+  Option 1: 1 only
+  Option 2: 2 only
+  Option 3: Both 1 and 2
+  Option 4: Neither 1 nor 2
+Explanation (shown after voting): Correct: B) 2 only — TRAI is a statutory body established by an Act of Parliament, not by an executive resolution.
+------------------------------------------------------------------------
+
+QUIZ #11 [CURRENT_AFFAIRS — Union Health Ministry reviews progress under National Drug Dependence Treatment Centre vision paper]
+Question (max 250 chars): Consider the following statements regarding the National Drug Dependence Treatment Centre (NDDTC): 1. NDDTC is a premier national facility operating under the administrative umbrella of AIIMS, New Delhi. 2. It focuses exclusively on academic res
+  Option 1: 1 only
+  Option 2: 2 only
+  Option 3: Both 1 and 2
+  Option 4: Neither 1 nor 2
+Explanation (shown after voting): Correct: A) 1 only — NDDTC provides comprehensive clinical patient care, treatment, and rehabilitation services alongside academic research.
+------------------------------------------------------------------------
+
+QUIZ #12 [CURRENT_AFFAIRS — President Droupadi Murmu inaugurates 25th National Tribal Sports Competition in Bhubaneswar]
+Question (max 250 chars): Consider the following constitutional provisions relating to Scheduled Tribes in India: 1. Article 335 of the Constitution mandates that the claims of the members of the Scheduled Castes and the Scheduled Tribes shall be taken into consideration
+  Option 1: 1 only
+  Option 2: 2 only
+  Option 3: Both 1 and 2
+  Option 4: Neither 1 nor 2
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both Article 335 and Article 338A are authentic constitutional provisions governing tribal rights and administrative safeguards in India.
 ------------------------------------------------------------------------
