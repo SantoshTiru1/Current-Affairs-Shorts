@@ -3,110 +3,110 @@ Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Former Judge Satish Chandra Sharma Initiates Move for Legislative Assembly Associate Members Nomination]
-Question (max 250 chars): Consider the following statements regarding legislative procedures in India: 1. Associate members in legislative committees are nominated exclusively by the Union Law Minister. 2. The Speaker of the Lok Sabha holds administrative authority over 
+QUIZ #1 [POLITY — Telangana High Court sets strict protocols and norms for AI usage in public administration]
+Question (max 250 chars): Consider the following statements regarding administrative use of Artificial Intelligence (AI) in governance: 1. The judiciary has ruled that AI tools can legally issue binding official orders independently if trained on government data. 2. The 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — Statement 1 is incorrect because committee nominations are overseen by presiding officers such as the Speaker, not the Union Law Minister.
+Explanation (shown after voting): Correct: B) 2 only — Statement 1 is incorrect because courts mandate independent human verification and application of mind, barring AI from signing orders independently.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Calcutta High Court Permits Trinamool Congress Factional Foundation Day Event]
-Question (max 250 chars): Consider the following statements regarding the freedom of speech and expression in India: 1. The right to assemble peaceably and without arms is absolute and not subject to any public order restrictions. 2. High courts can issue writs under Art
+QUIZ #2 [POLITY — Parliamentary committee panel addresses associate member nominations for state and federal legislatures]
+Question (max 250 chars): Consider the following statements regarding legislative procedures in India: 1. The Speaker of the Lok Sabha holds statutory powers to oversee various institutional committee nominations. 2. Cooperative federalism principles guide administrative
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — Statement 1 is incorrect because Article 19(2) allows the state to impose reasonable restrictions in the interests of public order or sovereignty.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the administrative and constitutional powers governing legislative coordination in India.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — Gross GST Collections Surge 24 Percent to Reach ₹2.16 Lakh Crore in December]
-Question (max 250 chars): Consider the following statements regarding Goods and Services Tax (GST) in India: 1. GST is an indirect tax levied on the supply of goods and services across the nation. 2. The GST Council is a statutory body chaired by the Union Commerce Minis
+QUIZ #3 [ECONOMICS — Gross GST collections surge 24 percent to reach 2.16 lakh crore rupees in December]
+Question (max 250 chars): Consider the following statements regarding the Goods and Services Tax (GST) in India: 1. GST is an indirect tax levied on the supply of goods and services across the country. 2. Gross GST revenue collections are shared between the Centre and th
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because the GST Council is a constitutional body under Article 279A chaired by the Union Finance Minister.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly define the fundamental nature and administrative architecture of GST in India.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — Reserve Bank of India to Issue Enhanced Security ₹10 and ₹20 Banknotes]
-Question (max 250 chars): Consider the following statements regarding currency management in India: 1. The Reserve Bank of India has the sole right to issue currency notes of all denominations except one rupee notes. 2. One rupee notes and coins are issued by the Ministr
+QUIZ #4 [ECONOMICS — Reserve Bank of India introduces enhanced security features for ten and twenty rupee notes]
+Question (max 250 chars): Consider the following statements regarding currency issuance in India: 1. The Reserve Bank of India has the sole right to issue currency notes of all denominations except one rupee notes. 2. One rupee notes and coins are issued by the Ministry 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the division of currency issuance powers between the RBI and the Ministry of Finance under the RBI Act.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Under the RBI Act, RBI issues all currency notes except the one-rupee note, which is issued by the Ministry of Finance.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Jammu and Kashmir Gurez Avalanche Death Toll Rises as Rescue Operations Continue]
-Question (max 250 chars): Consider the following statements regarding avalanches and Himalayan geography: 1. Gurez Valley is situated in the high-altitude region of Jammu and Kashmir near the Line of Control. 2. Avalanches in this region are triggered exclusively by volc
+QUIZ #5 [GEOGRAPHY — Five cheetah cubs born at Kuno National Park pushing India's total cheetah population to 68]
+Question (max 250 chars): Consider the following statements regarding Kuno National Park: 1. It is situated in the state of Madhya Pradesh and is traversed by the Kuno River. 2. It was originally selected as a recipient site for the Asiatic Lion Reintroduction Project be
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because avalanches are meteorological and cryospheric phenomena driven by heavy snowfall, wind drift, and temperature fluctuations.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Kuno National Park is in Madhya Pradesh, crossed by the Kuno river, and was initially prepared for the Asiatic Lion project.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — Kuno National Park Welcomes Five New Cheetah Cubs on New Year's Day]
-Question (max 250 chars): Consider the following statements regarding Kuno National Park: 1. Kuno National Park is located in the state of Madhya Pradesh. 2. The park was chosen as the primary site for the reintroduction of African cheetahs into India. Which of the state
+QUIZ #6 [GEOGRAPHY — India diversifies crude oil import routes to bypass geopolitical bottlenecks in Strait of Hormuz]
+Question (max 250 chars): Consider the following statements regarding the Strait of Hormuz: 1. It is a strategically important waterway located between the Persian Gulf and the Gulf of Oman. 2. It is bordered by Iran to the north and the United Arab Emirates and Oman to 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements are correct regarding the geographical location and ecological objective of Kuno National Park.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — The Strait of Hormuz connects the Persian Gulf and Gulf of Oman, bounded by Iran, UAE, and Oman.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — Historical Analysis Reveals Long-Term Growth Trends Across Post-Independence Economic Eras]
-Question (max 250 chars): Consider the following statements regarding India's economic history: 1. India initiated sweeping structural economic reforms, including liberalization, privatization, and globalization, in the year 1991. 2. The Five-Year Plans were formulated a
+QUIZ #7 [HISTORY — New historical back-series economic data highlights post-reform growth trajectories and phases]
+Question (max 250 chars): Consider the following statements regarding India's economic reforms and GDP measurement history: 1. India initiated comprehensive structural economic reforms in the year 1991 under Prime Minister P.V. Narasimha Rao. 2. The base year for calcula
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately reflect foundational milestones in India's post-independence economic history.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe India's economic reform milestones and institutional GDP calculation practices.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Cultural Heritage Celebrations Highlight Regional History During Annual Visakha Utsav]
-Question (max 250 chars): Consider the following statements regarding the historical significance of Visakhapatnam: 1. Visakhapatnam has historically served as a major natural harbor and port city on the eastern coast of India. 2. The region has no recorded maritime trad
+QUIZ #8 [HISTORY — Cultural heritage and tribal welfare ministries commemorate historical indigenous welfare schemes]
+Question (max 250 chars): Consider the following statements regarding constitutional provisions for Scheduled Castes and Scheduled Tribes in India: 1. Article 338 of the Constitution provides for the establishment of a National Commission for Scheduled Castes. 2. The Dir
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because Visakhapatnam and surrounding coastal Andhra regions boast a rich ancient maritime trade history dating back centuries before colonial rule.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both Article 338 and Article 46 (DPSP) are constitutional pillars protecting the welfare of Scheduled Castes and Scheduled Tribes.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — NMDC Reports Strong Iron Ore Production Growth Driven by Modern Evacuation Technologies]
-Question (max 250 chars): Consider the following statements regarding NMDC and mineral development in India: 1. NMDC is a Navratna public sector enterprise under the administrative control of the Ministry of Steel. 2. Iron ore is classified as an atomic mineral under the
+QUIZ #9 [S&T — NMDC deploys advanced technological solutions to boost iron ore production and evacuation efficiencies]
+Question (max 250 chars): Consider the following statements regarding the National Mineral Development Corporation (NMDC): 1. It is a Central Public Sector Enterprise operating under the Ministry of Steel. 2. It is India's largest iron ore producer and exporter. Which of
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because iron ore is a major non-fuel mineral, whereas atomic minerals include uranium, thorium, and lithium under specific statutory provisions.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — NMDC is a Navratna public enterprise under the Ministry of Steel and the single largest producer of iron ore in India.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — Global Energy Supply Disruptions Drive India Towards Advanced Energy Diversification Technologies]
-Question (max 250 chars): Consider the following statements regarding global maritime energy routes: 1. The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman and is a vital transit chokepoint for global oil shipments. 2. All crude oil imported into India o
+QUIZ #10 [S&T — City municipal corporations adopt geospatial mapping and digital waste management technologies]
+Question (max 250 chars): Consider the following statements regarding the Smart Cities Mission in India: 1. It is a centrally sponsored scheme launched to promote cities that provide core infrastructure and give a decent quality of life to citizens. 2. The implementation
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because India imports crude oil from diverse regions including West Asia, Russia, Africa, and Latin America.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the objectives and institutional implementation mechanism of the Smart Cities Mission.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — India's Foreign Exchange Reserves Expand by $1.56 Billion to Reach $702.43 Billion]
-Question (max 250 chars): Consider the following statements regarding India's foreign exchange reserves: 1. Foreign exchange reserves comprise foreign currency assets, gold, special drawing rights, and reserve position in the IMF. 2. The foreign exchange reserves are cus
+QUIZ #11 [CURRENT_AFFAIRS — India's foreign exchange reserves expand by 1.56 billion dollars to reach 702.43 billion dollars]
+Question (max 250 chars): Consider the following statements regarding India's Foreign Exchange Reserves: 1. They are managed and custodied by the Reserve Bank of India. 2. They include Foreign Currency Assets (FCAs), Gold, Special Drawing Rights (SDRs), and Reserve Posit
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Statement 2 is incorrect because forex reserves are managed by the Reserve Bank of India, not the Ministry of External Affairs.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately outline the components and management authority of India's foreign exchange reserves.
 ------------------------------------------------------------------------
 
-QUIZ #12 [CURRENT_AFFAIRS — IEPFA Successfully Distributes ₹188 Crore in Unclaimed Dividend Claims Within Two Months]
-Question (max 250 chars): Consider the following statements regarding the Investor Education and Protection Fund Authority (IEPFA): 1. IEPFA has been established under the provisions of the Companies Act. 2. Unclaimed dividends and shares of companies remaining unpaid fo
+QUIZ #12 [CURRENT_AFFAIRS — Public sector city gas distributors face strict financial penalties for missing domestic connection targets]
+Question (max 250 chars): Consider the following statements regarding the Petroleum and Natural Gas Regulatory Board (PNGRB): 1. It is a statutory body established under the Petroleum and Natural Gas Regulatory Board Act, 2006. 2. It regulates the refining, processing, s
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the statutory foundation and operational mandate of the IEPFA under corporate law.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — PNGRB is a statutory regulatory body established by an Act of Parliament in 2006 to oversee downstream petroleum and natural gas sectors.
 ------------------------------------------------------------------------
