@@ -3,101 +3,110 @@ Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Madhya Pradesh Announces Implementation of Uniform Civil Code From January 15]
-Question (max 250 chars): Consider the following statements regarding the Uniform Civil Code (UCC) in India: 1. It is enshrined under Article 44 of the Directive Principles of State Policy. 2. States do not require presidential assent if they enact conflicting personal l
+QUIZ #1 [POLITY — Bihar Government Restores 35 Percent Reservation for Women in Jobs]
+Question (max 250 chars): Consider the following statements regarding women reservation in public employment: 1. Article 15(3) of the Indian Constitution enables the State to make special provisions for women and children. 2. Horizontal reservation cuts across vertical r
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Article 44 directs the State to secure a Uniform Civil Code, but personal laws are on the Concurrent List requiring presidential assent under Article 254 if repugnant to central laws.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe constitutional provisions and administrative mechanics governing horizontal reservations in India.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Vikram Misri Appointed as Additional National Security Adviser for Two Years]
-Question (max 250 chars): Consider the following statements regarding the National Security Council (NSC) of India: 1. The Prime Minister is the head of the National Security Council. 2. The National Security Adviser acts as its chief executive. Which of the statements g
+QUIZ #2 [POLITY — Central Registrar Takes Action Against Multi-State Cooperative Societies]
+Question (max 250 chars): Consider the following statements regarding Multi-State Cooperative Societies in India: 1. They are registered under the Multi-State Cooperative Societies Act administered by the Union Government. 2. Cooperative societies is a subject in the Con
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — The Prime Minister heads the apex three-tier NSC, and the NSA serves as its primary advisor and executive coordinator.
+Explanation (shown after voting): Correct: A) 1 only — Cooperative societies is a subject under the State List (Entry 32) of the Seventh Schedule, not the Concurrent List.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — Gross GST Collections Surge 24 Percent to Reach ₹2.16 Lakh Crore]
-Question (max 250 chars): Consider the following statements regarding Goods and Services Tax (GST) in India: 1. GST is an indirect tax levied on the supply of goods and services across the nation. 2. GST Council is a constitutional body chaired by the Union Finance Minis
+QUIZ #3 [ECONOMICS — Gross GST Collections Surge Twenty Four Percent to Two Lakh Crore]
+Question (max 250 chars): Consider the following statements regarding the Goods and Services Tax (GST) in India: 1. GST is an indirect tax levied on the supply of goods and services across the country. 2. The GST Council is a statutory body chaired by the Union Commerce 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the fundamental nature and constitutional framework of GST and the GST Council under Article 279A.
+Explanation (shown after voting): Correct: A) 1 only — The GST Council is a constitutional body under Article 279A, chaired by the Union Finance Minister, not the Commerce Minister.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — Reserve Bank of India to Issue Enhanced Security Features for Currency Notes]
-Question (max 250 chars): Consider the following statements regarding currency issuance in India: 1. One rupee currency note is issued by the Reserve Bank of India. 2. All currency notes carry the signature of the RBI Governor except the one rupee note. Which of the stat
+QUIZ #4 [ECONOMICS — Reserve Bank of India to Issue Enhanced Security Ten and Twenty Rupee Notes]
+Question (max 250 chars): Consider the following statements regarding currency issuance in India: 1. The Reserve Bank of India has the sole monopoly on the printing and issuance of all currency notes in India. 2. One rupee notes and coins are issued by the Ministry of Fi
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — The one rupee note is issued by the Ministry of Finance and bears the signature of the Finance Secretary, while all other notes are issued by RBI and signed by the Governor.
+Explanation (shown after voting): Correct: B) 2 only — RBI issues currency notes from two rupees upwards, while one rupee notes and all coins are issued by the Ministry of Finance.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Fresh Snowfall Forecast Triggers Evacuation Urgency in Gurez and Tulail]
-Question (max 250 chars): Consider the following statements regarding the geographical features of the Gurez Valley: 1. The Kishanganga River flows through the Gurez Valley. 2. It lies close to the Line of Control in the Union Territory of Jammu and Kashmir. Which of the
+QUIZ #5 [GEOGRAPHY — Fresh Snowfall Forecast Triggers Evacuation Urgency in Gurez Valley]
+Question (max 250 chars): Consider the following statements regarding the geography of Jammu and Kashmir: 1. The Gurez Valley is situated close to the Line of Control and is drained by the Kishenganga River. 2. Zoji La pass connects the Kashmir Valley to the Ladakh regio
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Gurez is a high-altitude Himalayan valley situated along the Kishanganga river and lies near the Line of Control in northern Kashmir.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both geographic statements are factually accurate regarding the topography and river systems of the region.
 ------------------------------------------------------------------------
 
-QUIZ #6 [HISTORY — Union Home Minister Releases Commemorative Book on Sardar Teja Singh Samundri]
-Question (max 250 chars): Consider the following statements regarding the Gurdwara Reform Movement: 1. The Shiromani Gurdwara Parbandhak Committee (SGPC) was established in 1920 to manage Sikh shrines. 2. The movement operated entirely outside the scope of the Indian nat
+QUIZ #6 [GEOGRAPHY — Unchecked Effluents and Plastic Waste Threaten Visakhapatnam Marine Ecosystem]
+Question (max 250 chars): Consider the following statements regarding marine pollution and microplastics: 1. Microplastics are plastic particles measuring less than 5 millimeters in length. 2. Bioaccumulation refers to the accumulation of substances in an organism over t
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — SGPC was formed in late 1920, and the Gurdwara Reform Movement was deeply intertwined with the broader anti-colonial national movement, notably the Non-Cooperation Movement.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both definitions correctly explain marine microplastics and the ecological concept of bioaccumulation.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — Veteran Statesman Karan Singh Resigns from Primary Membership of Congress]
-Question (max 250 chars): Consider the following statements regarding the political history of Jammu and Kashmir: 1. Dr. Karan Singh served as the constitutional Head of State with the title of 'Sadr-i-Riyasat'. 2. The post of Sadr-i-Riyasat was later abolished and repla
+QUIZ #7 [HISTORY — Union Home Minister Releases Biography Highlighting Sardar Teja Singh Samundri]
+Question (max 250 chars): Consider the following statements regarding the Gurdwara Reform Movement in Punjab: 1. The Shiromani Gurdwara Parbandhak Committee (SGPC) was established in 1920 to take control of Sikh shrines from hereditary mahants. 2. The Akali movement succ
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Karan Singh was the sole Sadr-i-Riyasat of J&K, a title substituted by Governor via the 6th Constitutional Amendment Act in 1965.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately outline the historical timeline and legislative outcome of the Gurdwara Reform Movement.
 ------------------------------------------------------------------------
 
-QUIZ #8 [S&T — Central Government Proposes 24x7 Doctor Availability in New Healthcare Draft Standards]
-Question (max 250 chars): Consider Power and Functions under the Clinical Establishments (Registration and Regulation) Act, 2010: 1. The Act provides for the registration and regulation of all clinical establishments in the country. 2. The National Council for Clinical E
+QUIZ #8 [HISTORY — Veteran Statesman Karan Singh Resigns from Congress Party Membership]
+Question (max 250 chars): Consider the following statements regarding the political history of Jammu and Kashmir: 1. Maharaja Hari Singh signed the Instrument of Accession with India in October 1947. 2. Dr. Karan Singh served as the first Sadar-i-Riyasat of Jammu and Kas
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately outline the scope of the 2010 Act and the regulatory responsibilities of the National Council.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both historical facts accurately describe the accession of J&K and Dr. Karan Singh's constitutional role as Sadar-i-Riyasat.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — Growing Scientific Focus on Vaginal Microbiome and Partner Treatment Protocols]
-Question (max 250 chars): Consider the following statements regarding the human microbiome: 1. The human microbiome consists of trillions of symbiotic microorganisms living on and inside the body. 2. Lactobacilli species typically dominate a healthy vaginal microbiome to
+QUIZ #9 [S&T — New Public Health Report Urges Transition to PM2.5 Exposure Targets]
+Question (max 250 chars): Consider the following statements regarding particulate matter air pollutants: 1. PM2.5 refers to atmospheric particulate matter that have a diameter of less than 2.5 micrometers. 2. PM2.5 particles can easily bypass upper respiratory tract defe
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements reflect established microbiological facts regarding commensal human microflora and vaginal health.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both scientific statements accurately explain the dimensions and toxicological health impacts of PM2.5 pollutants.
 ------------------------------------------------------------------------
 
-QUIZ #10 [CURRENT_AFFAIRS — Prime Minister Chairs CCS Review Meeting Amid Escalating West Asian Tensions]
-Question (max 250 chars): Consider the following statements regarding the Cabinet Committee on Security (CCS) in India: 1. The CCS is chaired by the Prime Minister. 2. It deals exclusively with economic policy matters and foreign trade agreements. Which of the statements
+QUIZ #10 [S&T — Centre Proposes Mandatory Twenty Four Hour Doctor Availability in Hospital Draft Standards]
+Question (max 250 chars): Consider the following statements regarding public health governance in India: 1. Public health and sanitation is a subject listed under the State List in the Seventh Schedule of the Constitution. 2. Clinical Establishments Act is central legisl
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — The CCS is chaired by the Prime Minister and deals with matters relating to law and order, national security, and defense policy, not trade agreements.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the constitutional distribution of legislative powers and federal health legislation.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — Government Distributes Over 71,000 Appointment Letters at 21st Rozgar Mela]
-Question (max 250 chars): Consider the following statements regarding the Rozgar Mela initiative in India: 1. It serves as a recruitment platform to facilitate job opportunities for youth across various central government departments. 2. It is implemented exclusively by 
+QUIZ #11 [CURRENT_AFFAIRS — Prime Minister Modi Distributes Seventy One Thousand Appointment Letters Under Rozgar Mela]
+Question (max 250 chars): Consider the following statements regarding employment generation schemes in India: 1. The Rozgar Mela initiative is designed to act as a catalyst for employment generation and provide meaningful opportunities to youth. 2. Demographic dividend r
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: A) 1 only — Rozgar Mela facilitates job appointments across various central government ministries and departments, coordinated through multiple recruitment agencies, not just the Ministry of Skill Development.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements provide correct definitions and objectives regarding employment initiatives and demographic economics.
+------------------------------------------------------------------------
+
+QUIZ #12 [CURRENT_AFFAIRS — Cabinet Committee on Security Reviews West Asia Airspace and Regional Situation]
+Question (max 250 chars): Consider the following statements regarding the Cabinet Committee on Security (CCS) in India: 1. The CCS is chaired by the Prime Minister and deals with matters relating to law and order, national security, and foreign affairs. 2. It is a standi
+  Option 1: 1 only
+  Option 2: 2 only
+  Option 3: Both 1 and 2
+  Option 4: Neither 1 nor 2
+Explanation (shown after voting): Correct: A) 1 only — The CCS is an executive committee constituted by the Prime Minister, not established directly through a parliamentary statute.
 ------------------------------------------------------------------------
