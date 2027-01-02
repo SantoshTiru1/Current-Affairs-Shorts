@@ -3,110 +3,101 @@ Copy-paste any quiz below into YouTube Studio / Channel -> Posts -> Quiz:
 
 ========================================================================
 
-QUIZ #1 [POLITY — Telangana High Court sets strict protocols and norms for AI usage in public administration]
-Question (max 250 chars): Consider the following statements regarding administrative use of Artificial Intelligence (AI) in governance: 1. The judiciary has ruled that AI tools can legally issue binding official orders independently if trained on government data. 2. The 
+QUIZ #1 [POLITY — Madhya Pradesh Announces Implementation of Uniform Civil Code From January 15]
+Question (max 250 chars): Consider the following statements regarding the Uniform Civil Code (UCC) in India: 1. It is enshrined under Article 44 of the Directive Principles of State Policy. 2. States do not require presidential assent if they enact conflicting personal l
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: B) 2 only — Statement 1 is incorrect because courts mandate independent human verification and application of mind, barring AI from signing orders independently.
+Explanation (shown after voting): Correct: A) 1 only — Article 44 directs the State to secure a Uniform Civil Code, but personal laws are on the Concurrent List requiring presidential assent under Article 254 if repugnant to central laws.
 ------------------------------------------------------------------------
 
-QUIZ #2 [POLITY — Parliamentary committee panel addresses associate member nominations for state and federal legislatures]
-Question (max 250 chars): Consider the following statements regarding legislative procedures in India: 1. The Speaker of the Lok Sabha holds statutory powers to oversee various institutional committee nominations. 2. Cooperative federalism principles guide administrative
+QUIZ #2 [POLITY — Vikram Misri Appointed as Additional National Security Adviser for Two Years]
+Question (max 250 chars): Consider the following statements regarding the National Security Council (NSC) of India: 1. The Prime Minister is the head of the National Security Council. 2. The National Security Adviser acts as its chief executive. Which of the statements g
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the administrative and constitutional powers governing legislative coordination in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — The Prime Minister heads the apex three-tier NSC, and the NSA serves as its primary advisor and executive coordinator.
 ------------------------------------------------------------------------
 
-QUIZ #3 [ECONOMICS — Gross GST collections surge 24 percent to reach 2.16 lakh crore rupees in December]
-Question (max 250 chars): Consider the following statements regarding the Goods and Services Tax (GST) in India: 1. GST is an indirect tax levied on the supply of goods and services across the country. 2. Gross GST revenue collections are shared between the Centre and th
+QUIZ #3 [ECONOMICS — Gross GST Collections Surge 24 Percent to Reach ₹2.16 Lakh Crore]
+Question (max 250 chars): Consider the following statements regarding Goods and Services Tax (GST) in India: 1. GST is an indirect tax levied on the supply of goods and services across the nation. 2. GST Council is a constitutional body chaired by the Union Finance Minis
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements correctly define the fundamental nature and administrative architecture of GST in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the fundamental nature and constitutional framework of GST and the GST Council under Article 279A.
 ------------------------------------------------------------------------
 
-QUIZ #4 [ECONOMICS — Reserve Bank of India introduces enhanced security features for ten and twenty rupee notes]
-Question (max 250 chars): Consider the following statements regarding currency issuance in India: 1. The Reserve Bank of India has the sole right to issue currency notes of all denominations except one rupee notes. 2. One rupee notes and coins are issued by the Ministry 
+QUIZ #4 [ECONOMICS — Reserve Bank of India to Issue Enhanced Security Features for Currency Notes]
+Question (max 250 chars): Consider the following statements regarding currency issuance in India: 1. One rupee currency note is issued by the Reserve Bank of India. 2. All currency notes carry the signature of the RBI Governor except the one rupee note. Which of the stat
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Under the RBI Act, RBI issues all currency notes except the one-rupee note, which is issued by the Ministry of Finance.
+Explanation (shown after voting): Correct: B) 2 only — The one rupee note is issued by the Ministry of Finance and bears the signature of the Finance Secretary, while all other notes are issued by RBI and signed by the Governor.
 ------------------------------------------------------------------------
 
-QUIZ #5 [GEOGRAPHY — Five cheetah cubs born at Kuno National Park pushing India's total cheetah population to 68]
-Question (max 250 chars): Consider the following statements regarding Kuno National Park: 1. It is situated in the state of Madhya Pradesh and is traversed by the Kuno River. 2. It was originally selected as a recipient site for the Asiatic Lion Reintroduction Project be
+QUIZ #5 [GEOGRAPHY — Fresh Snowfall Forecast Triggers Evacuation Urgency in Gurez and Tulail]
+Question (max 250 chars): Consider the following statements regarding the geographical features of the Gurez Valley: 1. The Kishanganga River flows through the Gurez Valley. 2. It lies close to the Line of Control in the Union Territory of Jammu and Kashmir. Which of the
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Kuno National Park is in Madhya Pradesh, crossed by the Kuno river, and was initially prepared for the Asiatic Lion project.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Gurez is a high-altitude Himalayan valley situated along the Kishanganga river and lies near the Line of Control in northern Kashmir.
 ------------------------------------------------------------------------
 
-QUIZ #6 [GEOGRAPHY — India diversifies crude oil import routes to bypass geopolitical bottlenecks in Strait of Hormuz]
-Question (max 250 chars): Consider the following statements regarding the Strait of Hormuz: 1. It is a strategically important waterway located between the Persian Gulf and the Gulf of Oman. 2. It is bordered by Iran to the north and the United Arab Emirates and Oman to 
+QUIZ #6 [HISTORY — Union Home Minister Releases Commemorative Book on Sardar Teja Singh Samundri]
+Question (max 250 chars): Consider the following statements regarding the Gurdwara Reform Movement: 1. The Shiromani Gurdwara Parbandhak Committee (SGPC) was established in 1920 to manage Sikh shrines. 2. The movement operated entirely outside the scope of the Indian nat
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — The Strait of Hormuz connects the Persian Gulf and Gulf of Oman, bounded by Iran, UAE, and Oman.
+Explanation (shown after voting): Correct: A) 1 only — SGPC was formed in late 1920, and the Gurdwara Reform Movement was deeply intertwined with the broader anti-colonial national movement, notably the Non-Cooperation Movement.
 ------------------------------------------------------------------------
 
-QUIZ #7 [HISTORY — New historical back-series economic data highlights post-reform growth trajectories and phases]
-Question (max 250 chars): Consider the following statements regarding India's economic reforms and GDP measurement history: 1. India initiated comprehensive structural economic reforms in the year 1991 under Prime Minister P.V. Narasimha Rao. 2. The base year for calcula
+QUIZ #7 [HISTORY — Veteran Statesman Karan Singh Resigns from Primary Membership of Congress]
+Question (max 250 chars): Consider the following statements regarding the political history of Jammu and Kashmir: 1. Dr. Karan Singh served as the constitutional Head of State with the title of 'Sadr-i-Riyasat'. 2. The post of Sadr-i-Riyasat was later abolished and repla
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe India's economic reform milestones and institutional GDP calculation practices.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Karan Singh was the sole Sadr-i-Riyasat of J&K, a title substituted by Governor via the 6th Constitutional Amendment Act in 1965.
 ------------------------------------------------------------------------
 
-QUIZ #8 [HISTORY — Cultural heritage and tribal welfare ministries commemorate historical indigenous welfare schemes]
-Question (max 250 chars): Consider the following statements regarding constitutional provisions for Scheduled Castes and Scheduled Tribes in India: 1. Article 338 of the Constitution provides for the establishment of a National Commission for Scheduled Castes. 2. The Dir
+QUIZ #8 [S&T — Central Government Proposes 24x7 Doctor Availability in New Healthcare Draft Standards]
+Question (max 250 chars): Consider Power and Functions under the Clinical Establishments (Registration and Regulation) Act, 2010: 1. The Act provides for the registration and regulation of all clinical establishments in the country. 2. The National Council for Clinical E
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both Article 338 and Article 46 (DPSP) are constitutional pillars protecting the welfare of Scheduled Castes and Scheduled Tribes.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately outline the scope of the 2010 Act and the regulatory responsibilities of the National Council.
 ------------------------------------------------------------------------
 
-QUIZ #9 [S&T — NMDC deploys advanced technological solutions to boost iron ore production and evacuation efficiencies]
-Question (max 250 chars): Consider the following statements regarding the National Mineral Development Corporation (NMDC): 1. It is a Central Public Sector Enterprise operating under the Ministry of Steel. 2. It is India's largest iron ore producer and exporter. Which of
+QUIZ #9 [S&T — Growing Scientific Focus on Vaginal Microbiome and Partner Treatment Protocols]
+Question (max 250 chars): Consider the following statements regarding the human microbiome: 1. The human microbiome consists of trillions of symbiotic microorganisms living on and inside the body. 2. Lactobacilli species typically dominate a healthy vaginal microbiome to
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — NMDC is a Navratna public enterprise under the Ministry of Steel and the single largest producer of iron ore in India.
+Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements reflect established microbiological facts regarding commensal human microflora and vaginal health.
 ------------------------------------------------------------------------
 
-QUIZ #10 [S&T — City municipal corporations adopt geospatial mapping and digital waste management technologies]
-Question (max 250 chars): Consider the following statements regarding the Smart Cities Mission in India: 1. It is a centrally sponsored scheme launched to promote cities that provide core infrastructure and give a decent quality of life to citizens. 2. The implementation
+QUIZ #10 [CURRENT_AFFAIRS — Prime Minister Chairs CCS Review Meeting Amid Escalating West Asian Tensions]
+Question (max 250 chars): Consider the following statements regarding the Cabinet Committee on Security (CCS) in India: 1. The CCS is chaired by the Prime Minister. 2. It deals exclusively with economic policy matters and foreign trade agreements. Which of the statements
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately describe the objectives and institutional implementation mechanism of the Smart Cities Mission.
+Explanation (shown after voting): Correct: A) 1 only — The CCS is chaired by the Prime Minister and deals with matters relating to law and order, national security, and defense policy, not trade agreements.
 ------------------------------------------------------------------------
 
-QUIZ #11 [CURRENT_AFFAIRS — India's foreign exchange reserves expand by 1.56 billion dollars to reach 702.43 billion dollars]
-Question (max 250 chars): Consider the following statements regarding India's Foreign Exchange Reserves: 1. They are managed and custodied by the Reserve Bank of India. 2. They include Foreign Currency Assets (FCAs), Gold, Special Drawing Rights (SDRs), and Reserve Posit
+QUIZ #11 [CURRENT_AFFAIRS — Government Distributes Over 71,000 Appointment Letters at 21st Rozgar Mela]
+Question (max 250 chars): Consider the following statements regarding the Rozgar Mela initiative in India: 1. It serves as a recruitment platform to facilitate job opportunities for youth across various central government departments. 2. It is implemented exclusively by 
   Option 1: 1 only
   Option 2: 2 only
   Option 3: Both 1 and 2
   Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — Both statements accurately outline the components and management authority of India's foreign exchange reserves.
-------------------------------------------------------------------------
-
-QUIZ #12 [CURRENT_AFFAIRS — Public sector city gas distributors face strict financial penalties for missing domestic connection targets]
-Question (max 250 chars): Consider the following statements regarding the Petroleum and Natural Gas Regulatory Board (PNGRB): 1. It is a statutory body established under the Petroleum and Natural Gas Regulatory Board Act, 2006. 2. It regulates the refining, processing, s
-  Option 1: 1 only
-  Option 2: 2 only
-  Option 3: Both 1 and 2
-  Option 4: Neither 1 nor 2
-Explanation (shown after voting): Correct: C) Both 1 and 2 — PNGRB is a statutory regulatory body established by an Act of Parliament in 2006 to oversee downstream petroleum and natural gas sectors.
+Explanation (shown after voting): Correct: A) 1 only — Rozgar Mela facilitates job appointments across various central government ministries and departments, coordinated through multiple recruitment agencies, not just the Ministry of Skill Development.
 ------------------------------------------------------------------------
